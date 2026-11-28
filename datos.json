@@ -1,59 +1,61 @@
 {
-  "fecha_actualizacion": "28/11/2026 08:40",
-  "titular_semana": "Recta final electoral en España y salida a bolsa récord de Anthropic en un contexto de rearme europeo",
+  "fecha_actualizacion": "28/11/2026 16:35",
+  "titular_semana": "España afronta unas elecciones generales decisivas mientras la IA sacude los mercados bursátiles y la geopolítica tecnológica",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "España concluye la campaña electoral para las elecciones generales con actos multitudinarios de los principales líderes políticos, marcada por la disputa del voto indeciso entre Pedro Sánchez y Alberto Núñez Feijóo tras los debates de coalición. Las fuerzas de seguridad han reforzado el dispositivo de ciberseguridad ante posibles injerencias externas en la jornada de votación, mientras la polémica por el remolque del buque 'Med Emre' a Cartagena y la condena unánime del asesinato machista en Bilbao han completado la agenda nacional.",
+      "resumen": "España concluye una intensa campaña electoral y entra en la preceptiva jornada de reflexión previa a las elecciones generales del 29 de noviembre. La cita en las urnas, polarizada entre los bloques liderados por Pedro Sánchez y Alberto Núñez Feijóo, se desarrolla bajo un dispositivo reforzado de seguridad frente a posibles ciberataques e injerencias externas. En el plano marítimo y territorial, continúa la controversia entre el Gobierno central y el de Murcia por el remolque hacia Cartagena del buque siniestrado Med Emre tras su naufragio en aguas de Ibiza.",
       "puntos_clave": [
-        "PSOE, PP y Vox celebran sus mítines de cierre de campaña antes de la jornada de reflexión.",
-        "Refuerzo de la seguridad y prevención de ciberataques frente a posibles interferencias en los comicios.",
-        "Polémica institucional entre el Gobierno central y la Región de Murcia por el atraque del buque 'Med Emre' en Cartagena."
+        "Jornada de reflexión en todo el territorio nacional previa a los comicios generales del 29-N tras multitudinarios actos de cierre de campaña.",
+        "Dispositivo especial de Interior y Defensa para blindar el proceso electoral frente a ciberataques y desinformación rusa.",
+        "El buque volcado Med Emre es remolcado hacia los astilleros de Cartagena con el rechazo expreso del Ejecutivo regional de Murcia."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la inteligencia artificial vive un punto de inflexión financiero y regulatorio tras la histórica salida a bolsa de Anthropic, que levantó 81.000 millones de dólares, en paralelo a crecientes inquietudes internas entre investigadores sobre modelos avanzados no publicados. Al mismo tiempo, OpenAI unifica sus interfaces de trabajo limitando cuotas de uso intensivo, y la fiscalía de más de 40 estados de EE. UU. interviene judicialmente para frenar la comercialización de historiales de usuarios por parte de Character.AI.",
+      "resumen": "La industria tecnológica experimenta un punto de inflexión corporativo marcado por la histórica salida a bolsa de Anthropic, que captó 81.000 millones de dólares en la mayor OPV del sector, y la contraofensiva judicial de OpenAI contra Apple por supuesta sustracción de secretos comerciales. Al mismo tiempo, crecen las tensiones internas en los laboratorios punteros: empleados de OpenAI y Anthropic han filtrado su alarma ante modelos de frontera no publicados cuya potencia y riesgos no estarían siendo gestionados con la debida prudencia ética.",
       "puntos_clave": [
-        "Anthropic protagoniza una salida a bolsa de récord mientras su dirección desestima acusaciones de pérdida de control humano.",
-        "Trabajadores de modelos de frontera expresan cautela ante capacidades no divulgadas y priorización del beneficio.",
-        "Más de 40 fiscales generales en EE. UU. buscan impedir que Character.AI venda datos y conversaciones de usuarios."
+        "Anthropic debuta en el parqué con una recaudación récord de 81.000 millones de dólares para expandir su infraestructura.",
+        "OpenAI demanda a Apple alegando presunto robo de secretos comerciales y propiedad intelectual.",
+        "Científicos e ingenieros de frontera advierten de que los nuevos modelos en desarrollo exceden los protocolos de seguridad actuales."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Alemania ha aprobado su mayor partida de gasto militar desde la Guerra Fría tras intensos debates parlamentarios, mientras las discrepancias con Francia complican el acuerdo marco del presupuesto comunitario. En Oriente Próximo, se reactivan las hostilidades con ataques mutuos entre Arabia Saudí y los rebeldes hutíes, en tanto que la designación de un alto cargo ruso en la agencia nuclear de la ONU y las elecciones locales en Taiwán añaden tensión a los equilibrios geopolíticos.",
+      "resumen": "En el escenario internacional destacan las elecciones municipales de Taiwán, en las que el partido opositor Kuomintang (KMT) revalidó su dominio en bastiones estratégicos como Taipéi y Nuevo Taipéi, aliviando momentáneamente la tensión retórica con Pekín pero manteniendo la fragmentación política interna. En Oriente Próximo, un ataque del ejército israelí en Gaza acabó con la vida de dos trabajadores de Médicos Sin Fronteras, elevando a 17 las víctimas mortales de la organización durante el conflicto.",
       "puntos_clave": [
-        "Alemania da luz verde a un presupuesto histórico de defensa en medio de fricciones fiscales con París.",
-        "Intercambio de ataques con proyectiles entre Arabia Saudí y las fuerzas hutíes contra sus respectivas capitales.",
-        "Polémica en la diplomacia internacional por nombramientos en el OIEA y críticas de Kiev a la política exterior de Washington hacia Moscú."
+        "El opositor Kuomintang (KMT) retiene la alcaldía de Taipéi frente al Partido Democrático Progresista en las elecciones locales taiwanesas.",
+        "Médicos Sin Fronteras denuncia la muerte de otros dos miembros de su personal médico y de seguridad en ataques en Gaza.",
+        "Las diferencias presupuestarias entre Francia y Alemania paralizan el consenso fiscal en el seno de la Unión Europea.",
+        "La justicia británica desestima el recurso de Argentina para frenar las prospecciones petrolíferas en torno a las islas Malvinas."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La macroeconomía tecnológica se ve sacudida por la pausa en los envíos de semiconductores de Nvidia hacia el sudeste asiático y la advertencia de S&P sobre su calificación crediticia ligada a riesgos de gobernanza. Paralelamente, la multimillonaria inyección de capital tras la OPV de Anthropic redistribuye flujos de inversión hacia la cadena de suministro de cómputo, mientras en América Latina surgen litigios patrimoniales tras la venta de terrenos estratégicos en la Patagonia argentina a capitales emiratíes.",
+      "resumen": "El pulso financiero global se ve condicionado por la redistribución masiva de capital hacia el ecosistema de centros de datos tras la OPV de Anthropic, en contraste con las dificultades de Nvidia, que ha pausado los envíos de semiconductores al sudeste asiático y afronta una posible rebaja de calificación crediticia por parte de S&P debido a riesgos de gobernanza corporativa y concentración de liderazgo. Paralelamente, los desacuerdos entre París y Berlín sobre el marco financiero plurianual generan incertidumbre en los mercados europeos de deuda.",
       "puntos_clave": [
-        "Nvidia paraliza temporalmente la exportación de chips avanzados al sudeste asiático y afronta escrutinio crediticio de S&P.",
-        "El éxito bursátil de Anthropic moviliza miles de millones hacia valores vinculados a infraestructuras de computación.",
-        "Disputa judicial en Argentina por la adjudicación de terrenos adyacentes al glaciar Perito Moreno a inversores extranjeros."
+        "S&P evalúa rebajar la calificación crediticia de Nvidia por deficiencias de gobierno corporativo y dependencia excesiva de su cúpula directiva.",
+        "Nvidia interrumpe provisionalmente los suministros de chips aceleradores a mercados clave del sudeste asiático.",
+        "La masiva inyección de liquidez de la OPV de Anthropic reordena las valoraciones y la cadena de suministro de hardware especializado."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Los fenómenos meteorológicos extremos derivados de El Niño han provocado graves inundaciones en Ecuador con más de una treintena de víctimas mortales, mientras en Perú ocho militares fallecieron en un accidente aéreo. En el ámbito aeroespacial, el regulador estadounidense autorizó los planes de SpaceX para desplegar constelaciones satelitales destinadas a computación orbital, al tiempo que en tribunales canadienses culmina el proceso penal contra Kenneth Law por el envío transnacional de sustancias letales.",
+      "resumen": "La agencia de comunicaciones estadounidense (FCC) ha dado luz verde al proyecto de SpaceX para ubicar hasta un millón de satélites dedicados al procesamiento de datos en la órbita terrestre, un movimiento sin precedentes para la infraestructura espacial. En el ámbito social, la sociedad afgana lamenta una explosión accidental junto a un centro escolar que causó la muerte de varios estudiantes y un centenar de heridos, mientras que en Polonia se intensifican las movilizaciones ciudadanas ante la parálisis legislativa de Donald Tusk para despenalizar el aborto.",
       "puntos_clave": [
-        "El Niño eleva a 34 las víctimas mortales por intensas precipitaciones y corrimientos de tierra en Ecuador.",
-        "La FCC de EE. UU. autoriza el proyecto de SpaceX para ubicar nodos de centros de datos en órbita baja.",
-        "Tragedia en Perú tras estrellarse un helicóptero de las Fuerzas Armadas con ocho ocupantes a bordo."
+        "La FCC autoriza a SpaceX a iniciar la constelación orbital destinada a centros de datos satelitales.",
+        "Una explosión accidental en Afganistán deja al menos siete estudiantes muertos y cerca de cien heridos.",
+        "Un accidente de helicóptero militar en Perú provoca el fallecimiento de sus ocho tripulantes.",
+        "Miles de mujeres marchan en Polonia exigiendo el cumplimiento de las reformas sobre el derecho al aborto."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La comunidad técnica y los foros digitales centran su atención en las intensas especulaciones alimentadas por académicos sobre algoritmos de IA capaces de comprometer el cifrado RSA mediante factorización polinómica. Asimismo, generan amplio eco el uso de herramientas de ingeniería inversa asistidas por IA aplicadas a títulos de videojuegos como GTA VI, y las instrucciones de contingencia ante apagones y movilización de reservistas reportadas en el Reino Unido.",
+      "resumen": "En plataformas como Reddit y X, las discusiones se han concentrado en filtraciones compartidas por perfiles académicos de primer nivel sobre supuestos avances de modelos de frontera capaces de resolver la factorización de enteros en tiempo polinómico, lo que amenazaría el cifrado RSA convencional. Igualmente, suscita gran controversia la descompilación asistida por IA del código de Xbox de la versión preliminar de Grand Theft Auto VI para adaptarlo de forma no autorizada a ordenadores personales.",
       "puntos_clave": [
-        "Discusión viral sobre presuntos avances en modelos de IA orientados a romper el cifrado criptográfico moderno.",
-        "Debate ético y legal en torno a la descompilación no autorizada de código de videojuegos mediante asistentes de código.",
-        "Repercusión en X y Reddit de las directrices de resiliencia civil y preparación militar preventiva en el Reino Unido."
+        "Intenso debate en X y foros técnicos sobre rumores de que la IA de frontera habría descubierto vulnerabilidades críticas para el cifrado RSA.",
+        "Viralización de herramientas basadas en IA que han descompilado ejecutables de consola de Grand Theft Auto VI para crear versiones no oficiales de PC.",
+        "Aumento de quejas técnicas en Reddit de programadores ante fallos sistemáticos de Claude al ejecutar tareas complejas de aprendizaje automático."
       ]
     }
   ]
