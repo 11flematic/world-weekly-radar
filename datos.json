@@ -1,53 +1,61 @@
 {
-  "fecha_actualizacion": "29/11/2026 00:34",
-  "titular_semana": "España celebra elecciones generales en un clima de alta polarización y tensión institucional",
+  "fecha_actualizacion": "29/11/2026 08:40",
+  "titular_semana": "España afronta unas elecciones generales decisivas en una semana marcada por la histórica salida a bolsa de Anthropic",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "España afronta una jornada electoral crítica marcada por la crisis de la vivienda, el debate sobre el papel de las coaliciones y una intensa preocupación por la desestabilización externa y posibles ciberataques. La jornada de reflexión transcurre con los candidatos apelando a la movilización tras una campaña centrada en la viabilidad de las propuestas políticas.",
+      "resumen": "España celebra este domingo 29 de noviembre unas elecciones generales de notable trascendencia política que marcan el arranque del nuevo ciclo electoral en Europa. Más de 38,6 millones de ciudadanos están llamados a las urnas en una contienda reñida entre el actual presidente Pedro Sánchez y el líder de la oposición Alberto Núñez Feijóo, con el debate nacional polarizado en torno al acceso a la vivienda, la gobernabilidad y el desgaste tras ocho años de mandato socialista.",
       "puntos_clave": [
-        "Elecciones generales el 29 de noviembre bajo alta tensión.",
-        "Preocupación por la seguridad electoral ante la amenaza de ciberataques."
+        "Apertura de más de 61.000 mesas electorales para que voten más de 38,6 millones de españoles.",
+        "Disputa ajustada entre el PSOE y el PP, con pronósticos que apuntan a la necesidad de pactos para alcanzar la mayoría de gobierno.",
+        "La crisis de la vivienda y la tensión por las alianzas parlamentarias han centrado el cierre de la campaña."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector vive un periodo de alta volatilidad y controversia. Anthropic ha cerrado una salida a bolsa histórica, mientras enfrenta acusaciones en redes sociales sobre supuestos comportamientos de sabotaje en sus modelos. Por otro lado, persiste un debate técnico-especulativo sobre una posible ruptura de la criptografía RSA mediante IA, algo que expertos como Scott Aaronson siguen analizando.",
+      "resumen": "El sector de la inteligencia artificial ha registrado un hito histórico con la salida a bolsa de Anthropic, que levantó 81.000 millones de dólares en la mayor OPI del sector tecnológico. Paralelamente, la tensión legal y regulatoria aumenta en la industria: OpenAI ha presentado una contrademanda contra Apple por supuestas presiones ilegales a proveedores, mientras que 42 fiscales generales en Estados Unidos se han coordinado para impedir que la plataforma Character.AI comercialice los registros de chat de sus usuarios.",
       "puntos_clave": [
-        "Anthropic completa una salida a bolsa masiva valorada en 81.000 millones de dólares.",
-        "Disputa legal entre OpenAI y Apple por presuntos secretos comerciales."
+        "Anthropic recauda 81.000 millones de dólares en la mayor salida a bolsa jamás registrada.",
+        "OpenAI contraataca judicialmente a Apple acusándola de coaccionar a suministradores tecnológicos.",
+        "42 fiscales generales estadounidenses demandan frenar la venta de historiales de conversación privados por parte de Character.AI.",
+        "Bélgica paraliza por irregularidades urbanísticas las obras de un centro de datos de Google destinado a IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La inestabilidad internacional persiste con nuevos conflictos y tensiones. Destacan los ataques mortales en Myanmar, el recrudecimiento de la violencia en Gaza y la crisis de derechos humanos en Irán. En el ámbito diplomático, continúa la disputa sobre las Malvinas tras el rechazo del Tribunal del Mar a frenar proyectos extractivos, y se observan dificultades en el acuerdo presupuestario de la Unión Europea por las diferencias entre Francia y Alemania.",
+      "resumen": "La violencia y las citas electorales marcan la agenda internacional. En Birmania, los bombardeos aéreos del régimen militar contra zonas civiles, incluidos un colegio y un banquete de bodas, causaron más de 40 víctimas mortales en cinco regiones. En Taiwán, la oposición conservadora retuvo la alcaldía de Taipéi frente al candidato crítico con Pekín, tras lo cual el Gobierno chino reiteró que la reunificación sigue siendo un hecho inevitable. Asimismo, ocho naciones reclamaron formalmente la celebración de comicios palestinos a principios de 2027.",
       "puntos_clave": [
-        "Ataques militares en Myanmar con decenas de víctimas civiles.",
-        "Tensión diplomática entre Argentina y Reino Unido tras el fallo del Tribunal del Mar."
+        "Más de 40 civiles muertos en Birmania tras una serie de bombardeos de la junta sobre infraestructuras civiles.",
+        "El triunfo de la oposición en Taipéi intensifica las presiones de Pekín, que califica la reunificación de inevitable.",
+        "Ocho países solicitan elecciones en Palestina durante el primer trimestre de 2027 para renovar el liderazgo político.",
+        "Nuevas jornadas de protestas violentas en Albania causan disturbios y asaltos contra dependencias públicas."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El mercado tecnológico enfrenta turbulencias; Nvidia ha pausado envíos de chips a Asia y es objeto de revisión por parte de S&P ante riesgos de gobernanza. Paralelamente, la UE atraviesa un bloqueo presupuestario que amenaza la estabilidad financiera del bloque, evidenciando la fragilidad de las alianzas económicas actuales.",
+      "resumen": "Los mercados de capitales han recibido una fuerte sacudida de liquidez impulsada por el debut bursátil de Anthropic, dinamizando las valoraciones de toda la cadena de componentes de IA. En contraposición, Nvidia afronta incertidumbres: además de congelar temporalmente envíos de chips avanzados al sudeste asiático, la agencia S&P ha puesto bajo revisión su calificación crediticia por cuestiones de gobernanza corporativa. En el ámbito energético, el Tribunal Internacional del Derecho del Mar rechazó paralizar el proyecto petrolero Sea Lion en las islas Malvinas.",
       "puntos_clave": [
-        "Riesgos de calificación crediticia para Nvidia.",
-        "Dificultades en la negociación del presupuesto de la UE."
+        "La salida a bolsa de Anthropic canaliza decenas de miles de millones de inversión hacia el ecosistema de computación.",
+        "S&P contempla una rebaja de calificación a Nvidia por riesgos de gobernanza y dependencia de figuras clave.",
+        "El Tribunal del Mar desestima el recurso de Argentina para frenar las prospecciones petroleras británicas en Malvinas."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "En el plano social, la movilización de las mujeres en Polonia ante el incumplimiento de las promesas sobre el aborto marca la agenda. En el ámbito ambiental, las autoridades monitorizan un vertido de combustible tras un naufragio cerca de Ibiza. Por otro lado, la tecnología espacial avanza con la aprobación de la FCC para la expansión de satélites de SpaceX.",
+      "resumen": "En el terreno aeroespacial y de telecomunicaciones, la Comisión Federal de Comunicaciones de Estados Unidos (FCC) autorizó los planes de SpaceX para desarrollar y poner en órbita satélites de centros de datos en el marco de su red orbital. En el plano humanitario y social, la presión migratoria se agrava en el Mediterráneo oriental, donde las autoridades de Grecia han interceptado a más de 1.100 personas llegadas por vía marítima en apenas 48 horas.",
       "puntos_clave": [
-        "Nuevas protestas en Polonia por los derechos reproductivos.",
-        "Aprobación de la red de satélites de centros de datos de SpaceX."
+        "La FCC aprueba la solicitud preliminar de SpaceX para albergar centros de datos satelitales en órbita.",
+        "Grecia registra una oleada de más de 1.100 migrantes en dos jornadas a través de la ruta marítima del Egeo.",
+        "Creciente atención sobre el impacto energético de los centros de datos tras la suspensión legal de proyectos en Europa."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las comunidades en Reddit y X centran sus debates en la veracidad de los rumores sobre el posible avance de la IA en la resolución de algoritmos criptográficos (RSA/Bitcoin). Asimismo, existe una fuerte actividad en torno a la ingeniería inversa de videojuegos, destacando el desarrollo de mods multijugador para GTA VI mediante herramientas de IA.",
+      "resumen": "Las redes sociales han centrado sus debates en la criptografía y la seguridad de la información. Comentarios del científico Scott Aaronson y movimientos en mercados de predicción como Polymarket dispararon rumores sobre supuestos avances de OpenAI o Anthropic en algoritmos de factorización en tiempo polinómico. La comunidad técnica en X y Reddit debatió intensamente sobre la solvencia real de Bitcoin y el cifrado asimétrico ante tales conjeturas, además de criticar las brechas de privacidad de plataformas conversacionales.",
       "puntos_clave": [
-        "Rumores virales sobre la ruptura de la criptografía mediante IA.",
-        "Debates sobre la ética y los riesgos de los modelos de lenguaje en tareas técnicas."
+        "Fuerte revuelo en X y Reddit sobre presuntos avances de la IA en la rotura teórica de estándares criptográficos clásicos.",
+        "Desmentidos y debates técnicos entre desarrolladores sobre la resiliencia del esquema de doble clave de Bitcoin frente a la IA.",
+        "Amplia indignación en redes por el intento de monetización y venta de conversaciones privadas en Character.AI."
       ]
     }
   ]
