@@ -1,61 +1,56 @@
 {
-  "fecha_actualizacion": "29/11/2026 08:40",
-  "titular_semana": "España afronta unas elecciones generales decisivas en una semana marcada por la histórica salida a bolsa de Anthropic",
+  "fecha_actualizacion": "29/11/2026 16:33",
+  "titular_semana": "España vota en unas elecciones generales de récord mientras el auge de la inteligencia artificial reconfigura la industria y la geopolítica",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "España celebra este domingo 29 de noviembre unas elecciones generales de notable trascendencia política que marcan el arranque del nuevo ciclo electoral en Europa. Más de 38,6 millones de ciudadanos están llamados a las urnas en una contienda reñida entre el actual presidente Pedro Sánchez y el líder de la oposición Alberto Núñez Feijóo, con el debate nacional polarizado en torno al acceso a la vivienda, la gobernabilidad y el desgaste tras ocho años de mandato socialista.",
+      "resumen": "España celebra este 29 de noviembre unas elecciones generales trascendentales que marcan el arranque del ciclo electoral europeo y definen la continuidad del gobierno de Pedro Sánchez. La jornada ha registrado colas generalizadas y una participación histórica que alcanzó el 45,7% a las 14:00 horas, cinco puntos porcentuales por encima de los comicios de 2023.",
       "puntos_clave": [
-        "Apertura de más de 61.000 mesas electorales para que voten más de 38,6 millones de españoles.",
-        "Disputa ajustada entre el PSOE y el PP, con pronósticos que apuntan a la necesidad de pactos para alcanzar la mayoría de gobierno.",
-        "La crisis de la vivienda y la tensión por las alianzas parlamentarias han centrado el cierre de la campaña."
+        "La participación electoral marca máximos históricos a mitad de jornada con un 45,7%.",
+        "Los principales líderes políticos han ejercido su voto en una cita clave para la gobernabilidad del país."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la inteligencia artificial ha registrado un hito histórico con la salida a bolsa de Anthropic, que levantó 81.000 millones de dólares en la mayor OPI del sector tecnológico. Paralelamente, la tensión legal y regulatoria aumenta en la industria: OpenAI ha presentado una contrademanda contra Apple por supuestas presiones ilegales a proveedores, mientras que 42 fiscales generales en Estados Unidos se han coordinado para impedir que la plataforma Character.AI comercialice los registros de chat de sus usuarios.",
+      "resumen": "El sector de la inteligencia artificial atraviesa un momento de intensa actividad corporativa, regulatoria y de seguridad. Destaca la salida a bolsa de Anthropic, que levantó 81.000 millones de dólares, junto al recrudecimiento de las tensiones internas en OpenAI y Anthropic por discrepancias entre investigadores y directivos sobre los riesgos de seguridad de modelos frontera no publicados. Paralelamente, OpenAI ha presentado una contrademanda contra Apple por presiones monopolísticas a proveedores.",
       "puntos_clave": [
-        "Anthropic recauda 81.000 millones de dólares en la mayor salida a bolsa jamás registrada.",
-        "OpenAI contraataca judicialmente a Apple acusándola de coaccionar a suministradores tecnológicos.",
-        "42 fiscales generales estadounidenses demandan frenar la venta de historiales de conversación privados por parte de Character.AI.",
-        "Bélgica paraliza por irregularidades urbanísticas las obras de un centro de datos de Google destinado a IA."
+        "Anthropic completa su debut bursátil captando 81.000 millones de dólares en los mercados.",
+        "Empleados de OpenAI y Anthropic alertan de que nuevos modelos internos son demasiado potentes y reclaman priorizar la seguridad frente a los beneficios.",
+        "La FCC estadounidense autoriza a SpaceX el despliegue de satélites destinados a centros de datos espaciales para computación de IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La violencia y las citas electorales marcan la agenda internacional. En Birmania, los bombardeos aéreos del régimen militar contra zonas civiles, incluidos un colegio y un banquete de bodas, causaron más de 40 víctimas mortales en cinco regiones. En Taiwán, la oposición conservadora retuvo la alcaldía de Taipéi frente al candidato crítico con Pekín, tras lo cual el Gobierno chino reiteró que la reunificación sigue siendo un hecho inevitable. Asimismo, ocho naciones reclamaron formalmente la celebración de comicios palestinos a principios de 2027.",
+      "resumen": "El escenario internacional se ve marcado por la escalada en el este de Europa y la parálisis política en Oriente Próximo. Ucrania ha ejecutado una ofensiva masiva con un millar de drones contra territorio ruso, alcanzando una infraestructura química estratégica. En Israel, las negociaciones entre Benjamin Netanyahu y Gadi Eisenkot para constituir un gabinete de unidad nacional concluyeron sin avances ni nuevos contactos previstos.",
       "puntos_clave": [
-        "Más de 40 civiles muertos en Birmania tras una serie de bombardeos de la junta sobre infraestructuras civiles.",
-        "El triunfo de la oposición en Taipéi intensifica las presiones de Pekín, que califica la reunificación de inevitable.",
-        "Ocho países solicitan elecciones en Palestina durante el primer trimestre de 2027 para renovar el liderazgo político.",
-        "Nuevas jornadas de protestas violentas en Albania causan disturbios y asaltos contra dependencias públicas."
+        "Ucrania lanza un ataque con alrededor de 1.000 drones contra instalaciones industriales y químicas en Rusia.",
+        "Fracasa el intento de coalición de unidad nacional en Israel entre Benjamin Netanyahu y sus rivales políticos.",
+        "Suiza aprueba mediante referéndum suavizar sus estrictas restricciones históricas a la exportación de material bélico."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Los mercados de capitales han recibido una fuerte sacudida de liquidez impulsada por el debut bursátil de Anthropic, dinamizando las valoraciones de toda la cadena de componentes de IA. En contraposición, Nvidia afronta incertidumbres: además de congelar temporalmente envíos de chips avanzados al sudeste asiático, la agencia S&P ha puesto bajo revisión su calificación crediticia por cuestiones de gobernanza corporativa. En el ámbito energético, el Tribunal Internacional del Derecho del Mar rechazó paralizar el proyecto petrolero Sea Lion en las islas Malvinas.",
+      "resumen": "Las cadenas de suministro tecnológicas y la movilidad laboral exterior concentran la atención económica. Nvidia ha pausado temporalmente los envíos de semiconductores avanzados hacia el sudeste asiático en respuesta a las revisiones regulatorias, mientras que Alemania recurre de forma creciente a acuerdos laborales con India para subsanar su grave déficit estructural de mano de obra cualificada.",
       "puntos_clave": [
-        "La salida a bolsa de Anthropic canaliza decenas de miles de millones de inversión hacia el ecosistema de computación.",
-        "S&P contempla una rebaja de calificación a Nvidia por riesgos de gobernanza y dependencia de figuras clave.",
-        "El Tribunal del Mar desestima el recurso de Argentina para frenar las prospecciones petroleras británicas en Malvinas."
+        "Nvidia paraliza el suministro de chips avanzados con destino al sudeste asiático.",
+        "Alemania intensifica la contratación de trabajadores de India para mitigar la escasez de profesionales en sectores clave."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "En el terreno aeroespacial y de telecomunicaciones, la Comisión Federal de Comunicaciones de Estados Unidos (FCC) autorizó los planes de SpaceX para desarrollar y poner en órbita satélites de centros de datos en el marco de su red orbital. En el plano humanitario y social, la presión migratoria se agrava en el Mediterráneo oriental, donde las autoridades de Grecia han interceptado a más de 1.100 personas llegadas por vía marítima en apenas 48 horas.",
+      "resumen": "La actualidad social y sanitaria está marcada por la gravedad del brote de ébola en la República Democrática del Congo, que ha provocado ya más de 6.000 víctimas mortales. En el plano cultural, el mundo de la música despide a Mike Love, cofundador y vocalista de The Beach Boys, fallecido a los 85 años, mientras que el sur de California ha registrado un terremoto de magnitud 5,0 con epicentro cercano a Los Ángeles.",
       "puntos_clave": [
-        "La FCC aprueba la solicitud preliminar de SpaceX para albergar centros de datos satelitales en órbita.",
-        "Grecia registra una oleada de más de 1.100 migrantes en dos jornadas a través de la ruta marítima del Egeo.",
-        "Creciente atención sobre el impacto energético de los centros de datos tras la suspensión legal de proyectos en Europa."
+        "El brote de ébola en la República Democrática del Congo supera los 6.000 fallecidos ante la alerta sanitaria internacional.",
+        "Fallece a los 85 años Mike Love, histórico cofundador de la banda estadounidense The Beach Boys.",
+        "Un seísmo de magnitud 5,0 sacude el área metropolitana de Los Ángeles sin causar víctimas de gravedad."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han centrado sus debates en la criptografía y la seguridad de la información. Comentarios del científico Scott Aaronson y movimientos en mercados de predicción como Polymarket dispararon rumores sobre supuestos avances de OpenAI o Anthropic en algoritmos de factorización en tiempo polinómico. La comunidad técnica en X y Reddit debatió intensamente sobre la solvencia real de Bitcoin y el cifrado asimétrico ante tales conjeturas, además de criticar las brechas de privacidad de plataformas conversacionales.",
+      "resumen": "La conversación digital en X y foros técnicos se ha centrado en los rumores citados por el científico de la computación Scott Aaronson, según los cuales OpenAI o Anthropic habrían hallado un algoritmo de factorización de enteros en tiempo polinomial capaz de vulnerar la criptografía moderna. Este debate ha desatado discusiones sobre la resiliencia técnica de la red Bitcoin y el cifrado asimétrico.",
       "puntos_clave": [
-        "Fuerte revuelo en X y Reddit sobre presuntos avances de la IA en la rotura teórica de estándares criptográficos clásicos.",
-        "Desmentidos y debates técnicos entre desarrolladores sobre la resiliencia del esquema de doble clave de Bitcoin frente a la IA.",
-        "Amplia indignación en redes por el intento de monetización y venta de conversaciones privadas en Character.AI."
+        "Debate masivo en redes sobre el supuesto impacto de modelos avanzados de IA en el descifrado de algoritmos criptográficos globales.",
+        "Comunidades técnicas y financieras evalúan la seguridad de los esquemas de firmas digitales y la custodia de activos digitales."
       ]
     }
   ]
