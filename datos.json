@@ -1,53 +1,53 @@
 {
-  "fecha_actualizacion": "30/11/2026 09:18",
-  "titular_semana": "El Partido Popular gana las elecciones generales en España con el apoyo de Vox mientras la tensión geopolítica escala en Oriente Próximo",
+  "fecha_actualizacion": "30/11/2026 16:49",
+  "titular_semana": "Dimisión de Pedro Sánchez tras el 29-N y gran avance de la IA en seguridad digital",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El Partido Popular ha ganado las elecciones generales con una amplia mayoría que le permitirá gobernar mediante un acuerdo con Vox. El presidente saliente, Pedro Sánchez, ha admitido su derrota, marcando un cambio de ciclo político tras una jornada electoral con alta participación. El PP también ha revalidado su mayoría absoluta en el Senado.",
+      "resumen": "La escena política española sufre una transformación radical tras la derrota electoral del PSOE el 29 de noviembre, que ha desembocado en la dimisión de Pedro Sánchez como secretario general y su renuncia al acta de diputado. El escenario actual se centra en las negociaciones entre el Partido Popular y Vox para formar una coalición de gobierno, ante la expectativa de un cambio de ciclo político apoyado por líderes conservadores europeos como Giorgia Meloni.",
       "puntos_clave": [
-        "Victoria electoral del PP con el respaldo necesario de Vox para formar gobierno.",
-        "Reconocimiento de la derrota por parte del PSOE tras el recuento del 29N."
+        "Dimisión de Pedro Sánchez tras los resultados electorales del 29-N.",
+        "Inicio de contactos entre PP y Vox para la formación de un Ejecutivo de coalición."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector vive un clima de tensión interna y escrutinio regulatorio. Empleados de OpenAI y Anthropic han manifestado preocupaciones sobre la priorización de beneficios frente a la seguridad en el desarrollo de modelos avanzados. Paralelamente, circulan rumores sobre posibles avances en criptoanálisis teórico que han puesto en alerta a expertos en seguridad digital.",
+      "resumen": "Semana marcada por la cautela ante el desarrollo de modelos de IA con capacidades críticas. Anthropic ha retrasado su próximo modelo y su CEO, Dario Amodei, presiona por una regulación estricta. Ha ganado relevancia un informe sobre un avance teórico en criptoanálisis presentado en el MIT, que ha generado debate en redes sobre la necesidad de actualizar la seguridad digital global. Paralelamente, empresas como Amazon, Apple y Nvidia ajustan sus estrategias y controles de exportación.",
       "puntos_clave": [
-        "Conflicto interno en OpenAI y Anthropic por la gestión de riesgos frente al lucro.",
-        "Rumores técnicos sobre posibles avances en algoritmos de factorización de enteros."
+        "Debate técnico por un presunto avance de IA en el ámbito del criptoanálisis.",
+        "Anthropic retrasa nuevos lanzamientos e intensifica el lobby por la seguridad regulatoria."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La inestabilidad en el golfo Pérsico se intensifica tras informaciones sobre ataques a barcos iraníes por parte de EE. UU. en el estrecho de Ormuz, mientras Israel busca endurecer la postura de la administración Trump ante Irán. En Asia, China ha confirmado la próxima visita de Kim Jong-un, reafirmando sus lazos bilaterales.",
+      "resumen": "La justicia internacional y los movimientos internos en diversos países han marcado la semana. El expresidente francés Nicolas Sarkozy ha sido condenado a cinco años de cárcel por financiación ilegal, mientras que en Filipinas, Rodrigo Duterte se ha declarado no culpable ante la Corte Penal Internacional por crímenes contra la humanidad. En el norte de Europa, Ulf Kristersson ha sido reelegido primer ministro de Suecia tras la incapacidad de la izquierda para articular un gobierno.",
       "puntos_clave": [
-        "Aumento de la tensión bélica en el estrecho de Ormuz y presión diplomática sobre Irán.",
-        "Próxima visita de Estado del líder norcoreano Kim Jong-un a China."
+        "Condena definitiva a Nicolas Sarkozy por el caso Libia.",
+        "Reelección de Ulf Kristersson en Suecia y proceso judicial contra Duterte en la CPI."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Los mercados siguen de cerca la consolidación de nuevas alianzas políticas en España y su impacto económico, mientras el sector tecnológico global reacciona a las constantes demandas y reestructuraciones corporativas, destacando el impacto de la salida a bolsa de Anthropic.",
+      "resumen": "La actividad económica se ve condicionada por las tensiones geopolíticas y el escrutinio sobre la industria de semiconductores. Nvidia refuerza sus protocolos de seguimiento y cumplimiento para evitar la fuga de tecnología sensible hacia China, mientras que el impacto económico de la salida a bolsa de Anthropic sigue siendo analizado por los mercados tecnológicos ante su repercusión en el ecosistema de startups.",
       "puntos_clave": [
-        "Impacto del cambio de gobierno en España en las expectativas del mercado.",
-        "Efecto de la capitalización de Anthropic en el ecosistema de inversión en IA."
+        "Nvidia intensifica el control de chips para garantizar el cumplimiento de normativas de exportación.",
+        "Inseguridad alimentaria y restricciones sociales denunciadas en comedores comunitarios de Argentina."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La crisis migratoria vuelve a presionar la frontera sur europea con la llegada récord de migrantes a Creta. En el ámbito internacional, destaca el incidente de 14 deportistas franceses detenidos en Chile por daños a un yacimiento arqueológico, mientras los sismos registrados en Alaska e India se saldaron sin víctimas.",
+      "resumen": "La actualidad social y científica se ha visto afectada por desastres naturales y medidas preventivas. Tras un terremoto de importancia en Los Ángeles, las autoridades mantienen la vigilancia ante las más de 100 réplicas registradas. En España, el Gobierno ha activado protocolos frente a las bajas temperaturas, mientras se mantienen debates sobre la educación sexual en las escuelas y la organización de eventos sobre recuperación medioambiental como el del Mar Menor.",
       "puntos_clave": [
-        "Crisis migratoria en el Mediterráneo: más de 1.000 rescatados en Creta.",
-        "Detención de atletas franceses en Chile por vandalismo en sitio patrimonial."
+        "Seguimiento de réplicas tras el sismo en Los Ángeles.",
+        "Activación de planes nacionales de prevención contra el frío en España."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "El debate digital se centra en la seguridad de la criptografía frente a la IA, impulsado por filtraciones de expertos que piden tomar medidas preventivas. Asimismo, la política española es tendencia internacional, con sectores de la derecha global celebrando el resultado electoral del 29N.",
+      "resumen": "Las redes sociales han centrado su atención en dos grandes ejes: el análisis político de la caída del gobierno de coalición en España y la preocupación tecnocrática sobre el futuro de la seguridad cibernética. En plataformas como X, expertos en ciberseguridad discuten activamente sobre la preparación necesaria ante el riesgo que suponen los nuevos modelos de IA con capacidades de ruptura criptográfica.",
       "puntos_clave": [
-        "Debate masivo en X sobre la vulnerabilidad de la seguridad digital ante modelos de IA.",
-        "Viralidad de los resultados electorales en España como referente para la derecha europea."
+        "Especulación y análisis en X sobre las consecuencias del 'terremoto político' en España.",
+        "Debate viral en Reddit y X sobre la urgencia de actualizar la infraestructura criptográfica ante el progreso de la IA."
       ]
     }
   ]
