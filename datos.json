@@ -1,56 +1,61 @@
 {
-  "fecha_actualizacion": "29/11/2026 16:33",
-  "titular_semana": "España vota en unas elecciones generales de récord mientras el auge de la inteligencia artificial reconfigura la industria y la geopolítica",
+  "fecha_actualizacion": "30/11/2026 00:40",
+  "titular_semana": "El Partido Popular gana las elecciones generales en España y suma mayoría absoluta con Vox",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "España celebra este 29 de noviembre unas elecciones generales trascendentales que marcan el arranque del ciclo electoral europeo y definen la continuidad del gobierno de Pedro Sánchez. La jornada ha registrado colas generalizadas y una participación histórica que alcanzó el 45,7% a las 14:00 horas, cinco puntos porcentuales por encima de los comicios de 2023.",
+      "resumen": "El Partido Popular de Alberto Núñez Feijóo ha ganado las elecciones generales del 29 de noviembre, logrando una mayoría suficiente para gobernar mediante un acuerdo con Vox. Pedro Sánchez ha reconocido la derrota del PSOE en una jornada electoral marcada por una alta movilización en comunidades como Cataluña, la recuperación de representación por parte de Vox y la entrada de Adelante Andalucía con cuatro escaños en el Congreso.",
       "puntos_clave": [
-        "La participación electoral marca máximos históricos a mitad de jornada con un 45,7%.",
-        "Los principales líderes políticos han ejercido su voto en una cita clave para la gobernabilidad del país."
+        "El PP se impone en las elecciones generales del 29N y la suma con Vox abre la puerta a la formación de gobierno.",
+        "Pedro Sánchez admite la derrota socialista y felicita a Alberto Núñez Feijóo.",
+        "Vox recupera los 52 diputados en el Congreso y Adelante Andalucía obtiene cuatro escaños."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la inteligencia artificial atraviesa un momento de intensa actividad corporativa, regulatoria y de seguridad. Destaca la salida a bolsa de Anthropic, que levantó 81.000 millones de dólares, junto al recrudecimiento de las tensiones internas en OpenAI y Anthropic por discrepancias entre investigadores y directivos sobre los riesgos de seguridad de modelos frontera no publicados. Paralelamente, OpenAI ha presentado una contrademanda contra Apple por presiones monopolísticas a proveedores.",
+      "resumen": "La industria tecnológica ha estado marcada por la salida a bolsa de Anthropic tras levantar 81.000 millones de dólares, en un contexto de escrutinio técnico tras denuncias de desarrolladores sobre el rendimiento de Claude. Por su parte, OpenAI ha contrademandado a Apple por prácticas restrictivas con proveedores, la FCC ha autorizado a SpaceX desplegar satélites con centros de datos y 42 fiscales generales estadounidenses han bloqueado cautelarmente la venta de historiales de usuarios de Character.AI.",
       "puntos_clave": [
-        "Anthropic completa su debut bursátil captando 81.000 millones de dólares en los mercados.",
-        "Empleados de OpenAI y Anthropic alertan de que nuevos modelos internos son demasiado potentes y reclaman priorizar la seguridad frente a los beneficios.",
-        "La FCC estadounidense autoriza a SpaceX el despliegue de satélites destinados a centros de datos espaciales para computación de IA."
+        "Anthropic protagoniza una salida a bolsa de 81.000 millones de dólares y desmiente alteraciones intencionadas en el código generado por Claude.",
+        "OpenAI presenta una contrademanda contra Apple acusándola de presionar ilegalmente a suministradores.",
+        "La FCC estadounidense autoriza el plan de SpaceX para ubicar hasta un millón de satélites con funciones de computación e IA en órbita.",
+        "Jensen Huang, director ejecutivo de Nvidia, comparece ante el Congreso de Estados Unidos en el marco de la regulación del sector."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "El escenario internacional se ve marcado por la escalada en el este de Europa y la parálisis política en Oriente Próximo. Ucrania ha ejecutado una ofensiva masiva con un millar de drones contra territorio ruso, alcanzando una infraestructura química estratégica. En Israel, las negociaciones entre Benjamin Netanyahu y Gadi Eisenkot para constituir un gabinete de unidad nacional concluyeron sin avances ni nuevos contactos previstos.",
+      "resumen": "En Oriente Próximo, las conversaciones en Israel para un gobierno de coalición entre Benjamin Netanyahu y Gadi Eisenkot no han fructificado de momento, coincidiendo con la aprobación israelí de un despliegue piloto de fuerzas internacionales en Gaza. En Europa, la ciudadanía suiza ha aprobado en referéndum flexibilizar las exportaciones de material bélico, mientras en los Balcanes se registran protestas contra el gobierno de Albania.",
       "puntos_clave": [
-        "Ucrania lanza un ataque con alrededor de 1.000 drones contra instalaciones industriales y químicas en Rusia.",
-        "Fracasa el intento de coalición de unidad nacional en Israel entre Benjamin Netanyahu y sus rivales políticos.",
-        "Suiza aprueba mediante referéndum suavizar sus estrictas restricciones históricas a la exportación de material bélico."
+        "Israel autoriza una fuerza internacional piloto en la Franja de Gaza y concluye sin acuerdo inmediato la ronda de unidad entre Netanyahu y Eisenkot.",
+        "Suiza vota a favor de flexibilizar sus normas sobre exportación de armamento a terceros países.",
+        "La oposición taiwanesa revalida la alcaldía de Taipéi frente al candidato crítico con Pekín.",
+        "Filipinas inicia el juicio por los crímenes derivados de la campaña antidroga del expresidente Duterte."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Las cadenas de suministro tecnológicas y la movilidad laboral exterior concentran la atención económica. Nvidia ha pausado temporalmente los envíos de semiconductores avanzados hacia el sudeste asiático en respuesta a las revisiones regulatorias, mientras que Alemania recurre de forma creciente a acuerdos laborales con India para subsanar su grave déficit estructural de mano de obra cualificada.",
+      "resumen": "La economía europea muestra señales de debilidad con la entrada de Francia en recesión técnica tras encadenar dos trimestres de retroceso en su producto interior bruto. En el plano comercial, Estados Unidos ha amenazado con aranceles del 25% a Corea del Sur por la producción de semiconductores, mientras en el sector energético la justicia ha desestimado las alegaciones argentinas contra las perforaciones petrolíferas británicas en las islas Malvinas.",
       "puntos_clave": [
-        "Nvidia paraliza el suministro de chips avanzados con destino al sudeste asiático.",
-        "Alemania intensifica la contratación de trabajadores de India para mitigar la escasez de profesionales en sectores clave."
+        "Francia entra en recesión técnica tras acumular dos trimestres consecutivos de caída del PIB.",
+        "La Administración estadounidense amenaza con imponer un 25% de aranceles al sector de microchips surcoreano.",
+        "La justicia británica rechaza el intento de Argentina de paralizar los proyectos de exploración petrolera en las Malvinas."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La actualidad social y sanitaria está marcada por la gravedad del brote de ébola en la República Democrática del Congo, que ha provocado ya más de 6.000 víctimas mortales. En el plano cultural, el mundo de la música despide a Mike Love, cofundador y vocalista de The Beach Boys, fallecido a los 85 años, mientras que el sur de California ha registrado un terremoto de magnitud 5,0 con epicentro cercano a Los Ángeles.",
+      "resumen": "La crisis sanitaria en la República Democrática del Congo se agrava con más de 6.000 muertes confirmadas por el brote de ébola. Paralelamente, la presión migratoria en el Mediterráneo oriental se intensifica con el desembarco de 2.000 personas en Creta en un solo fin de semana, mientras la investigación biotecnológica avanza en el desarrollo de sensores médicos no invasivos integrados en lentes de contacto y vendajes inteligentes.",
       "puntos_clave": [
-        "El brote de ébola en la República Democrática del Congo supera los 6.000 fallecidos ante la alerta sanitaria internacional.",
-        "Fallece a los 85 años Mike Love, histórico cofundador de la banda estadounidense The Beach Boys.",
-        "Un seísmo de magnitud 5,0 sacude el área metropolitana de Los Ángeles sin causar víctimas de gravedad."
+        "El brote de ébola en la República Democrática del Congo supera las 6.000 víctimas mortales.",
+        "Grecia registra la llegada de aproximadamente 2.000 migrantes en embarcaciones precarias a la isla de Creta.",
+        "Avances en electrónica biomédica para monitorización de salud a través de lentes y apósitos inteligentes."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La conversación digital en X y foros técnicos se ha centrado en los rumores citados por el científico de la computación Scott Aaronson, según los cuales OpenAI o Anthropic habrían hallado un algoritmo de factorización de enteros en tiempo polinomial capaz de vulnerar la criptografía moderna. Este debate ha desatado discusiones sobre la resiliencia técnica de la red Bitcoin y el cifrado asimétrico.",
+      "resumen": "Las redes sociales han concentrado su atención en el resultado de los comicios en España y sus implicaciones para el equilibrio político en la Unión Europea. En el ámbito técnico de Reddit y X, la discusión gira en torno a presuntas incidencias en el uso de Claude para aprendizaje automático y debates sobre el alcance real de algoritmos de IA en el descifrado criptográfico y la seguridad de las cadenas de bloques.",
       "puntos_clave": [
-        "Debate masivo en redes sobre el supuesto impacto de modelos avanzados de IA en el descifrado de algoritmos criptográficos globales.",
-        "Comunidades técnicas y financieras evalúan la seguridad de los esquemas de firmas digitales y la custodia de activos digitales."
+        "El viraje político en España y la configuración del futuro gobierno concentran el debate geopolítico en redes.",
+        "Comunidades de desarrollo debaten fallos reportados en modelos de lenguaje aplicados a flujos de trabajo de Machine Learning.",
+        "Discusión en X sobre las implicaciones de hipotéticos avances en criptoanálisis teórico frente a sistemas de cifrado y redes como Bitcoin."
       ]
     }
   ]
