@@ -1,61 +1,53 @@
 {
-  "fecha_actualizacion": "30/11/2026 00:40",
-  "titular_semana": "El Partido Popular gana las elecciones generales en España y suma mayoría absoluta con Vox",
+  "fecha_actualizacion": "30/11/2026 09:18",
+  "titular_semana": "El Partido Popular gana las elecciones generales en España con el apoyo de Vox mientras la tensión geopolítica escala en Oriente Próximo",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El Partido Popular de Alberto Núñez Feijóo ha ganado las elecciones generales del 29 de noviembre, logrando una mayoría suficiente para gobernar mediante un acuerdo con Vox. Pedro Sánchez ha reconocido la derrota del PSOE en una jornada electoral marcada por una alta movilización en comunidades como Cataluña, la recuperación de representación por parte de Vox y la entrada de Adelante Andalucía con cuatro escaños en el Congreso.",
+      "resumen": "El Partido Popular ha ganado las elecciones generales con una amplia mayoría que le permitirá gobernar mediante un acuerdo con Vox. El presidente saliente, Pedro Sánchez, ha admitido su derrota, marcando un cambio de ciclo político tras una jornada electoral con alta participación. El PP también ha revalidado su mayoría absoluta en el Senado.",
       "puntos_clave": [
-        "El PP se impone en las elecciones generales del 29N y la suma con Vox abre la puerta a la formación de gobierno.",
-        "Pedro Sánchez admite la derrota socialista y felicita a Alberto Núñez Feijóo.",
-        "Vox recupera los 52 diputados en el Congreso y Adelante Andalucía obtiene cuatro escaños."
+        "Victoria electoral del PP con el respaldo necesario de Vox para formar gobierno.",
+        "Reconocimiento de la derrota por parte del PSOE tras el recuento del 29N."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria tecnológica ha estado marcada por la salida a bolsa de Anthropic tras levantar 81.000 millones de dólares, en un contexto de escrutinio técnico tras denuncias de desarrolladores sobre el rendimiento de Claude. Por su parte, OpenAI ha contrademandado a Apple por prácticas restrictivas con proveedores, la FCC ha autorizado a SpaceX desplegar satélites con centros de datos y 42 fiscales generales estadounidenses han bloqueado cautelarmente la venta de historiales de usuarios de Character.AI.",
+      "resumen": "El sector vive un clima de tensión interna y escrutinio regulatorio. Empleados de OpenAI y Anthropic han manifestado preocupaciones sobre la priorización de beneficios frente a la seguridad en el desarrollo de modelos avanzados. Paralelamente, circulan rumores sobre posibles avances en criptoanálisis teórico que han puesto en alerta a expertos en seguridad digital.",
       "puntos_clave": [
-        "Anthropic protagoniza una salida a bolsa de 81.000 millones de dólares y desmiente alteraciones intencionadas en el código generado por Claude.",
-        "OpenAI presenta una contrademanda contra Apple acusándola de presionar ilegalmente a suministradores.",
-        "La FCC estadounidense autoriza el plan de SpaceX para ubicar hasta un millón de satélites con funciones de computación e IA en órbita.",
-        "Jensen Huang, director ejecutivo de Nvidia, comparece ante el Congreso de Estados Unidos en el marco de la regulación del sector."
+        "Conflicto interno en OpenAI y Anthropic por la gestión de riesgos frente al lucro.",
+        "Rumores técnicos sobre posibles avances en algoritmos de factorización de enteros."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "En Oriente Próximo, las conversaciones en Israel para un gobierno de coalición entre Benjamin Netanyahu y Gadi Eisenkot no han fructificado de momento, coincidiendo con la aprobación israelí de un despliegue piloto de fuerzas internacionales en Gaza. En Europa, la ciudadanía suiza ha aprobado en referéndum flexibilizar las exportaciones de material bélico, mientras en los Balcanes se registran protestas contra el gobierno de Albania.",
+      "resumen": "La inestabilidad en el golfo Pérsico se intensifica tras informaciones sobre ataques a barcos iraníes por parte de EE. UU. en el estrecho de Ormuz, mientras Israel busca endurecer la postura de la administración Trump ante Irán. En Asia, China ha confirmado la próxima visita de Kim Jong-un, reafirmando sus lazos bilaterales.",
       "puntos_clave": [
-        "Israel autoriza una fuerza internacional piloto en la Franja de Gaza y concluye sin acuerdo inmediato la ronda de unidad entre Netanyahu y Eisenkot.",
-        "Suiza vota a favor de flexibilizar sus normas sobre exportación de armamento a terceros países.",
-        "La oposición taiwanesa revalida la alcaldía de Taipéi frente al candidato crítico con Pekín.",
-        "Filipinas inicia el juicio por los crímenes derivados de la campaña antidroga del expresidente Duterte."
+        "Aumento de la tensión bélica en el estrecho de Ormuz y presión diplomática sobre Irán.",
+        "Próxima visita de Estado del líder norcoreano Kim Jong-un a China."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La economía europea muestra señales de debilidad con la entrada de Francia en recesión técnica tras encadenar dos trimestres de retroceso en su producto interior bruto. En el plano comercial, Estados Unidos ha amenazado con aranceles del 25% a Corea del Sur por la producción de semiconductores, mientras en el sector energético la justicia ha desestimado las alegaciones argentinas contra las perforaciones petrolíferas británicas en las islas Malvinas.",
+      "resumen": "Los mercados siguen de cerca la consolidación de nuevas alianzas políticas en España y su impacto económico, mientras el sector tecnológico global reacciona a las constantes demandas y reestructuraciones corporativas, destacando el impacto de la salida a bolsa de Anthropic.",
       "puntos_clave": [
-        "Francia entra en recesión técnica tras acumular dos trimestres consecutivos de caída del PIB.",
-        "La Administración estadounidense amenaza con imponer un 25% de aranceles al sector de microchips surcoreano.",
-        "La justicia británica rechaza el intento de Argentina de paralizar los proyectos de exploración petrolera en las Malvinas."
+        "Impacto del cambio de gobierno en España en las expectativas del mercado.",
+        "Efecto de la capitalización de Anthropic en el ecosistema de inversión en IA."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La crisis sanitaria en la República Democrática del Congo se agrava con más de 6.000 muertes confirmadas por el brote de ébola. Paralelamente, la presión migratoria en el Mediterráneo oriental se intensifica con el desembarco de 2.000 personas en Creta en un solo fin de semana, mientras la investigación biotecnológica avanza en el desarrollo de sensores médicos no invasivos integrados en lentes de contacto y vendajes inteligentes.",
+      "resumen": "La crisis migratoria vuelve a presionar la frontera sur europea con la llegada récord de migrantes a Creta. En el ámbito internacional, destaca el incidente de 14 deportistas franceses detenidos en Chile por daños a un yacimiento arqueológico, mientras los sismos registrados en Alaska e India se saldaron sin víctimas.",
       "puntos_clave": [
-        "El brote de ébola en la República Democrática del Congo supera las 6.000 víctimas mortales.",
-        "Grecia registra la llegada de aproximadamente 2.000 migrantes en embarcaciones precarias a la isla de Creta.",
-        "Avances en electrónica biomédica para monitorización de salud a través de lentes y apósitos inteligentes."
+        "Crisis migratoria en el Mediterráneo: más de 1.000 rescatados en Creta.",
+        "Detención de atletas franceses en Chile por vandalismo en sitio patrimonial."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han concentrado su atención en el resultado de los comicios en España y sus implicaciones para el equilibrio político en la Unión Europea. En el ámbito técnico de Reddit y X, la discusión gira en torno a presuntas incidencias en el uso de Claude para aprendizaje automático y debates sobre el alcance real de algoritmos de IA en el descifrado criptográfico y la seguridad de las cadenas de bloques.",
+      "resumen": "El debate digital se centra en la seguridad de la criptografía frente a la IA, impulsado por filtraciones de expertos que piden tomar medidas preventivas. Asimismo, la política española es tendencia internacional, con sectores de la derecha global celebrando el resultado electoral del 29N.",
       "puntos_clave": [
-        "El viraje político en España y la configuración del futuro gobierno concentran el debate geopolítico en redes.",
-        "Comunidades de desarrollo debaten fallos reportados en modelos de lenguaje aplicados a flujos de trabajo de Machine Learning.",
-        "Discusión en X sobre las implicaciones de hipotéticos avances en criptoanálisis teórico frente a sistemas de cifrado y redes como Bitcoin."
+        "Debate masivo en X sobre la vulnerabilidad de la seguridad digital ante modelos de IA.",
+        "Viralidad de los resultados electorales en España como referente para la derecha europea."
       ]
     }
   ]
