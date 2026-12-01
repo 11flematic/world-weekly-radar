@@ -1,53 +1,53 @@
 {
-  "fecha_actualizacion": "30/11/2026 16:49",
-  "titular_semana": "Dimisión de Pedro Sánchez tras el 29-N y gran avance de la IA en seguridad digital",
+  "fecha_actualizacion": "01/12/2026 01:00",
+  "titular_semana": "Crisis política en España tras la derrota electoral del PSOE y debate global sobre la seguridad de la IA",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La escena política española sufre una transformación radical tras la derrota electoral del PSOE el 29 de noviembre, que ha desembocado en la dimisión de Pedro Sánchez como secretario general y su renuncia al acta de diputado. El escenario actual se centra en las negociaciones entre el Partido Popular y Vox para formar una coalición de gobierno, ante la expectativa de un cambio de ciclo político apoyado por líderes conservadores europeos como Giorgia Meloni.",
+      "resumen": "España afronta un cambio de ciclo político tras la derrota electoral del PSOE el 29 de noviembre, provocando la dimisión de Pedro Sánchez como secretario general y su renuncia al acta de diputado. El Partido Popular lidera las conversaciones para formar Gobierno, previéndose la constitución de las Cortes para finales de diciembre.",
       "puntos_clave": [
-        "Dimisión de Pedro Sánchez tras los resultados electorales del 29-N.",
-        "Inicio de contactos entre PP y Vox para la formación de un Ejecutivo de coalición."
+        "Pedro Sánchez abandona el liderazgo del PSOE tras los resultados del 29-N.",
+        "El PP negocia coaliciones mientras los sectores sindicales y sociales expresan preocupación por los posibles retrocesos en derechos."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "Semana marcada por la cautela ante el desarrollo de modelos de IA con capacidades críticas. Anthropic ha retrasado su próximo modelo y su CEO, Dario Amodei, presiona por una regulación estricta. Ha ganado relevancia un informe sobre un avance teórico en criptoanálisis presentado en el MIT, que ha generado debate en redes sobre la necesidad de actualizar la seguridad digital global. Paralelamente, empresas como Amazon, Apple y Nvidia ajustan sus estrategias y controles de exportación.",
+      "resumen": "El sector de la IA vive una semana de alta tensión marcada por el debate sobre la seguridad. Anthropic y OpenAI han solicitado regulaciones federales más estrictas, mientras Anthropic retrasa el lanzamiento de su próximo modelo por preocupaciones de seguridad. Además, ha surgido una intensa controversia técnica ante informes sobre posibles avances en la capacidad de la IA para comprometer estándares de cifrado actuales.",
       "puntos_clave": [
-        "Debate técnico por un presunto avance de IA en el ámbito del criptoanálisis.",
-        "Anthropic retrasa nuevos lanzamientos e intensifica el lobby por la seguridad regulatoria."
+        "Llamamientos conjuntos de CEOs de IA para frenar el despliegue acelerado de modelos frontera.",
+        "Debate técnico en la comunidad criptográfica sobre la capacidad de modelos avanzados para descifrar comunicaciones protegidas."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La justicia internacional y los movimientos internos en diversos países han marcado la semana. El expresidente francés Nicolas Sarkozy ha sido condenado a cinco años de cárcel por financiación ilegal, mientras que en Filipinas, Rodrigo Duterte se ha declarado no culpable ante la Corte Penal Internacional por crímenes contra la humanidad. En el norte de Europa, Ulf Kristersson ha sido reelegido primer ministro de Suecia tras la incapacidad de la izquierda para articular un gobierno.",
+      "resumen": "Destacan movimientos significativos en el escenario internacional con la visita de Estado de Kim Jong-un a Pekín, la primera en cuatro décadas, y el endurecimiento de las fronteras europeas con el cierre del paso Estonia-Rusia. Asimismo, el ámbito judicial internacional registra avances con la condena a Nicolas Sarkozy por financiación ilícita y el nombramiento de una magistrada española en el Tribunal Penal Internacional.",
       "puntos_clave": [
-        "Condena definitiva a Nicolas Sarkozy por el caso Libia.",
-        "Reelección de Ulf Kristersson en Suecia y proceso judicial contra Duterte en la CPI."
+        "Kim Jong-un y Xi Jinping refuerzan la alianza entre Corea del Norte y China.",
+        "Estonia blinda su frontera ante el aumento de la tensión con el Kremlin."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La actividad económica se ve condicionada por las tensiones geopolíticas y el escrutinio sobre la industria de semiconductores. Nvidia refuerza sus protocolos de seguimiento y cumplimiento para evitar la fuga de tecnología sensible hacia China, mientras que el impacto económico de la salida a bolsa de Anthropic sigue siendo analizado por los mercados tecnológicos ante su repercusión en el ecosistema de startups.",
+      "resumen": "La inestabilidad política y los conflictos armados continúan afectando a las cadenas de suministro y mercados de materias primas. Mientras la oposición en Venezuela (María Corina Machado) presenta un programa orientado a la atracción de inversión, la industria tecnológica mundial reajusta sus políticas de cumplimiento para exportación de chips ante las crecientes restricciones geopolíticas.",
       "puntos_clave": [
-        "Nvidia intensifica el control de chips para garantizar el cumplimiento de normativas de exportación.",
-        "Inseguridad alimentaria y restricciones sociales denunciadas en comedores comunitarios de Argentina."
+        "Nvidia refuerza sus sistemas de tracking y contratación para cumplir con controles de exportación.",
+        "El sector del ámbar sufre el impacto directo de la prolongación de los conflictos en el Este de Europa."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La actualidad social y científica se ha visto afectada por desastres naturales y medidas preventivas. Tras un terremoto de importancia en Los Ángeles, las autoridades mantienen la vigilancia ante las más de 100 réplicas registradas. En España, el Gobierno ha activado protocolos frente a las bajas temperaturas, mientras se mantienen debates sobre la educación sexual en las escuelas y la organización de eventos sobre recuperación medioambiental como el del Mar Menor.",
+      "resumen": "La ONU ha advertido sobre un incremento alarmante en el uso de herramientas de inteligencia artificial y redes sociales para la captación de víctimas de trata de personas. En el ámbito científico, el uso de IA aplicada a la química está permitiendo descubrimientos acelerados que la comunidad académica califica como un cambio de paradigma en el método científico.",
       "puntos_clave": [
-        "Seguimiento de réplicas tras el sismo en Los Ángeles.",
-        "Activación de planes nacionales de prevención contra el frío en España."
+        "Alerta de la ONU contra la explotación de vulnerabilidades digitales en redes de trata.",
+        "La IA acelera el descubrimiento de nuevos materiales mediante 'ciencia alienígena' o no convencional."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han centrado su atención en dos grandes ejes: el análisis político de la caída del gobierno de coalición en España y la preocupación tecnocrática sobre el futuro de la seguridad cibernética. En plataformas como X, expertos en ciberseguridad discuten activamente sobre la preparación necesaria ante el riesgo que suponen los nuevos modelos de IA con capacidades de ruptura criptográfica.",
+      "resumen": "En plataformas como X y Reddit, el debate se centra en la incertidumbre sobre la ciberseguridad ante el avance de las capacidades de descifrado por IA. Se discuten protocolos de respuesta (similares a simulacros de terremotos) para empresas ante posibles vulnerabilidades críticas.",
       "puntos_clave": [
-        "Especulación y análisis en X sobre las consecuencias del 'terremoto político' en España.",
-        "Debate viral en Reddit y X sobre la urgencia de actualizar la infraestructura criptográfica ante el progreso de la IA."
+        "Tendencia al 'ejercicio de preparación' digital ante la posibilidad de una rotura del cifrado global.",
+        "Especulación sobre las implicaciones reales de los hallazgos presentados en el Lattice Frontier Workshop."
       ]
     }
   ]
