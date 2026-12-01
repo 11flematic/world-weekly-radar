@@ -1,53 +1,53 @@
 {
-  "fecha_actualizacion": "01/12/2026 01:00",
-  "titular_semana": "Crisis política en España tras la derrota electoral del PSOE y debate global sobre la seguridad de la IA",
+  "fecha_actualizacion": "01/12/2026 10:24",
+  "titular_semana": "Renuncia de Pedro Sánchez tras las elecciones y tensión global por avances en IA y criptografía",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "España afronta un cambio de ciclo político tras la derrota electoral del PSOE el 29 de noviembre, provocando la dimisión de Pedro Sánchez como secretario general y su renuncia al acta de diputado. El Partido Popular lidera las conversaciones para formar Gobierno, previéndose la constitución de las Cortes para finales de diciembre.",
+      "resumen": "Tras la victoria del PP en las elecciones generales, Pedro Sánchez ha presentado su dimisión como líder del PSOE y su renuncia al acta de diputado. El partido se encuentra en pleno proceso de negociación para establecer una gestora que garantice la estabilidad interna ante las próximas elecciones municipales, mientras líderes internacionales han reconocido el triunfo de Alberto Núñez Feijóo.",
       "puntos_clave": [
-        "Pedro Sánchez abandona el liderazgo del PSOE tras los resultados del 29-N.",
-        "El PP negocia coaliciones mientras los sectores sindicales y sociales expresan preocupación por los posibles retrocesos en derechos."
+        "Dimisión de Pedro Sánchez tras los resultados electorales.",
+        "Inicio de conversaciones para la creación de una comisión gestora en el PSOE."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la IA vive una semana de alta tensión marcada por el debate sobre la seguridad. Anthropic y OpenAI han solicitado regulaciones federales más estrictas, mientras Anthropic retrasa el lanzamiento de su próximo modelo por preocupaciones de seguridad. Además, ha surgido una intensa controversia técnica ante informes sobre posibles avances en la capacidad de la IA para comprometer estándares de cifrado actuales.",
+      "resumen": "La industria vive un momento de alta volatilidad tras la salida a bolsa de Anthropic, que alcanzó una valoración de 81.000 millones de dólares, mientras sus directivos y los de OpenAI instan a una mayor regulación. La preocupación se centra en avances teóricos en criptoanálisis que podrían amenazar la seguridad digital actual, provocando una llamada generalizada a reforzar los protocolos de ciberseguridad.",
       "puntos_clave": [
-        "Llamamientos conjuntos de CEOs de IA para frenar el despliegue acelerado de modelos frontera.",
-        "Debate técnico en la comunidad criptográfica sobre la capacidad de modelos avanzados para descifrar comunicaciones protegidas."
+        "Debate sobre riesgos de seguridad tras el descubrimiento de vulnerabilidades en cifrado.",
+        "Debú bursátil de Anthropic con gran éxito de captación de capital."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Destacan movimientos significativos en el escenario internacional con la visita de Estado de Kim Jong-un a Pekín, la primera en cuatro décadas, y el endurecimiento de las fronteras europeas con el cierre del paso Estonia-Rusia. Asimismo, el ámbito judicial internacional registra avances con la condena a Nicolas Sarkozy por financiación ilícita y el nombramiento de una magistrada española en el Tribunal Penal Internacional.",
+      "resumen": "El escenario internacional se ve marcado por la visita de Estado de Kim Jong-un a Pekín para reforzar lazos con Xi Jinping, la primera en 44 años. Paralelamente, persisten las tensiones en Oriente Próximo con la ruptura de las negociaciones de gobierno en Israel, y en Europa, Emmanuel Macron ha solicitado a Donald Trump evitar cualquier interferencia en los procesos electorales franceses.",
       "puntos_clave": [
-        "Kim Jong-un y Xi Jinping refuerzan la alianza entre Corea del Norte y China.",
-        "Estonia blinda su frontera ante el aumento de la tensión con el Kremlin."
+        "Cumbre entre Kim Jong-un y Xi Jinping en Pekín.",
+        "Ruptura de negociaciones para formar gobierno en Israel."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La inestabilidad política y los conflictos armados continúan afectando a las cadenas de suministro y mercados de materias primas. Mientras la oposición en Venezuela (María Corina Machado) presenta un programa orientado a la atracción de inversión, la industria tecnológica mundial reajusta sus políticas de cumplimiento para exportación de chips ante las crecientes restricciones geopolíticas.",
+      "resumen": "El sector tecnológico continúa atrayendo inversiones masivas con rondas de financiación millonarias, como los 500 millones de dólares obtenidos por Aries Global. A nivel social, destaca la crisis de vivienda en Portugal, donde la especulación inmobiliaria está alterando la estructura económica y social de Lisboa, y las protestas en Bolivia por el desabastecimiento de combustible.",
       "puntos_clave": [
-        "Nvidia refuerza sus sistemas de tracking y contratación para cumplir con controles de exportación.",
-        "El sector del ámbar sufre el impacto directo de la prolongación de los conflictos en el Este de Europa."
+        "Inversión masiva en startups de IA a pesar de la cautela de algunos fondos.",
+        "Impacto de la crisis de vivienda y energía en economías locales."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La ONU ha advertido sobre un incremento alarmante en el uso de herramientas de inteligencia artificial y redes sociales para la captación de víctimas de trata de personas. En el ámbito científico, el uso de IA aplicada a la química está permitiendo descubrimientos acelerados que la comunidad académica califica como un cambio de paradigma en el método científico.",
+      "resumen": "California se mantiene en alerta máxima ante la llegada de tormentas potencialmente peligrosas, mientras que en el ámbito legal, un juez estadounidense ha suspendido temporalmente la ejecución del autor de la matanza de Fort Hood. En cultura, la Unesco ha integrado diversas tradiciones internacionales, incluyendo la cocina china y los recados mayas, como nuevo patrimonio inmaterial de la humanidad.",
       "puntos_clave": [
-        "Alerta de la ONU contra la explotación de vulnerabilidades digitales en redes de trata.",
-        "La IA acelera el descubrimiento de nuevos materiales mediante 'ciencia alienígena' o no convencional."
+        "Alerta de emergencia por tormentas severas en Los Ángeles.",
+        "Suspensión judicial de la ejecución por fusilamiento de Nidal Hasan."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "En plataformas como X y Reddit, el debate se centra en la incertidumbre sobre la ciberseguridad ante el avance de las capacidades de descifrado por IA. Se discuten protocolos de respuesta (similares a simulacros de terremotos) para empresas ante posibles vulnerabilidades críticas.",
+      "resumen": "La conversación digital se centra en la incertidumbre sobre la seguridad del cifrado ante la IA y la incertidumbre política en España, con perfiles del sector cultural comentando el fin del mandato socialista. Expertos y tecnólogos en plataformas como X debaten sobre la necesidad de simulacros de seguridad digital ante posibles vulnerabilidades futuras.",
       "puntos_clave": [
-        "Tendencia al 'ejercicio de preparación' digital ante la posibilidad de una rotura del cifrado global.",
-        "Especulación sobre las implicaciones reales de los hallazgos presentados en el Lattice Frontier Workshop."
+        "Debate técnico sobre la vulnerabilidad de la criptografía actual frente a la IA.",
+        "Reacciones políticas y sociales en redes ante el cambio de gobierno en España."
       ]
     }
   ]
