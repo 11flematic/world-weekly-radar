@@ -1,53 +1,64 @@
 {
-  "fecha_actualizacion": "02/12/2026 10:18",
-  "titular_semana": "El fallecimiento de Warren Buffett y la tensión geopolítica marcan una semana de transición política y avances en IA",
+  "fecha_actualizacion": "02/12/2026 17:42",
+  "titular_semana": "Rusia intensifica los ataques en Ucrania tras las advertencias de EE. UU. sobre la expansión del conflicto y fallece el magnate Warren Buffett",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El panorama político nacional se centra en el proceso de traspaso de poderes y las negociaciones para la formación de gobierno. Mientras el ejecutivo saliente apuesta por una transición ejemplar, el Partido Popular afronta presiones internas de sus barones para formalizar una coalición con Vox, cuya agenda incluye propuestas controvertidas sobre inmigración.",
+      "resumen": "La actualidad política española está marcada por la solicitud de la UCO al juez para investigar la implicación de Pedro Sánchez en el 'caso Leire Díez', mientras se suceden movimientos internos en el PSOE y el anuncio de la dimisión de José Félix Tezanos al frente del CIS. En lo económico, el paro descendió en 4.234 personas en noviembre, registrando su menor caída en este mes en seis años. Asimismo, la jota aragonesa ha sido declarada Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO.",
       "puntos_clave": [
-        "Debate interno en el PP sobre la integración de Vox en el Gobierno.",
-        "El Gobierno en funciones prioriza un traspaso de poderes ordenado."
+        "La UCO pide investigar la relación del presidente del Gobierno con la trama del 'caso Leire Díez'.",
+        "Dimisión de José Félix Tezanos como presidente del CIS y debate interno sobre el futuro liderazgo en el PSOE.",
+        "El desempleo cae en 4.234 personas en noviembre, el menor descenso en dicho mes desde 2020.",
+        "La UNESCO declara la jota Patrimonio Cultural Inmaterial de la Humanidad."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria tecnológica atraviesa una semana convulsa marcada por el interrogatorio al CEO de Nvidia, Jensen Huang, ante el Congreso de EE.UU. por supuesta negligencia en seguridad, y por la quiebra de Character.AI, que planea vender datos de usuarios. En paralelo, empresas como Google y Anthropic ajustan sus políticas de privacidad y entrenamiento.",
+      "resumen": "El sector de la inteligencia artificial afronta una fuerte presión regulatoria y de seguridad. La FTC estadounidense ha abierto una investigación sobre OpenAI y Anthropic, cuyos directivos han solicitado públicamente regulación federal. Mientras Anthropic ha paralizado el entrenamiento de su nuevo modelo tras revelar avances en criptoanálisis teórico, plataformas como Instagram anuncian restricciones al contenido hiperrealista generado por IA que carezca de etiqueta explícita.",
       "puntos_clave": [
-        "Jensen Huang admite errores ante el Congreso en medio de un escándalo de seguridad.",
-        "Character.AI se declara en bancarrota y planea la venta de datos de usuarios."
+        "La FTC investiga a Anthropic y OpenAI mientras sus directivos reclaman un marco regulatorio estatal.",
+        "Anthropic frena el entrenamiento de su último modelo por motivos de seguridad tras investigaciones sobre criptografía en el MIT.",
+        "Instagram bloqueará en sus recomendaciones todo contenido realista generado por IA que no esté debidamente etiquetado.",
+        "Google habilitará la opción de desvincular el entrenamiento de IA sin perder el historial de búsqueda del usuario."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Las tensiones globales se recrudecen con la alerta sobre la posible extensión del conflicto en Ucrania y la profundización de los lazos estratégicos entre China y Corea del Norte. Estados Unidos vigila además las capacidades espaciales chinas y la inestabilidad en Oriente Próximo tras promesas políticas de alto nivel en Israel.",
+      "resumen": "La guerra en Ucrania se recrudece con bombardeos rusos sobre Kiev y Járkov que han afectado al entorno de la Embajada de Alemania. El secretario de Estado de EE. UU., Marco Rubio, advierte del riesgo inminente de que el conflicto se extienda a países vecinos, mientras la OTAN mantiene discrepancias sobre los pasos a seguir. En Asia, Corea del Norte y China estrechan sus lazos estratégicos tras la visita de Kim Jong-un, y EE. UU. perfila una nueva estrategia para el Ártico.",
       "puntos_clave": [
-        "Alerta internacional ante una posible expansión de la guerra en Ucrania.",
-        "Fortalecimiento de la alianza estratégica entre China y Corea del Norte."
+        "Ataques rusos causan víctimas mortales en Kiev y Járkov y provocan daños en las inmediaciones de la Embajada alemana.",
+        "Marco Rubio advierte a los aliados de que la guerra en Ucrania corre el riesgo de extenderse internacionalmente.",
+        "Kim Jong-un realiza su primera visita oficial a China para consolidar la alianza militar y diplomática entre ambos países.",
+        "Israel desmantela varios asentamientos en Cisjordania tras las severas críticas del Papa por los ataques a iglesias."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El mundo financiero despide a Warren Buffett, figura clave de la inversión global, a los 96 años. En el ámbito energético, Europa incrementa la adquisición de gas natural licuado ruso antes de la entrada en vigor de nuevas prohibiciones, mientras sectores como el aeroespacial y el de chips integran ambiciosos proyectos de infraestructura orbital.",
+      "resumen": "El mundo financiero despide al célebre inversor Warren Buffett, presidente de Berkshire Hathaway, fallecido a los 96 años dejando un enorme legado económico. En el ámbito industrial europeo, Ford confirma el cierre definitivo de su histórica fábrica de vehículos en Colonia. Por otro lado, Uruguay acoge el primer Foro Empresarial Mercosur-Unión Europea con el objetivo de reforzar las alianzas de comercio e inversión entre ambos bloques.",
       "puntos_clave": [
-        "Fallecimiento de Warren Buffett, el 'Oráculo de Omaha'.",
-        "Europa mantiene sus compras de GNL ruso a pesar de las inminentes restricciones."
+        "Fallece a los 96 años Warren Buffett, referente histórico de la inversión global y presidente de Berkshire Hathaway.",
+        "Cierre definitivo de la emblemática planta de automóviles de Ford en Colonia, Alemania.",
+        "Punta del Este acoge el primer Foro Empresarial entre el Mercosur y la Unión Europea.",
+        "Reliance Jio y Accenture sellan un acuerdo de 480 millones de dólares para competir en el mercado de IA empresarial en EE. UU."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La emergencia climática se manifiesta con virulencia en la Amazonía, que registra una ola récord de incendios, y en el sur de California, azotado por graves inundaciones. En el ámbito cultural, el mundo del cine despide al actor Michael Caine.",
+      "resumen": "Inundaciones de gran magnitud en la Franja de Gaza han anegado centros hospitalarios, escuelas y más de 20.000 tiendas de campaña de personas desplazadas. En Bangladesh, el éxodo rural masivo por causas climáticas y económicas sitúa a su capital, Daca, al borde del colapso. En el ámbito científico y tecnológico, se ha comunicado la muerte de James T. Russell, pionero del almacenamiento óptico-digital fundamental para la creación del CD y el DVD.",
       "puntos_clave": [
-        "Incendios récord en la Amazonía brasileña.",
-        "Graves inundaciones y operaciones de rescate en el sur de California."
+        "Graves inundaciones en Gaza anegan infraestructuras básicas y más de 20.000 campamentos de desplazados.",
+        "Fallece a los 95 años James T. Russell, físico e inventor clave en el desarrollo de la tecnología CD y DVD.",
+        "El masivo éxodo rural provocado por la crisis climática amenaza con colapsar las infraestructuras de Daca (Bangladesh).",
+        "Investigan un caso de fraude masivo en Sudáfrica tras hallar 122 cadáveres en una funeraria de Ciudad del Cabo."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "El debate digital se concentra en las implicaciones éticas de la IA, especialmente tras el escándalo de Nvidia y la crisis de privacidad en plataformas sociales. La viabilidad del modelo de negocio basado en la venta de datos de usuarios es el tema central en comunidades tecnológicas.",
+      "resumen": "El foco del debate en redes como X y Reddit se sitúa en las investigaciones sobre criptografía presentadas por Anthropic en el MIT, provocando llamamientos entre la comunidad técnica a revisar los protocolos de ciberseguridad. Asimismo, la tensión vivida durante la comparecencia parlamentaria del CEO de Nvidia, Jensen Huang, y las reacciones al fallecimiento de Warren Buffett encabezan las tendencias tecnológicas y financieras.",
       "puntos_clave": [
-        "Críticas sobre la falta de transparencia en la seguridad de Nvidia.",
-        "Preocupación masiva por el uso comercial de datos personales tras la quiebra de startups de IA."
+        "Intenso debate en X sobre el alcance real de los avances teóricos de la IA en el descifrado de datos de seguridad.",
+        "Reacciones encontradas en la comunidad tecnológica ante el tenso interrogatorio del Congreso de EE. UU. a Jensen Huang.",
+        "Muestras de pésame e historias sobre el legado financiero de Warren Buffett dominan la conversación global."
       ]
     }
   ]
