@@ -1,53 +1,53 @@
 {
-  "fecha_actualizacion": "02/12/2026 01:28",
-  "titular_semana": "Crisis política en España tras la dimisión de Pedro Sánchez y avances en IA que desafían la seguridad criptográfica",
+  "fecha_actualizacion": "02/12/2026 10:18",
+  "titular_semana": "El fallecimiento de Warren Buffett y la tensión geopolítica marcan una semana de transición política y avances en IA",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La política española vive una semana de alta tensión tras la dimisión de Pedro Sánchez. El PSOE se encuentra en proceso de negociación para formar una gestora que evite una ruptura interna antes de las elecciones municipales, mientras el PP, ganador de los comicios, insta a una transición ordenada. El debate se centra ahora en el posible gobierno de coalición entre PP y Vox y su repercusión en la estabilidad del país.",
+      "resumen": "El panorama político nacional se centra en el proceso de traspaso de poderes y las negociaciones para la formación de gobierno. Mientras el ejecutivo saliente apuesta por una transición ejemplar, el Partido Popular afronta presiones internas de sus barones para formalizar una coalición con Vox, cuya agenda incluye propuestas controvertidas sobre inmigración.",
       "puntos_clave": [
-        "Dimisión oficial de Pedro Sánchez como líder del PSOE.",
-        "Feijóo solicita lealtad institucional durante el traspaso de poderes ante la expectativa de un gobierno PP-Vox."
+        "Debate interno en el PP sobre la integración de Vox en el Gobierno.",
+        "El Gobierno en funciones prioriza un traspaso de poderes ordenado."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La semana ha estado marcada por un intenso debate sobre seguridad y regulación. Anthropic ha copado el foco tras informes sobre un avance en criptoanálisis teórico capaz de comprometer estándares de cifrado, aunque la empresa ha aclarado que no supone una amenaza práctica inmediata. Paralelamente, los CEOs de Anthropic y OpenAI han solicitado ante el Congreso de EE. UU. una mayor regulación federal para la industria.",
+      "resumen": "La industria tecnológica atraviesa una semana convulsa marcada por el interrogatorio al CEO de Nvidia, Jensen Huang, ante el Congreso de EE.UU. por supuesta negligencia en seguridad, y por la quiebra de Character.AI, que planea vender datos de usuarios. En paralelo, empresas como Google y Anthropic ajustan sus políticas de privacidad y entrenamiento.",
       "puntos_clave": [
-        "Anthropic publica su hallazgo en criptoanálisis, descartando riesgos inminentes para la seguridad actual.",
-        "Nvidia y SpaceX colaboran en servidores de IA especializados para lanzamientos satelitales."
+        "Jensen Huang admite errores ante el Congreso en medio de un escándalo de seguridad.",
+        "Character.AI se declara en bancarrota y planea la venta de datos de usuarios."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Oriente Próximo enfrenta una semana convulsa con el anuncio de una nueva coalición gubernamental en Israel, liderada por Eisenkot y Bennett para desplazar a Netanyahu, mientras continúan los ataques de colonos contra infraestructuras cristianas en Cisjordania. En el ámbito de la seguridad global, la ONU alerta sobre posibles crímenes de guerra en el conflicto entre Israel y Hezbolá.",
+      "resumen": "Las tensiones globales se recrudecen con la alerta sobre la posible extensión del conflicto en Ucrania y la profundización de los lazos estratégicos entre China y Corea del Norte. Estados Unidos vigila además las capacidades espaciales chinas y la inestabilidad en Oriente Próximo tras promesas políticas de alto nivel en Israel.",
       "puntos_clave": [
-        "Formación de un nuevo acuerdo de coalición en Israel para desalojar a Netanyahu del Gobierno.",
-        "Estonia cierra su frontera con Rusia durante seis meses ante el agravamiento de la tensión regional."
+        "Alerta internacional ante una posible expansión de la guerra en Ucrania.",
+        "Fortalecimiento de la alianza estratégica entre China y Corea del Norte."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Los mercados despiden a una de las figuras más influyentes del sector financiero con el fallecimiento del inversor Warren Buffett a los 96 años. Por otro lado, la atención se desplaza hacia la viabilidad de los grandes imperios tecnológicos y financieros en EE. UU., donde se vigila el impacto de posibles cambios regulatorios tras las recientes turbulencias en el sector cripto.",
+      "resumen": "El mundo financiero despide a Warren Buffett, figura clave de la inversión global, a los 96 años. En el ámbito energético, Europa incrementa la adquisición de gas natural licuado ruso antes de la entrada en vigor de nuevas prohibiciones, mientras sectores como el aeroespacial y el de chips integran ambiciosos proyectos de infraestructura orbital.",
       "puntos_clave": [
-        "Fallecimiento del legendario inversor Warren Buffett.",
-        "Debate sobre la sostenibilidad del sector cripto tras la caída de plataformas como Character.AI."
+        "Fallecimiento de Warren Buffett, el 'Oráculo de Omaha'.",
+        "Europa mantiene sus compras de GNL ruso a pesar de las inminentes restricciones."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La sociedad lamenta la pérdida de figuras culturales y el impacto de la violencia en diversas regiones. Además, los flujos migratorios continúan dejando tragedias humanitarias en rutas marítimas, mientras el activismo social y judicial subraya la importancia de los tribunales internacionales en la búsqueda de rendición de cuentas por violaciones de derechos humanos.",
+      "resumen": "La emergencia climática se manifiesta con virulencia en la Amazonía, que registra una ola récord de incendios, y en el sur de California, azotado por graves inundaciones. En el ámbito cultural, el mundo del cine despide al actor Michael Caine.",
       "puntos_clave": [
-        "Fallecimiento del actor británico Michael Caine a los 93 años.",
-        "Tragedia migratoria en Mauritania con más de 220 fallecidos tras el naufragio de una embarcación."
+        "Incendios récord en la Amazonía brasileña.",
+        "Graves inundaciones y operaciones de rescate en el sur de California."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han funcionado como caja de resonancia de los avances científicos de Anthropic, generando gran debate en X sobre el posible fin de la encriptación moderna. En Reddit, la discusión se polariza entre la incertidumbre por la estabilidad democrática en España y la expectación sobre las nuevas capacidades de agentes de IA integrados en wearables.",
+      "resumen": "El debate digital se concentra en las implicaciones éticas de la IA, especialmente tras el escándalo de Nvidia y la crisis de privacidad en plataformas sociales. La viabilidad del modelo de negocio basado en la venta de datos de usuarios es el tema central en comunidades tecnológicas.",
       "puntos_clave": [
-        "Debate viral en X sobre la seguridad de los algoritmos de cifrado ML-KEM frente a la computación cuántica.",
-        "Discusión en foros sobre el futuro político de España post-Sánchez y la viabilidad del eje PP-Vox."
+        "Críticas sobre la falta de transparencia en la seguridad de Nvidia.",
+        "Preocupación masiva por el uso comercial de datos personales tras la quiebra de startups de IA."
       ]
     }
   ]
