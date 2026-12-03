@@ -1,53 +1,53 @@
 {
-  "fecha_actualizacion": "03/12/2026 01:49",
-  "titular_semana": "Intensa ofensiva rusa sobre Ucrania mientras crece la presión regulatoria sobre la industria de la IA",
+  "fecha_actualizacion": "03/12/2026 10:30",
+  "titular_semana": "La inestabilidad geopolítica y el avance acelerado de la IA marcan una semana de tensión internacional y dudas regulatorias",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El ámbito político nacional ha estado marcado por las tensiones judiciales que afectan al Gobierno y las maniobras internas en el PSOE de cara a futuros congresos, mientras se gestiona un traspaso de poderes administrativo.",
+      "resumen": "La agenda política española está dominada por las investigaciones judiciales. La UCO ha presentado 22 sospechas en el marco del 'caso Leire' que implican a figuras cercanas al Ejecutivo y apuntan a Santos Cerdán como presunto nexo, mientras se espera el informe de la Fiscalía Anticorrupción sobre la situación procesal de Pedro Sánchez. Paralelamente, el PP y Vox avanzan en sus negociaciones para la formación de gobiernos regionales.",
       "puntos_clave": [
-        "La UCO ha solicitado investigar al presidente Pedro Sánchez por su supuesta relación con el 'caso Leire Díez'.",
-        "Emiliano García-Page aboga por un relevo en la dirección del PSOE que culmine en el liderazgo de una mujer tras las elecciones municipales."
+        "La UCO investiga presuntas tramas de corrupción vinculadas al PSOE.",
+        "Expectación ante la inminente resolución de la Fiscalía sobre la imputación del presidente del Gobierno."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "Semana de alta actividad en el sector, marcada por la salida a bolsa de Anthropic, el endurecimiento de la supervisión de contenidos generados por IA y avances en modelos de voz.",
+      "resumen": "El sector vive un momento de gran agitación técnica y política. Anthropic ha presentado un avance teórico en criptografía de red que ha alertado sobre la seguridad ante futuros ataques cuánticos, mientras líderes de la industria como Jensen Huang (Nvidia) y ejecutivos de OpenAI abogan por una mayor regulación federal. Google ha lanzado Gemini 4 y se enfrenta a demandas de padres en EE. UU. por el uso de su tecnología en entornos escolares.",
       "puntos_clave": [
-        "Anthropic debuta en el mercado bursátil mientras sus directivos urgen a implementar regulaciones federales.",
-        "Google ha lanzado Gemini 4 y Meta está restringiendo el contenido IA no etiquetado en Instagram, ante la creciente preocupación por la seguridad y la ciberdelincuencia."
+        "Avance de Anthropic en criptografía capaz de resistir ordenadores cuánticos.",
+        "Debate creciente sobre la necesidad de regular la IA como una 'emergencia nacional'."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La escalada del conflicto en Ucrania ha alcanzado niveles críticos, afectando incluso a sedes diplomáticas, mientras figuras políticas estadounidenses advierten sobre la posible expansión de la guerra.",
+      "resumen": "Los conflictos bélicos y la reconfiguración de alianzas siguen escalando. Rusia ha intensificado sus ataques contra núcleos urbanos en Ucrania. En Oriente Medio, la inestabilidad política en Israel dificulta la formación de un nuevo gobierno, mientras Arabia Saudita e insurgentes hutíes han cruzado amenazas y ataques. Por otro lado, China y Japón han elevado la tensión con despliegues aéreos mutuos.",
       "puntos_clave": [
-        "Rusia ha intensificado sus bombardeos en Kiev y Járkov, causando una veintena de víctimas y dañando la embajada alemana.",
-        "Marco Rubio ha alertado sobre el riesgo de metástasis del conflicto hacia otros países europeos."
+        "Bombardeos rusos en Kiev y Járkov provocan al menos 16 víctimas mortales.",
+        "Crisis gubernamental en Israel tras la ruptura de acuerdos de coalición."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Las tensiones tecnológicas y las grandes inversiones energéticas definen el panorama económico actual, con un escrutinio mayor sobre las prácticas comerciales de los gigantes del chip.",
+      "resumen": "El panorama económico destaca por el descubrimiento de recursos críticos y el impacto de los liderazgos corporativos. Indonesia ha anunciado el hallazgo de reservas masivas de tierras raras, vitales para la transición tecnológica. Asimismo, el escrutinio sobre Nvidia y la figura de su CEO ha generado volatilidad en el sector tecnológico tras las audiencias públicas celebradas esta semana.",
       "puntos_clave": [
-        "El CEO de Nvidia ha reconocido ante el Congreso de EE. UU. el desvío de chips hacia el mercado chino.",
-        "Se analiza la viabilidad de la megainversión en Vaca Muerta como motor de transformación para la economía argentina."
+        "Indonesia descubre importantes yacimientos de tierras raras.",
+        "La figura de Jensen Huang bajo presión ante el Congreso de EE. UU."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La agenda cultural y social destaca tanto por reconocimientos al patrimonio como por investigaciones sobre presuntos delitos graves en Sudáfrica.",
+      "resumen": "La crisis climática continúa batiendo récords con un fenómeno de El Niño inusualmente intenso que, según la ONU, persistirá hasta mayo. En el ámbito social, la tragedia en Nepal por los deslaves de agosto ha sido confirmada con la declaración de más de 3.900 fallecidos, mientras Francia lidia con el complejo panorama judicial del expresidente Nicolas Sarkozy.",
       "puntos_clave": [
-        "La UNESCO ha declarado la Jota como Patrimonio Cultural Inmaterial de la Humanidad.",
-        "La policía sudafricana investiga un fraude funerario masivo tras hallarse 122 cadáveres en Ciudad del Cabo."
+        "Alerta de la ONU: El Niño actual alcanza temperaturas globales sin precedentes.",
+        "Nepal cierra el recuento oficial de las víctimas de los deslaves con 3.915 fallecidos."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La comunidad técnica en X y otros foros debate con intensidad sobre ciberseguridad ante posibles brechas en el cifrado provocadas por nuevos avances en computación.",
+      "resumen": "Las comunidades digitales en X y Reddit están centradas en la divulgación sobre la brecha de seguridad criptográfica tras los papers de Anthropic, instando a los usuarios a actualizar sus protocolos. También existe una intensa conversación sobre el control estatal chino en la producción de 'microdramas' y las implicaciones políticas de la tecnología IA en la seguridad nacional de los Estados Unidos.",
       "puntos_clave": [
-        "Preocupación viral por un posible avance teórico en criptoanálisis relacionado con Anthropic que podría comprometer sistemas de cifrado actuales.",
-        "Debate encendido sobre la necesidad de 'ejercicios de seguridad digital' ante el potencial disruptivo de los sistemas de IA avanzada."
+        "Debate sobre la ciberseguridad ante el nuevo paradigma de la criptografía post-IA.",
+        "Tendencia sobre la censura china en el sector del entretenimiento digital."
       ]
     }
   ]
