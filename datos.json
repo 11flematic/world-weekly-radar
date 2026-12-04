@@ -1,57 +1,56 @@
 {
-  "fecha_actualizacion": "03/12/2026 17:49",
-  "titular_semana": "La industria de la IA advierte sobre riesgos criptográficos globales mientras España inicia negociaciones para formar Gobierno",
+  "fecha_actualizacion": "04/12/2026 01:51",
+  "titular_semana": "El auge de la IA, tensiones geopolíticas y la inestabilidad política en España marcan la agenda internacional",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La agenda política española está centrada en el inicio de las conversaciones entre el PP y Vox para la formación de Gobierno tras lograr mayoría en las urnas. En el ámbito judicial, la Fiscalía ha solicitado nuevas declaraciones de implicados antes de decidir sobre las investigaciones que afectan al presidente Pedro Sánchez en relación con los informes de la UCO. En el plano institucional, el Rey Felipe VI reafirmó desde Bruselas que Ceuta y Melilla son fronteras europeas, mientras la patronal CEOE instó a evitar populismos en torno a la contribución de la inmigración.",
+      "resumen": "El panorama político nacional está marcado por el inicio de las negociaciones entre PP y Vox para formar Gobierno tras los resultados electorales, mientras la actualidad judicial mantiene el foco sobre la figura de Pedro Sánchez, con la Fiscalía solicitando declaraciones clave para valorar su investigación. Asimismo, la crisis migratoria sigue generando tensiones institucionales, reflejadas en la imputación de la secretaria de Estado de Migraciones, Aina Calvo.",
       "puntos_clave": [
-        "El PP y Vox abren negociaciones formales para articular un Ejecutivo tras su victoria parlamentaria.",
-        "La Fiscalía pide la comparecencia de Leire Díez, Cerdán y Dolset previa resolución sobre Pedro Sánchez.",
-        "El Rey Felipe VI defiende en Bruselas el estatus europeo de Ceuta y Melilla."
+        "Negociaciones para la formación de Gobierno tras la mayoría parlamentaria de PP y Vox.",
+        "La Fiscalía solicita testificar a cargos clave antes de decidir sobre la causa abierta contra Pedro Sánchez.",
+        "Imputación de Aina Calvo por la gestión de la crisis migratoria en Ceuta."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "Empresas líderes en inteligencia artificial, entre ellas Anthropic y OpenAI, han emitido un llamamiento urgente para acelerar la transición hacia sistemas de criptografía avanzada ante los riesgos que plantea el rápido avance de los modelos de IA. Paralelamente, el consejero delegado de Nvidia, Jensen Huang, compareció ante el Senado de EE. UU. en relación con el desvío ilícito de chips a China. Mientras tanto, en el ámbito científico, Google DeepMind ha presentado CellGemma, un modelo diseñado para predecir reacciones celulares a fármacos.",
+      "resumen": "La industria de la IA vive una semana de intenso escrutinio y avances teóricos. Jensen Huang, CEO de Nvidia, ha admitido ante el Senado de EE.UU. la posible filtración de chips de alta gama hacia China pese a las restricciones, lo que ha avivado el debate sobre regulación. En paralelo, Anthropic y OpenAI lideran una petición global para endurecer la supervisión de los sistemas avanzados tras los recientes avances en criptoanálisis y seguridad cuántica.",
       "puntos_clave": [
-        "Anthropic y OpenAI advierten de que la IA podría poner en riesgo los métodos de cifrado actuales si no se actualiza la seguridad digital.",
-        "Jensen Huang admite ante el Senado estadounidense el contrabando de microchips de Nvidia hacia el mercado chino.",
-        "Google DeepMind lanza CellGemma, un modelo de código abierto enfocado en investigación médica."
+        "Jensen Huang (Nvidia) admite ante el Senado el contrabando de chips hacia China.",
+        "Avances significativos en criptoanálisis y seguridad que amenazan el cifrado actual.",
+        "Aumento de la presión regulatoria por parte de Anthropic y OpenAI."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "El conflicto en Ucrania se agrava tras un ataque con misiles y drones rusos sobre Kiev que dañó la embajada de Alemania y destruyó infraestructuras civiles, en un contexto en el que EE. UU. alerta del riesgo de desbordamiento global de la guerra. Moscú ha rechazado explícitamente pagar reparaciones de guerra. En el ámbito comunitario, Marine Le Pen plantea una minoría de bloqueo parlamentaria para reformar la Unión Europea y cuestiona la alianza francoalemana.",
+      "resumen": "Los conflictos en Ucrania y Oriente Próximo persisten sin tregua, destacando los recientes ataques rusos en Kiev. En el ámbito diplomático, China y Corea del Norte fortalecen sus relaciones bilaterales, mientras en Francia, Marine Le Pen plantea un giro estratégico que cuestiona la alianza franco-alemana y el reconocimiento del Estado palestino, complicando la estabilidad de la UE.",
       "puntos_clave": [
-        "Nuevos ataques rusos en Kiev provocan daños en la embajada alemana y en zonas comerciales.",
-        "Rusia rechaza abonar reparaciones a Ucrania frente a los planes de préstamo de la UE.",
-        "Le Pen aboga por reestructurar las alianzas clave y bloquear iniciativas dentro de la UE."
+        "Rusia intensifica los ataques en Ucrania; Alemania anuncia nuevo envío de defensas aéreas.",
+        "Marine Le Pen propone una minoría de bloqueo europea y cambios en política exterior francesa.",
+        "Kim Jong-un sella una etapa superior en la cooperación diplomática con China."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Los mercados de criptomonedas experimentan notables caídas motivadas por las alertas sobre la vulnerabilidad del cifrado clásico ante tecnologías emergentes. En el sector tecnológico, la cotización de Anthropic se ha disparado tras su salto a los mercados y sus peticiones de regulación federal, al tiempo que la firma europea de ciberseguridad Aikido alcanza una valoración de 4.000 millones de dólares.",
+      "resumen": "La economía global se enfrenta a la incertidumbre derivada de los plazos comerciales. El Reino Unido, a través de Mark Carney, ha descartado fijar fechas límite para un acuerdo comercial con Estados Unidos, mientras el clima de inversión se mantiene cauteloso ante las tensiones proteccionistas y los movimientos en las políticas de energía y defensa, como la polémica sobre los submarinos nucleares en Japón.",
       "puntos_clave": [
-        "El valor de Bitcoin se contrae tras los informes sobre riesgos criptográficos asociados a la IA.",
-        "La salida a bolsa de Anthropic impulsa sus acciones tras solicitar un marco regulatorio federal.",
-        "La empresa europea de ciberseguridad Aikido quadruplica su valoración bursátil."
+        "Rechazo británico a plazos concretos en las negociaciones comerciales con EE. UU.",
+        "Polémica internacional por los planes de Japón para el desarrollo de submarinos de propulsión nuclear."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "El fenómeno meteorológico de El Niño ha situado las temperaturas medias globales en máximos históricos. En el apartado social y migratorio, las autoridades insulares de Creta enfrentan una situación crítica por la saturación en la llegada de embarcaciones desde Libia, mientras continúan registrándose pérdidas de vidas en las rutas de navegación del Atlántico desde la costa occidental africana.",
+      "resumen": "Los debates sobre sostenibilidad y ética tecnológica ocupan el centro del debate público. Destaca la denuncia interpuesta contra OpenAI por el impacto climático de sus infraestructuras, sumada a la creciente preocupación por la seguridad en el uso de IA dentro del entorno escolar, lo que ha derivado en demandas de padres contra plataformas tecnológicas.",
       "puntos_clave": [
-        "Un episodio de El Niño sin precedentes eleva las temperaturas mundiales a niveles récord.",
-        "Creta se ve desbordada por la llegada continuada de migrantes a través de la ruta libia."
+        "Demanda contra OpenAI por el impacto ambiental de sus sistemas.",
+        "Padres en EE. UU. exigen la retirada de herramientas de IA (Gemini) en escuelas."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "El debate digital en X y Reddit está dominado por las implicaciones del documento de Anthropic sobre criptografía de celosía (lattice cryptography) y la urgencia manifestada por expertos de ciberseguridad para actualizar las infraestructuras de protección. En el plano geopolítico, las discusiones se centran en las implicaciones del rechazo de Rusia a indemnizar a Ucrania.",
+      "resumen": "En plataformas como X y Reddit, el debate se centra en el impacto de los últimos hallazgos científicos sobre criptografía y la supuesta vulnerabilidad ante la computación cuántica, además de las críticas feroces a la comparecencia de Jensen Huang, calificada por diversos sectores como una actuación decepcionante ante los legisladores.",
       "puntos_clave": [
-        "Amplia discusión en X sobre los avances en criptanálisis y la actualización a seguridad poscuántica.",
-        "Los usuarios en Reddit debaten las repercusiones de la negativa rusa al pago de reparaciones de guerra."
+        "Debate técnico sobre la vulnerabilidad del cifrado RSA ante algoritmos de IA.",
+        "Descrédito público en redes sobre la capacidad de respuesta de los líderes de Silicon Valley ante el Congreso."
       ]
     }
   ]
