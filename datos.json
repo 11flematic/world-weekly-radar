@@ -1,56 +1,60 @@
 {
-  "fecha_actualizacion": "04/12/2026 01:51",
-  "titular_semana": "El auge de la IA, tensiones geopolíticas y la inestabilidad política en España marcan la agenda internacional",
+  "fecha_actualizacion": "04/12/2026 08:55",
+  "titular_semana": "Nvidia admite ante el Senado de EE. UU. la filtración de chips a China y PP y Vox inician negociaciones de gobierno en España",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El panorama político nacional está marcado por el inicio de las negociaciones entre PP y Vox para formar Gobierno tras los resultados electorales, mientras la actualidad judicial mantiene el foco sobre la figura de Pedro Sánchez, con la Fiscalía solicitando declaraciones clave para valorar su investigación. Asimismo, la crisis migratoria sigue generando tensiones institucionales, reflejadas en la imputación de la secretaria de Estado de Migraciones, Aina Calvo.",
+      "resumen": "La actividad política en España queda marcada por el inicio de las conversaciones formales entre el Partido Popular y Vox para articular un pacto de gobierno tras obtener la mayoría parlamentaria. En el plano judicial, la Fiscalía Anticorrupción ha solicitado nuevas diligencias que dilatan los plazos de las investigaciones en torno al entorno del presidente Pedro Sánchez y el PSOE. Asimismo, destaca la salida de España de Edmundo González Urrutia, quien ha regresado a Venezuela tras más de dos años de asilo político en Madrid.",
       "puntos_clave": [
-        "Negociaciones para la formación de Gobierno tras la mayoría parlamentaria de PP y Vox.",
-        "La Fiscalía solicita testificar a cargos clave antes de decidir sobre la causa abierta contra Pedro Sánchez.",
-        "Imputación de Aina Calvo por la gestión de la crisis migratoria en Ceuta."
+        "PP y Vox abren negociaciones para sellar una coalición de gobierno tras su victoria parlamentaria.",
+        "Anticorrupción amplía el calendario judicial de las causas que afectan al Ejecutivo y al PSOE.",
+        "El líder opositor venezolano Edmundo González concluye su exilio en España y regresa a Caracas."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria de la IA vive una semana de intenso escrutinio y avances teóricos. Jensen Huang, CEO de Nvidia, ha admitido ante el Senado de EE.UU. la posible filtración de chips de alta gama hacia China pese a las restricciones, lo que ha avivado el debate sobre regulación. En paralelo, Anthropic y OpenAI lideran una petición global para endurecer la supervisión de los sistemas avanzados tras los recientes avances en criptoanálisis y seguridad cuántica.",
+      "resumen": "El consejero delegado de Nvidia, Jensen Huang, protagonizó una tensa comparecencia ante el Senado estadounidense donde admitió que chips avanzados de la compañía llegaron previsiblemente a China mediante contrabando y brechas en la cadena de distribución, desatando peticiones de investigación penal por parte de legisladores demócratas. De forma paralela, laboratorios como Anthropic y OpenAI han intensificado sus contactos con reguladores para supervisar modelos punteros, al tiempo que trascienden investigaciones teóricas sobre el impacto del aprendizaje automático en el criptoanálisis.",
       "puntos_clave": [
-        "Jensen Huang (Nvidia) admite ante el Senado el contrabando de chips hacia China.",
-        "Avances significativos en criptoanálisis y seguridad que amenazan el cifrado actual.",
-        "Aumento de la presión regulatoria por parte de Anthropic y OpenAI."
+        "Jensen Huang (Nvidia) reconoce filtraciones de procesadores de IA hacia China ante el Congreso estadounidense.",
+        "Anthropic presenta avances teóricos en criptoanálisis y seguridad criptográfica frente al auge computacional.",
+        "China descarta frenar la investigación en IA pese a las advertencias y restricciones impuestas desde Washington."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Los conflictos en Ucrania y Oriente Próximo persisten sin tregua, destacando los recientes ataques rusos en Kiev. En el ámbito diplomático, China y Corea del Norte fortalecen sus relaciones bilaterales, mientras en Francia, Marine Le Pen plantea un giro estratégico que cuestiona la alianza franco-alemana y el reconocimiento del Estado palestino, complicando la estabilidad de la UE.",
+      "resumen": "El tablero internacional registra movimientos de calado diplomático y de seguridad. En Oriente Próximo se proyecta el despliegue de una Fuerza Internacional de Estabilización de hasta 500 efectivos para Gaza en un plazo de dos meses. En América, Edmundo González aterriza en Venezuela en un clima de alta expectación institucional, mientras en Brasil el presidente Lula da Silva establece un Ministerio de Seguridad Pública. En Europa, el Gobierno italiano de Giorgia Meloni continúa afrontando serias trabas operativas y legales para materializar su programa de expulsiones migratorias.",
       "puntos_clave": [
-        "Rusia intensifica los ataques en Ucrania; Alemania anuncia nuevo envío de defensas aéreas.",
-        "Marine Le Pen propone una minoría de bloqueo europea y cambios en política exterior francesa.",
-        "Kim Jong-un sella una etapa superior en la cooperación diplomática con China."
+        "Retorno de Edmundo González a Venezuela tras dos años fuera del país.",
+        "Diseño de una fuerza internacional de hasta 500 soldados para la estabilización de Gaza.",
+        "Meloni admite dificultades estructurales para ejecutar las repatriaciones de migrantes en Italia.",
+        "Donald Trump concede 63 indultos presidenciales, incluidos casos de penas por tráfico de estupefacientes."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La economía global se enfrenta a la incertidumbre derivada de los plazos comerciales. El Reino Unido, a través de Mark Carney, ha descartado fijar fechas límite para un acuerdo comercial con Estados Unidos, mientras el clima de inversión se mantiene cauteloso ante las tensiones proteccionistas y los movimientos en las políticas de energía y defensa, como la polémica sobre los submarinos nucleares en Japón.",
+      "resumen": "El balance de la riqueza global constata un nuevo máximo histórico en el número de milmillonarios, impulsado en gran parte por el auge del sector tecnológico y financiero. En materia comercial e industrial, Mark Carney ha declinado fijar plazos rígidos para un acuerdo comercial con Estados Unidos y ha decidido flexibilizar las metas climáticas a 2030 para agilizar inversiones en infraestructuras prioritarias, reflejando el giro pragmático de las economías desarrolladas frente a la competencia de costes energéticos.",
       "puntos_clave": [
-        "Rechazo británico a plazos concretos en las negociaciones comerciales con EE. UU.",
-        "Polémica internacional por los planes de Japón para el desarrollo de submarinos de propulsión nuclear."
+        "El censo mundial de milmillonarios marca un récord sin precedentes, según informes de la banca privada.",
+        "Carney suprime el objetivo climático de 2030 para facilitar grandes proyectos de desarrollo industrial.",
+        "Los mercados de renta variable vigilan las repercusiones bursátiles sobre los proveedores de hardware para IA."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Los debates sobre sostenibilidad y ética tecnológica ocupan el centro del debate público. Destaca la denuncia interpuesta contra OpenAI por el impacto climático de sus infraestructuras, sumada a la creciente preocupación por la seguridad en el uso de IA dentro del entorno escolar, lo que ha derivado en demandas de padres contra plataformas tecnológicas.",
+      "resumen": "Un centro de investigación nuclear en Rusia ha notificado una situación de emergencia calificada de consecuencias graves, sin que hayan trascendido aún todos los detalles operativos del suceso. Por otro lado, la emergencia climática entra en el ámbito legal corporativo tras presentarse una queja por presuntas vulneraciones de derechos humanos contra OpenAI debido a la huella de carbono y el consumo de recursos de sus centros de datos. En el ámbito sanitario, el este de la República Democrática del Congo sufre un repunte de ébola agravado por las hostilidades armadas.",
       "puntos_clave": [
-        "Demanda contra OpenAI por el impacto ambiental de sus sistemas.",
-        "Padres en EE. UU. exigen la retirada de herramientas de IA (Gemini) en escuelas."
+        "Rusia reporta un incidente de gravedad en instalaciones de su centro de investigación nuclear.",
+        "Denuncia formal contra OpenAI por el impacto medioambiental derivado del entrenamiento de sus modelos.",
+        "Crisis humanitaria y rebrote de ébola en la República Democrática del Congo por el conflicto con el M23."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "En plataformas como X y Reddit, el debate se centra en el impacto de los últimos hallazgos científicos sobre criptografía y la supuesta vulnerabilidad ante la computación cuántica, además de las críticas feroces a la comparecencia de Jensen Huang, calificada por diversos sectores como una actuación decepcionante ante los legisladores.",
+      "resumen": "Las redes sociales han focalizado la conversación en los riesgos que entraña la IA para los estándares actuales de cifrado digital (criptografía poscuántica y reticular), alimentando debates sobre la vulnerabilidad futura de las infraestructuras financieras y de defensa. Asimismo, la comparecencia de Jensen Huang ha generado una oleada de análisis críticos en X y Reddit sobre la responsabilidad de los líderes tecnológicos de Silicon Valley, acompañada de quejas sobre la proliferación masiva de contenido sintético y 'vibe-coding' en LinkedIn.",
       "puntos_clave": [
-        "Debate técnico sobre la vulnerabilidad del cifrado RSA ante algoritmos de IA.",
-        "Descrédito público en redes sobre la capacidad de respuesta de los líderes de Silicon Valley ante el Congreso."
+        "Debate viral en torno a supuestos avances de IA capaces de comprometer algoritmos de cifrado.",
+        "Repercusión y críticas a la defensa de Nvidia en el Capitolio sobre el control de sus exportaciones.",
+        "Saturación de textos y herramientas de automatización en plataformas de empleo y redes profesionales."
       ]
     }
   ]
