@@ -1,59 +1,59 @@
 {
-  "fecha_actualizacion": "05/12/2026 08:41",
-  "titular_semana": "Crisis institucional en Nvidia tras la comparecencia de Jensen Huang y reconfiguración política en España",
+  "fecha_actualizacion": "05/12/2026 16:38",
+  "titular_semana": "Escalada militar en el estrecho de Ormuz e inicio de la transición política en España con el PSOE en gestora",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La política española atraviesa una profunda reestructuración interna tras los últimos comicios. El PSOE ha formalizado su comisión gestora encabezada por Francina Armengol y Rebeca Torró para pilotar el partido hacia una nueva etapa, mientras el escrutinio del voto CERA mantiene una pugna ajustada por los escaños definitivos. Paralelamente, Ione Belarra ha anunciado que abandonará el liderazgo de Podemos y convocará un congreso extraordinario en marzo. En el ámbito judicial, el Tribunal Supremo ha desestimado la querella de Vox contra miembros del Gobierno para evitar duplicidades procesales.",
+      "resumen": "La política nacional entra en una fase de transición marcada por el inicio formal del traspaso de poderes, en el que el Partido Popular ha exigido neutralidad institucional al Ejecutivo en funciones. Paralelamente, el PSOE ha constituido una comisión gestora liderada por Francina Armengol para pilotar la etapa posterior a Pedro Sánchez y contener el avance de la oposición, mientras en el ámbito técnico continúan las complejas labores para extraer el combustible del buque Med Emre en el puerto de Cartagena.",
       "puntos_clave": [
-        "Constituida la gestora del PSOE con Francina Armengol al frente para dirigir el periodo de transición orgánica.",
-        "Ione Belarra anuncia su salida de la secretaría general de Podemos y convoca un congreso extraordinario para la próxima primavera.",
-        "El Tribunal Supremo rechaza admitir a trámite la querella de Vox contra el Ejecutivo por el caso Leire Díez."
+        "El PSOE constituye una gestora presidida por Francina Armengol para gestionar el relevo orgánico y hacer frente común contra PP y Vox.",
+        "El Partido Popular inicia los contactos para el traspaso de poderes solicitando neutralidad al Gobierno saliente.",
+        "Dispositivo técnico en Cartagena para vaciar el combustible del petrolero naufragado Med Emre bajo estrictas medidas de seguridad."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la inteligencia artificial vive una semana de alta tensión regulatoria y científica. El consejero delegado de Nvidia, Jensen Huang, protagonizó una comprometida sesión ante el Congreso estadounidense marcada por reiteradas evasivas en plena investigación de la SEC, debilitando la posición corporativa de la firma. Simultáneamente, el debate de seguridad se ha intensificado ante el temor de que los nuevos modelos puedan quebrar sistemas estándar de cifrado, lo que ha llevado a OpenAI a frenar investigaciones en análisis matemático crítico y a Anthropic a posponer entrenamientos de nuevos modelos mientras reclama regulaciones federales urgentes.",
+      "resumen": "El sector de la inteligencia artificial afronta un endurecimiento del escrutinio técnico y regulatorio. Mientras los ingresos anualizados de OpenAI alcanzan los 50.000 millones de dólares, firmas como Anthropic han pausado el entrenamiento de nuevos modelos por motivos de seguridad y destacados líderes tecnológicos piden frenar riesgos ante el Congreso de EE. UU. En paralelo, China ha rechazado abiertamente las llamadas occidentales a ralentizar la investigación, priorizando el desarrollo tecnológico.",
       "puntos_clave": [
-        "Duras críticas a Jensen Huang tras su testificación a puerta cerrada ante legisladores estadounidenses en el marco de las pesquisas de la SEC.",
-        "OpenAI y Anthropic alertan de los riesgos que plantean los avances de la IA en la vulneración de criptografía básica en internet.",
-        "Anthropic retrasa el entrenamiento de su nuevo modelo por motivos de seguridad y pide marcos regulatorios estrictos."
+        "Anthropic paraliza temporalmente la instrucción de su próximo modelo para reforzar las garantías de seguridad y alineamiento.",
+        "OpenAI eleva su estimación de ingresos anualizados a 50.000 millones de dólares en medio de quejas sobre trabas a evaluadores independientes.",
+        "China descarta frenar la investigación en IA frente a los llamamientos de contención emitidos desde Washington."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "En el plano internacional, el estrecho de Ormuz vuelve a registrar tensión tras el derribo y rescate del piloto de un caza militar de Estados Unidos. En Europa, el Parlamento Europeo vive fricciones entre bloques tras el acercamiento del Partido Popular a formaciones ultraconservadoras, al tiempo que la OTAN y la UE insisten en forzar vías de negociación con Moscú. En América Latina, la cumbre de Mercosur evidenció una fuerte fractura ideológica y comercial entre Lula da Silva y Javier Milei, mientras contingentes militares salvadoreños han iniciado operaciones de seguridad estratégica en Haití.",
+      "resumen": "La inestabilidad internacional se intensifica con un grave incidente en el estrecho de Ormuz tras el derribo de un caza estadounidense F-16 y el ataque a tres buques cisterna. En Washington, Donald Trump ha designado a Mike Waltz como portavoz de la Casa Blanca, mientras la justicia condena al exasesor John Bolton. En el Parlamento Europeo, el acercamiento del Partido Popular Europeo a los grupos de extrema derecha ha alterado los equilibrios de gobernabilidad comunitaria.",
       "puntos_clave": [
-        "Rescatado un piloto estadounidense tras el derribo de un avión de combate en las inmediaciones del estrecho de Ormuz.",
-        "Choque frontal entre Lula y Milei por las normativas aduaneras y el futuro del Mercosur durante la cumbre del bloque.",
-        "Fuerzas de seguridad salvadoreñas asumen posiciones clave contra el crimen organizado en Haití dentro de la misión de intervención."
+        "Un caza de combate estadounidense es derribado en las inmediaciones del estrecho de Ormuz en un contexto de ataques a petroleros.",
+        "El Partido Popular Europeo fractura las mayorías tradicionales en Bruselas al apoyarse en las formaciones ultraconservadoras.",
+        "Donald Trump nombra al congresista Mike Waltz como nuevo secretario de prensa de la Casa Blanca."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La carrera por el hardware de computación avanzada continúa redefiniendo las inversiones globales. TSMC ha formalizado una inyección adicional de 100.000 millones de dólares en sus plantas de semiconductores en Arizona para abastecer la demanda crítica de procesadores. Este movimiento coincide con cifras récord en el sector tecnológico, donde OpenAI sitúa sus ingresos anualizados en torno a los 50.000 millones de dólares, a pesar de las alertas del mercado sobre la insostenibilidad de los crecientes costes operativos de cómputo y consumo energético.",
+      "resumen": "El pulso por el control de la cadena de suministro tecnológica domina los mercados financieros, con TSMC comprometiendo 100.000 millones de dólares adicionales para su complejo en Arizona. Por su parte, Nvidia atraviesa turbulencias regulatorias e internas ante la SEC tras la controvertida comparecencia parlamentaria de Jensen Huang. En América Latina, las diferencias ideológicas entre Argentina y Brasil continúan tensionando el futuro del Mercosur.",
       "puntos_clave": [
-        "TSMC incrementa en 100.000 millones de dólares su inversión productiva en Arizona para sostener el suministro de chips avanzados.",
-        "OpenAI alcanza una estimación de ingresos anualizados de 50.000 millones de dólares en un entorno de elevados costes de infraestructura.",
-        "El acceso y financiación de capacidades masivas de cómputo se consolida como el principal cuello de botella para la industria digital."
+        "TSMC inyecta 100.000 millones de dólares en su fábrica de Arizona para atender la elevada demanda mundial de semiconductores.",
+        "Nvidia reconoce fallas de control interno ante la SEC tras las pesquisas sobre su dirección ejecutiva.",
+        "Fricciones diplomáticas y comerciales entre Milei y Lula traban los avances estructurales en el seno de Mercosur."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Un grave accidente en infraestructuras deja al menos 26 fallecidos en el este de China a causa de un incendio declarado en el interior de un túnel de autopista. En el Mediterráneo, el drama migratorio se cobra la vida de al menos 23 personas en un naufragio frente a Túnez. En el apartado cultural y medioambiental, la Unesco ha reconocido oficialmente el mosaico cerámico zellige argelino en su lista de patrimonio inmaterial, mientras diversas organizaciones civiles han elevado denuncias contra compañías de IA por el impacto hídrico y de emisiones de carbono derivado de los centros de datos.",
+      "resumen": "La comunidad científica debate nuevas investigaciones teóricas en criptoanálisis que comprometen los estándares actuales de cifrado ante el avance del cálculo algorítmico y cuántico. En el ámbito social y de sucesos, un grave incendio en un túnel viario en China ha provocado la muerte de al menos 26 personas, mientras París conmemora el centenario del fallecimiento del pintor impresionista Claude Monet.",
       "puntos_clave": [
-        "Un incendio en un túnel vial en China provoca la muerte de al menos 26 personas según fuentes oficiales.",
-        "Mueren 23 migrantes africanos tras hundirse una embarcación en aguas tunecinas en su travesía hacia Europa.",
-        "La Unesco incorpora la técnica del mosaico zellige tradicional de Argelia a su inventario de patrimonio cultural inmaterial."
+        "Publicaciones sobre criptografía de retículos y mejoras al algoritmo de Shor reabren el debate sobre la seguridad del cifrado de datos.",
+        "Al menos 26 fallecidos tras desatarse un incendio en un túnel de autopista en la República Popular China.",
+        "Francia celebra el centenario de la muerte de Claude Monet con exposiciones conmemorativas en la red de museos parisinos."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han focalizado su atención técnica en las filtraciones sobre investigaciones criptográficas realizadas por laboratorios de inteligencia artificial, discutiéndose activamente si la computación actual podría quebrar algoritmos de cifrado RSA y de retículos a corto plazo. Por otra parte, la accidentada declaración institucional de Jensen Huang ante el Comité del Congreso de EE.UU. y las imágenes de tropas salvadoreñas desplegadas en Puerto Príncipe han concentrado miles de debates geopolíticos y tecnológicos tanto en X como en foros especializados de Reddit.",
+      "resumen": "Las redes sociales han concentrado su atención en las especulaciones sobre una posible quiebra de los sistemas de cifrado global a raíz de recientes informes de laboratorios de IA y computación cuántica. Asimismo, el despliegue de tropas salvadoreñas en Haití para recuperar infraestructuras clave y la declaración de Jensen Huang ante el Congreso estadounidense han generado amplias divisiones en X y Reddit.",
       "puntos_clave": [
-        "Debate masivo sobre la seguridad del cifrado en internet a raíz de informes internos de seguridad en OpenAI y avances teóricos de Anthropic.",
-        "Proliferación de análisis y críticas en Silicon Valley ante las más de 250 evasivas de Jensen Huang en su comparecencia judicial.",
-        "Fuerte polarización en redes por el despliegue del ejército salvadoreño de Bukele en infraestructuras estratégicas de Haití."
+        "Intensa conversación sobre el denominado 'cripto-apocalipsis' y la necesidad urgente de migrar hacia estándares post-cuánticos.",
+        "Debates sobre la eficacia e implicaciones legales del despliegue militar impulsado por El Salvador en territorio haitiano.",
+        "Críticas y análisis virales sobre la vulneración cibernética de plataformas como DoorDash mediante herramientas automatizadas de IA."
       ]
     }
   ]
