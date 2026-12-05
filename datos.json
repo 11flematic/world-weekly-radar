@@ -1,63 +1,59 @@
 {
-  "fecha_actualizacion": "04/12/2026 16:47",
-  "titular_semana": "Pacto de investidura entre PP y Vox y reconfiguración en la izquierda mientras Washington estrecha el cerco a Nvidia",
+  "fecha_actualizacion": "05/12/2026 00:53",
+  "titular_semana": "La IA sacude los mercados y la ciberseguridad global mientras la política española afronta reestructuraciones clave",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El escenario político nacional experimenta un notable reajuste. El Partido Popular y Vox han constituido con carácter de urgencia una mesa negociadora conjunta para articular un pacto de gobernabilidad y sellar una eventual coalición liderada por Alberto Núñez Feijóo y Santiago Abascal. En la izquierda, la reorganización es profunda: el PSOE ha conformado una gestora interina encabezada por Francina Armengol y Rebeca Torró, mientras que Ione Belarra ha formalizado su dimisión al frente de Podemos y convocado una asamblea extraordinaria para marzo tras no revalidar su escaño. En el plano judicial, la Fiscalía de Madrid ha abierto diligencias al PP por supuestos vínculos económicos con Koldo García.",
+      "resumen": "La escena política española experimenta movimientos decisivos: el PSOE constituye su comisión gestora encabezada por Francina Armengol y Rebeca Torró tras el recuento del voto exterior, mientras PP y Vox aceleran discretamente las negociaciones de sus pactos. En la izquierda, Ione Belarra anuncia que abandonará el liderazgo de Podemos el próximo marzo. En el ámbito judicial, la Policía desmantela la red del hacker Alcasec por narcotráfico y blanqueo, y el Tribunal Supremo desestima la querella de Vox contra el Ejecutivo por el caso Leire Díez.",
       "puntos_clave": [
-        "PP y Vox abren negociaciones inmediatas para conformar un Gobierno conjunto.",
-        "El PSOE constituye una comisión gestora encabezada por Francina Armengol y Rebeca Torró.",
-        "Ione Belarra deja la dirección de Podemos tras la pérdida de representación parlamentaria y convoca primarias en marzo.",
-        "La Fiscalía de Madrid investiga presuntos pagos del PP a Koldo García."
+        "El PSOE constituye su gestora con Armengol y Torró al frente tras imponerse en el voto exterior de 15 provincias.",
+        "Ione Belarra dejará la secretaría general de Podemos y convoca asamblea extraordinaria para marzo.",
+        "Detenido el hacker Alcasec junto a colaboradores por introducir droga en prisión y blanqueo de capitales."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la inteligencia artificial afronta una semana de creciente presión institucional y cautela operativa. En Washington, el consejero delegado de Nvidia, Jensen Huang, fue sometido a un severo escrutinio en el Congreso por el presunto desvío de semiconductores avanzados hacia mercados restringidos y acusaciones de acceso indebido a información clasificada, recibiendo el respaldo público de Donald Trump. De forma paralela, las cúpulas de OpenAI y Anthropic han reiterado advertencias sobre los riesgos de descontrol de los modelos punteros; de hecho, Anthropic ha suspendido temporalmente el entrenamiento de su nuevo modelo por motivos de seguridad. Por su parte, China ha aprobado límites normativos a los vínculos emocionales con robots humanoides y rechaza frenar su avance científico.",
+      "resumen": "La industria afronta tensiones entre escalabilidad y seguridad. Jensen Huang, consejero delegado de Nvidia, se enfrentó a un duro interrogatorio en el Congreso de Estados Unidos. Paralelamente, Anthropic y OpenAI han frenado líneas de entrenamiento e investigación tras lograr avances matemáticos teóricos capaces de comprometer los estándares actuales de cifrado digital. Ambas tecnológicas han reclamado una regulación federal estricta, mientras que expertos de China rechazan frontalmente cualquier desaceleración en el desarrollo de modelos avanzados.",
       "puntos_clave": [
-        "Interrogatorio a Jensen Huang en el Congreso de EE. UU. por el contrabando de microchips y la seguridad nacional.",
-        "Anthropic paraliza el entrenamiento de su siguiente modelo de IA ante riesgos de alineamiento y seguridad.",
-        "Líderes de OpenAI y Anthropic advierten de que la IA avanzada amenaza con rebasar la capacidad de supervisión humana.",
-        "Pekín restringe por ley el apego emocional a robots humanoides y defiende la continuidad de su investigación tecnológica."
+        "OpenAI y Anthropic limitan investigaciones internas de matemáticas avanzadas ante el riesgo de vulnerar protocolos de cifrado.",
+        "Anthropic paraliza el entrenamiento de su último modelo por motivos de seguridad y pide regulación a Washington.",
+        "El Congreso estadounidense cuestiona el monopolio y la hoja de ruta de Nvidia, recibiendo el respaldo público de Donald Trump."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "En el terreno diplomático internacional, el dirigente opositor venezolano Edmundo González ha regresado a Venezuela tras su exilio, elevando la tensión política en Caracas. En el este de Europa, un accidente con explosión en unas instalaciones nucleares rusas causó cinco bajas mortales, al tiempo que Moscú acusó a Bruselas de maniobrar con filtraciones sesgadas en torno a hipotéticas vías de negociación sobre Ucrania. En el hemisferio sur, la cumbre de Mercosur celebrada en Montevideo concluyó sin acuerdos de fondo debido a las marcadas divergencias entre los mandatarios del bloque, mientras que en Asia oriental los sondeos ratifican el fortalecimiento del movimiento soberanista en Taiwán.",
+      "resumen": "Vladímir Putin confirma que no asistirá a la cumbre del G20 programada por Donald Trump en Florida, en una semana marcada por el cruce de acusaciones entre Moscú, Londres y París debido a audios falsos atribuidos a Emmanuel Macron. En Estados Unidos, el exasesor de Seguridad Nacional John Bolton ha sido condenado a seis meses de prisión por custodia indebida de secretos de Estado. En el Caribe, tropas salvadoreñas desplegadas bajo la iniciativa de Nayib Bukele aseguran enclaves estratégicos en Haití junto a la policía local frente a las bandas armadas.",
       "puntos_clave": [
-        "El opositor venezolano Edmundo González regresa a Venezuela tras su estancia en el exilio.",
-        "Una explosión en un complejo nuclear en Rusia deja al menos cinco personas muertas.",
-        "Discrepancias políticas marcan la falta de avances en la cumbre semestral de Mercosur en Montevideo.",
-        "Cruce de acusaciones entre Rusia y la Unión Europea por filtraciones sobre negociaciones en Ucrania."
+        "Putin declina la invitación a la cumbre del G20 en Florida impulsada por Trump.",
+        "El exasesor de Seguridad Nacional estadounidense John Bolton es sentenciado a prisión por gestión irregular de material clasificado.",
+        "Fuerzas militares de El Salvador logran sus primeros avances operativos en Haití recuperando infraestructuras críticas."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La infraestructura del mercado bursátil global perfila un cambio de paradigma: Wall Street avanza en el despliegue técnico para habilitar la negociación ininterrumpida de acciones durante las 24 horas del día. En paralelo, el análisis financiero sitúa ya el elevado coste del cómputo y la energía como el principal obstáculo económico para la escalabilidad indefinida de la inteligencia artificial. En los medios de comunicación británicos, la cúpula de la radiotelevisión pública BBC ha advertido de un peligro real para la estabilidad del sector ante la inminente decisión sobre el modelo de financiación mediante canon.",
+      "resumen": "Wall Street sufre correcciones notables lideradas por el retroceso de Nvidia y de los valores semiconductores, lastrados por las dudas de los analistas sobre la rentabilidad inmediata de la ingente infraestructura de computación de la IA. Pese a la incertidumbre, la demanda de chips continúa sólida: TSMC ha comprometido 100.000 millones de dólares adicionales en su complejo de Arizona y los ingresos anualizados de OpenAI se sitúan ya cerca de los 50.000 millones de dólares.",
       "puntos_clave": [
-        "Wall Street ultima los preparativos para instaurar la cotización continua de acciones durante toda la noche.",
-        "El encarecimiento de la infraestructura de computación limita el margen de crecimiento de las empresas de IA.",
-        "Alerta en el sector audiovisual británico ante la redefinición del canon de la BBC."
+        "Las acciones de Nvidia y las tecnológicas de Wall Street caen ante el debate sobre el retorno del gasto en centros de datos.",
+        "TSMC amplía con 100.000 millones de dólares su inversión en factorías de chips en Arizona.",
+        "OpenAI alcanza una tasa de ingresos anualizados en torno a los 50.000 millones de dólares."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La investigación científica ha puesto el foco en la seguridad digital a raíz de la publicación de nuevos estudios sobre criptografía de retículos y mejoras teóricas en el algoritmo de Shor, capaces de acelerar el descifrado de estándares criptográficos frente a computadores cuánticos e IA. En el ámbito medioambiental, estudios sobre el terreno en África Oriental vinculan el aumento sostenido de las temperaturas con un repunte severo de la malaria en Ruanda. Por último, en Hong Kong concluyó el juicio por el asesinato de la modelo Abby Choi con la condena a cadena perpetua de los miembros de su familia política.",
+      "resumen": "Un grave accidente en el principal centro de investigación nuclear de Rusia provoca la muerte de cinco especialistas durante unas pruebas técnicas. Por otro lado, la presión sobre el coste medioambiental de la tecnología escala a nuevos foros: OpenAI ha recibido una queja formal en materia de derechos humanos por el consumo energético y la huella de carbono derivada de sus modelos a gran escala.",
       "puntos_clave": [
-        "Publicación de avances en criptografía de retículos y algoritmo de Shor reabre el debate sobre la vulnerabilidad del cifrado clásico.",
-        "El calentamiento global incrementa drásticamente la transmisión de la malaria en Ruanda.",
-        "Condenados en Hong Kong el exmarido y los familiares políticos por el asesinato de Abby Choi.",
-        "Tribunales de EE. UU. reactivan la orden de ejecución por fusilamiento del autor de la matanza de Fort Hood."
+        "Cinco fallecidos en una explosión en las instalaciones del centro nuclear ruso de Sarov.",
+        "Interponen una queja de derechos humanos contra OpenAI vinculada a las emisiones y el consumo hídrico de su infraestructura.",
+        "Estudios científicos revisan los riesgos toxicológicos específicos de los agentes antidisturbios en la salud femenina."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han centrado sus debates en la comparecencia de Jensen Huang ante el Congreso estadounidense, desatando una discusión técnica y política sobre la efectividad de las restricciones comerciales a los chips. Al mismo tiempo, publicaciones especializadas en X y foros de ciberseguridad han analizado con preocupación los informes procedentes de círculos del MIT y Anthropic sobre la eventual obsolescencia de los sistemas de encriptación convencionales, acompañadas de críticas a las grandes compañías tecnológicas por el impacto medioambiental del entrenamiento masivo de algoritmos.",
+      "resumen": "La conversación en X y Reddit ha estado dominada por la alerta sobre el 'apocalipsis del cifrado', desencadenada por filtraciones científicas relativas a algoritmos de IA aplicados a la criptografía. Asimismo, la tensa comparecencia de Jensen Huang en el Senado generó amplio debate sobre la viabilidad a largo plazo de la burbuja del hardware, mientras la intervención salvadoreña en Haití polariza la opinión en foros internacionales de política.",
       "puntos_clave": [
-        "Polarización en X respecto a la responsabilidad de Nvidia en la fuga de microchips hacia territorio chino.",
-        "Debate en foros técnicos sobre la necesidad de adoptar criptografía postcuántica de forma urgente.",
-        "Aumento del escrutinio social sobre el consumo energético de las infraestructuras de OpenAI y centros de datos."
+        "Viralización del debate sobre la capacidad de la IA para descifrar algoritmos criptográficos como RSA y curvas elípticas.",
+        "Discusión polarizada en redes respecto a la comparecencia de Jensen Huang y la dependencia del mercado de Nvidia.",
+        "Comentarios enfrentados en plataformas digitales ante el despliegue militar exterior de El Salvador."
       ]
     }
   ]
