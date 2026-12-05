@@ -1,59 +1,59 @@
 {
-  "fecha_actualizacion": "05/12/2026 00:53",
-  "titular_semana": "La IA sacude los mercados y la ciberseguridad global mientras la política española afronta reestructuraciones clave",
+  "fecha_actualizacion": "05/12/2026 08:41",
+  "titular_semana": "Crisis institucional en Nvidia tras la comparecencia de Jensen Huang y reconfiguración política en España",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La escena política española experimenta movimientos decisivos: el PSOE constituye su comisión gestora encabezada por Francina Armengol y Rebeca Torró tras el recuento del voto exterior, mientras PP y Vox aceleran discretamente las negociaciones de sus pactos. En la izquierda, Ione Belarra anuncia que abandonará el liderazgo de Podemos el próximo marzo. En el ámbito judicial, la Policía desmantela la red del hacker Alcasec por narcotráfico y blanqueo, y el Tribunal Supremo desestima la querella de Vox contra el Ejecutivo por el caso Leire Díez.",
+      "resumen": "La política española atraviesa una profunda reestructuración interna tras los últimos comicios. El PSOE ha formalizado su comisión gestora encabezada por Francina Armengol y Rebeca Torró para pilotar el partido hacia una nueva etapa, mientras el escrutinio del voto CERA mantiene una pugna ajustada por los escaños definitivos. Paralelamente, Ione Belarra ha anunciado que abandonará el liderazgo de Podemos y convocará un congreso extraordinario en marzo. En el ámbito judicial, el Tribunal Supremo ha desestimado la querella de Vox contra miembros del Gobierno para evitar duplicidades procesales.",
       "puntos_clave": [
-        "El PSOE constituye su gestora con Armengol y Torró al frente tras imponerse en el voto exterior de 15 provincias.",
-        "Ione Belarra dejará la secretaría general de Podemos y convoca asamblea extraordinaria para marzo.",
-        "Detenido el hacker Alcasec junto a colaboradores por introducir droga en prisión y blanqueo de capitales."
+        "Constituida la gestora del PSOE con Francina Armengol al frente para dirigir el periodo de transición orgánica.",
+        "Ione Belarra anuncia su salida de la secretaría general de Podemos y convoca un congreso extraordinario para la próxima primavera.",
+        "El Tribunal Supremo rechaza admitir a trámite la querella de Vox contra el Ejecutivo por el caso Leire Díez."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria afronta tensiones entre escalabilidad y seguridad. Jensen Huang, consejero delegado de Nvidia, se enfrentó a un duro interrogatorio en el Congreso de Estados Unidos. Paralelamente, Anthropic y OpenAI han frenado líneas de entrenamiento e investigación tras lograr avances matemáticos teóricos capaces de comprometer los estándares actuales de cifrado digital. Ambas tecnológicas han reclamado una regulación federal estricta, mientras que expertos de China rechazan frontalmente cualquier desaceleración en el desarrollo de modelos avanzados.",
+      "resumen": "El sector de la inteligencia artificial vive una semana de alta tensión regulatoria y científica. El consejero delegado de Nvidia, Jensen Huang, protagonizó una comprometida sesión ante el Congreso estadounidense marcada por reiteradas evasivas en plena investigación de la SEC, debilitando la posición corporativa de la firma. Simultáneamente, el debate de seguridad se ha intensificado ante el temor de que los nuevos modelos puedan quebrar sistemas estándar de cifrado, lo que ha llevado a OpenAI a frenar investigaciones en análisis matemático crítico y a Anthropic a posponer entrenamientos de nuevos modelos mientras reclama regulaciones federales urgentes.",
       "puntos_clave": [
-        "OpenAI y Anthropic limitan investigaciones internas de matemáticas avanzadas ante el riesgo de vulnerar protocolos de cifrado.",
-        "Anthropic paraliza el entrenamiento de su último modelo por motivos de seguridad y pide regulación a Washington.",
-        "El Congreso estadounidense cuestiona el monopolio y la hoja de ruta de Nvidia, recibiendo el respaldo público de Donald Trump."
+        "Duras críticas a Jensen Huang tras su testificación a puerta cerrada ante legisladores estadounidenses en el marco de las pesquisas de la SEC.",
+        "OpenAI y Anthropic alertan de los riesgos que plantean los avances de la IA en la vulneración de criptografía básica en internet.",
+        "Anthropic retrasa el entrenamiento de su nuevo modelo por motivos de seguridad y pide marcos regulatorios estrictos."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Vladímir Putin confirma que no asistirá a la cumbre del G20 programada por Donald Trump en Florida, en una semana marcada por el cruce de acusaciones entre Moscú, Londres y París debido a audios falsos atribuidos a Emmanuel Macron. En Estados Unidos, el exasesor de Seguridad Nacional John Bolton ha sido condenado a seis meses de prisión por custodia indebida de secretos de Estado. En el Caribe, tropas salvadoreñas desplegadas bajo la iniciativa de Nayib Bukele aseguran enclaves estratégicos en Haití junto a la policía local frente a las bandas armadas.",
+      "resumen": "En el plano internacional, el estrecho de Ormuz vuelve a registrar tensión tras el derribo y rescate del piloto de un caza militar de Estados Unidos. En Europa, el Parlamento Europeo vive fricciones entre bloques tras el acercamiento del Partido Popular a formaciones ultraconservadoras, al tiempo que la OTAN y la UE insisten en forzar vías de negociación con Moscú. En América Latina, la cumbre de Mercosur evidenció una fuerte fractura ideológica y comercial entre Lula da Silva y Javier Milei, mientras contingentes militares salvadoreños han iniciado operaciones de seguridad estratégica en Haití.",
       "puntos_clave": [
-        "Putin declina la invitación a la cumbre del G20 en Florida impulsada por Trump.",
-        "El exasesor de Seguridad Nacional estadounidense John Bolton es sentenciado a prisión por gestión irregular de material clasificado.",
-        "Fuerzas militares de El Salvador logran sus primeros avances operativos en Haití recuperando infraestructuras críticas."
+        "Rescatado un piloto estadounidense tras el derribo de un avión de combate en las inmediaciones del estrecho de Ormuz.",
+        "Choque frontal entre Lula y Milei por las normativas aduaneras y el futuro del Mercosur durante la cumbre del bloque.",
+        "Fuerzas de seguridad salvadoreñas asumen posiciones clave contra el crimen organizado en Haití dentro de la misión de intervención."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Wall Street sufre correcciones notables lideradas por el retroceso de Nvidia y de los valores semiconductores, lastrados por las dudas de los analistas sobre la rentabilidad inmediata de la ingente infraestructura de computación de la IA. Pese a la incertidumbre, la demanda de chips continúa sólida: TSMC ha comprometido 100.000 millones de dólares adicionales en su complejo de Arizona y los ingresos anualizados de OpenAI se sitúan ya cerca de los 50.000 millones de dólares.",
+      "resumen": "La carrera por el hardware de computación avanzada continúa redefiniendo las inversiones globales. TSMC ha formalizado una inyección adicional de 100.000 millones de dólares en sus plantas de semiconductores en Arizona para abastecer la demanda crítica de procesadores. Este movimiento coincide con cifras récord en el sector tecnológico, donde OpenAI sitúa sus ingresos anualizados en torno a los 50.000 millones de dólares, a pesar de las alertas del mercado sobre la insostenibilidad de los crecientes costes operativos de cómputo y consumo energético.",
       "puntos_clave": [
-        "Las acciones de Nvidia y las tecnológicas de Wall Street caen ante el debate sobre el retorno del gasto en centros de datos.",
-        "TSMC amplía con 100.000 millones de dólares su inversión en factorías de chips en Arizona.",
-        "OpenAI alcanza una tasa de ingresos anualizados en torno a los 50.000 millones de dólares."
+        "TSMC incrementa en 100.000 millones de dólares su inversión productiva en Arizona para sostener el suministro de chips avanzados.",
+        "OpenAI alcanza una estimación de ingresos anualizados de 50.000 millones de dólares en un entorno de elevados costes de infraestructura.",
+        "El acceso y financiación de capacidades masivas de cómputo se consolida como el principal cuello de botella para la industria digital."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Un grave accidente en el principal centro de investigación nuclear de Rusia provoca la muerte de cinco especialistas durante unas pruebas técnicas. Por otro lado, la presión sobre el coste medioambiental de la tecnología escala a nuevos foros: OpenAI ha recibido una queja formal en materia de derechos humanos por el consumo energético y la huella de carbono derivada de sus modelos a gran escala.",
+      "resumen": "Un grave accidente en infraestructuras deja al menos 26 fallecidos en el este de China a causa de un incendio declarado en el interior de un túnel de autopista. En el Mediterráneo, el drama migratorio se cobra la vida de al menos 23 personas en un naufragio frente a Túnez. En el apartado cultural y medioambiental, la Unesco ha reconocido oficialmente el mosaico cerámico zellige argelino en su lista de patrimonio inmaterial, mientras diversas organizaciones civiles han elevado denuncias contra compañías de IA por el impacto hídrico y de emisiones de carbono derivado de los centros de datos.",
       "puntos_clave": [
-        "Cinco fallecidos en una explosión en las instalaciones del centro nuclear ruso de Sarov.",
-        "Interponen una queja de derechos humanos contra OpenAI vinculada a las emisiones y el consumo hídrico de su infraestructura.",
-        "Estudios científicos revisan los riesgos toxicológicos específicos de los agentes antidisturbios en la salud femenina."
+        "Un incendio en un túnel vial en China provoca la muerte de al menos 26 personas según fuentes oficiales.",
+        "Mueren 23 migrantes africanos tras hundirse una embarcación en aguas tunecinas en su travesía hacia Europa.",
+        "La Unesco incorpora la técnica del mosaico zellige tradicional de Argelia a su inventario de patrimonio cultural inmaterial."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La conversación en X y Reddit ha estado dominada por la alerta sobre el 'apocalipsis del cifrado', desencadenada por filtraciones científicas relativas a algoritmos de IA aplicados a la criptografía. Asimismo, la tensa comparecencia de Jensen Huang en el Senado generó amplio debate sobre la viabilidad a largo plazo de la burbuja del hardware, mientras la intervención salvadoreña en Haití polariza la opinión en foros internacionales de política.",
+      "resumen": "Las redes sociales han focalizado su atención técnica en las filtraciones sobre investigaciones criptográficas realizadas por laboratorios de inteligencia artificial, discutiéndose activamente si la computación actual podría quebrar algoritmos de cifrado RSA y de retículos a corto plazo. Por otra parte, la accidentada declaración institucional de Jensen Huang ante el Comité del Congreso de EE.UU. y las imágenes de tropas salvadoreñas desplegadas en Puerto Príncipe han concentrado miles de debates geopolíticos y tecnológicos tanto en X como en foros especializados de Reddit.",
       "puntos_clave": [
-        "Viralización del debate sobre la capacidad de la IA para descifrar algoritmos criptográficos como RSA y curvas elípticas.",
-        "Discusión polarizada en redes respecto a la comparecencia de Jensen Huang y la dependencia del mercado de Nvidia.",
-        "Comentarios enfrentados en plataformas digitales ante el despliegue militar exterior de El Salvador."
+        "Debate masivo sobre la seguridad del cifrado en internet a raíz de informes internos de seguridad en OpenAI y avances teóricos de Anthropic.",
+        "Proliferación de análisis y críticas en Silicon Valley ante las más de 250 evasivas de Jensen Huang en su comparecencia judicial.",
+        "Fuerte polarización en redes por el despliegue del ejército salvadoreño de Bukele en infraestructuras estratégicas de Haití."
       ]
     }
   ]
