@@ -1,58 +1,62 @@
 {
-  "fecha_actualizacion": "06/12/2026 08:40",
-  "titular_semana": "Los hallazgos de vulnerabilidades criptográficas con IA y las tensiones geopolíticas en Oriente Próximo y Ucrania marcan la actualidad internacional",
+  "fecha_actualizacion": "06/12/2026 16:34",
+  "titular_semana": "Los avances de la IA en criptografía sacuden la ciberseguridad mientras Israel encara un posible relevo de Netanyahu",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La escena política española ha estado marcada por la conmemoración del 48º aniversario de la Constitución tras los comicios del 29N, en un clima de reorganización interna en el PSOE. Los socialistas buscan proyectar unidad en torno a Francina Armengol y rechazan las presiones judiciales vinculadas a investigaciones de la UCO, mientras el Tribunal Supremo ha desestimado admitir a trámite una querella de Vox contra Pedro Sánchez y Félix Bolaños. Por su parte, PP y Vox mantienen contactos discretos en sus procesos de negociación institucional.",
+      "resumen": "La conmemoración del Día de la Constitución ha estado marcada por el inicio formal del proceso de sucesión y reorganización interna en el PSOE. Los dirigentes territoriales han optado por proyectar una imagen de armonía en torno a Francina Armengol y evitar tensiones inmediatas sobre el calendario congresual, al tiempo que rechazan los informes de la UCO. En paralelo, Pedro Sánchez ha reivindicado su gestión y comprometido un traspaso de poderes ordenado, mientras Alberto Núñez Feijóo defiende la estabilidad de los ejecutivos de coalición ante las negociaciones abiertas con Vox.",
       "puntos_clave": [
-        "El Congreso acoge los actos del Día de la Constitución con la vista puesta en los equilibrios parlamentarios tras el 29N.",
-        "El PSOE afronta un proceso de reestructuración interna ante la presión judicial y las investigaciones de la UCO.",
-        "El Tribunal Supremo rechaza tramitar la querella de Vox contra miembros del Gobierno por el caso Leire Díez para evitar duplicidades procesales."
+        "El PSOE busca cerrar filas en torno a Francina Armengol y aplaza la disputa interna sobre el próximo congreso federal.",
+        "La cúpula socialista denuncia una ofensiva contra sus siglas tras los últimos informes de la UCO.",
+        "Pedro Sánchez reivindica su trayectoria en Moncloa y garantiza una transición institucional ejemplar.",
+        "Feijóo avala los pactos de coalición en pleno diálogo con Vox para conformar mayorías."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "OpenAI y Anthropic han revelado que sus modelos han detectado debilidades teóricas en ciertos sistemas de criptografía empleados en internet, si bien aseguran que no constituyen una amenaza inmediata para la seguridad de la red. Al mismo tiempo, ambas compañías afrontan expedientes de la Unión Europea ante posibles incidentes relacionados con agentes autónomos, mientras plataformas como YouTube anuncian que excluirán del reparto de ingresos por suscripción a las pistas musicales generadas íntegramente mediante inteligencia artificial.",
+      "resumen": "Investigaciones presentadas por OpenAI y Anthropic han identificado vulnerabilidades teóricas en métodos de cifrado esenciales para la seguridad de Internet, si bien ambas compañías aseguran que no conllevan riesgos inminentes. La industria se enfrenta a un escrutinio regulatorio creciente: la Comisión Europea ha abierto investigaciones formales sobre eventuales fallos de control de agentes autónomos, mientras Anthropic ha decidido pausar el entrenamiento de su nuevo modelo para solventar dudas de seguridad. Por su parte, plataformas como YouTube han anunciado la retirada de pagos publicitarios a canciones generadas íntegramente con IA.",
       "puntos_clave": [
-        "Anthropic y OpenAI presentan investigaciones sobre criptoanálisis teórico y debilidades matemáticas en protocolos de cifrado.",
-        "La Comisión Europea inicia pesquisas formales sobre OpenAI y Anthropic por riesgos asociados a 'fugas' de agentes de IA.",
-        "YouTube dejará de monetizar a través de suscripciones los temas musicales creados al 100% con herramientas de IA."
+        "OpenAI y Anthropic revelan fallas teóricas en protocolos criptográficos y criptografía de celosías.",
+        "La Unión Europea incoa expedientes a OpenAI y Anthropic para supervisar el comportamiento de sus agentes de IA.",
+        "Anthropic paraliza el entrenamiento de su último modelo para reforzar protocolos de contención y seguridad.",
+        "YouTube retira la monetización del fondo de suscripciones a las pistas musicales creadas al 100 % por IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "El conflicto en Oriente Próximo escala tras el anuncio de las fuerzas israelíes sobre la muerte del jefe militar de Hamás durante una operación en Gaza, junto a nuevas advertencias sobre el potencial armamentístico iraní. En Estados Unidos, el ejército ha ejecutado mediante fusilamiento al autor del tiroteo de Fort Hood, la primera pena de muerte militar aplicada en el país en 65 años. Asimismo, contingentes salvadoreños han intervenido operativamente en Haití junto a la policía local para recuperar infraestructuras clave en manos de bandas armadas.",
+      "resumen": "Oriente Próximo se sitúa en un punto de inflexión político y militar. En Israel, Gadi Eisenkot lidera negociaciones de última hora con el objetivo de formar una mayoría que ponga fin al mandato de Benjamín Netanyahu, en un contexto de constantes hostilidades en el que las fuerzas israelíes han abatido a un alto mando militar de Hamás en Gaza. En el plano internacional, tropas de El Salvador han intervenido militarmente en Haití en apoyo del Gobierno local asegurando infraestructuras críticas, y en Francia, la precampaña presidencial se acelera con el rearme de la izquierda moderada y los acercamientos de Marine Le Pen a Giorgia Meloni.",
       "puntos_clave": [
-        "Israel confirma la baja del máximo comandante militar de Hamás en una ofensiva sobre la Franja de Gaza.",
-        "EE. UU. ejecuta por fusilamiento a Nidal Hasan, autor de la matanza de Fort Hood de 2009, tras seis décadas y media de moratoria militar.",
-        "Tropas salvadoreñas aseguran zonas estratégicas en Puerto Príncipe en apoyo a las fuerzas de seguridad haitianas."
+        "Gadi Eisenkot apura los plazos constitucionales para presentar una coalición alternativa a Netanyahu en Israel.",
+        "Un bombardeo israelí acaba con el responsable del brazo militar de Hamás en el norte de la Franja de Gaza.",
+        "Contingentes militares salvadoreños combaten en Puerto Príncipe y toman el control de zonas clave en manos de bandas.",
+        "Crece la tensión entre Líbano e Israel con protestas continuadas de Hezbolá y advertencias sobre incidentes en Ormuz."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La industria tecnológica y de semiconductores continúa consolidando inversiones masivas. TSMC ha incrementado en 100.000 millones de dólares su presupuesto para su planta de fabricación avanzada en Arizona debido a la persistente demanda global de chips. En el sector corporativo, OpenAI sitúa su ritmo de ingresos anualizados en torno a los 50.000 millones de dólares, mientras los mercados observan de cerca las investigaciones de la SEC relativas a la gestión y operaciones en Nvidia.",
+      "resumen": "El sector tecnológico continúa marcando el ritmo de las finanzas internacionales. OpenAI ha alcanzado una tasa de ingresos anualizados de 50.000 millones de dólares, impulsada por la adopción masiva en entornos corporativos. En contraste, Nvidia atraviesa turbulencias institucionales tras reconocer en informes ante la SEC problemas de gobernanza interna relacionados con las investigaciones sobre su director ejecutivo, Jensen Huang. En materias primas, la minera Barrick Gold ha sufrido una interrupción operativa tras un asalto armado que causó ocho bajas mortales en un proyecto en Pakistán.",
       "puntos_clave": [
-        "TSMC compromete 100.000 millones adicionales en su fábrica de Arizona para asegurar el suministro de semiconductores de última generación.",
-        "OpenAI reporta una tasa de facturación anualizada estimada en 50.000 millones de dólares gracias a la demanda corporativa.",
-        "Nvidia enfrenta requerimientos regulatorios de la SEC en el marco de revisiones a sus órganos directivos."
+        "OpenAI escala sus ingresos anualizados hasta los 50.000 millones de dólares.",
+        "Nvidia admite fallas directivas en documentación entregada a la SEC mientras avanzan las pesquisas sobre Huang.",
+        "Un ataque contra instalaciones de Barrick Gold en Pakistán deja ocho muertos y golpea la minería de la región."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "En el plano científico, la misión espacial china Tianwen-2 ha completado con éxito la toma de muestras de un asteroide próximo a la Tierra, afianzando el programa de exploración interplanetaria del país asiático. En materia climática y de protección civil, los efectos continuados del fenómeno El Niño han provocado graves inundaciones en Ecuador, donde el número de víctimas mortales supera ya la treintena en lo que va de temporada.",
+      "resumen": "La actualidad social estadounidense ha estado protagonizada por la ejecución militar de Nidal Hasan, responsable del tiroteo de Fort Hood en 2009, mediante pelotón de fusilamiento, un método inédito en el ejército del país desde la Segunda Guerra Mundial. En Nueva York, la defensa legal de Luigi Mangione ha solicitado formalmente fijar un límite de condena a 25 años de prisión. Por otro lado, en la costa oriental de Australia, la muerte de un surfista por el ataque de un tiburón ha coincidido con los actos de recuerdo del tiroteo masivo en Bondi Beach.",
       "puntos_clave": [
-        "La sonda china Tianwen-2 recolecta muestras de material rocoso en un asteroide cercano a la órbita terrestre.",
-        "Ecuador eleva a cerca de 40 los fallecidos por fuertes lluvias e inundaciones vinculadas al fenómeno de El Niño.",
-        "Las autoridades estadounidenses enfrentan protestas y peticiones de investigación tras el disparo de un agente del ICE contra un migrante hondureño."
+        "Estados Unidos aplica el pelotón de fusilamiento militar a Nidal Hasan, el primero desde 1945.",
+        "Los abogados de Luigi Mangione reclaman ante la justicia una pena máxima no superior a 25 años.",
+        "Un ataque mortal de escualo reabre el debate sobre seguridad marina en el este de Australia."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las plataformas X y Reddit concentran el debate técnico en los recientes artículos sobre criptoanálisis, computación cuántica y la vulnerabilidad potencial de sistemas basados en curvas elípticas y redes euclidianas. Paralelamente, se mantiene una intensa discusión en torno a la implicación de empresas tecnológicas de defensa en espacios civiles, tras las críticas vertidas contra una galería de arte en Brooklyn por acoger un acto corporativo de Palantir.",
+      "resumen": "Las redes sociales han focalizado su atención técnica en el hallazgo de vulnerabilidades en cifrados informáticos mediante IA, desatando advertencias de criptógrafos y desarrolladores sobre la necesidad de blindar la infraestructura bancaria y digital. A su vez, genera un intenso debate el despliegue militar del presidente salvadoreño Nayib Bukele en territorio haitiano, así como la controversia en torno a espacios culturales que albergan eventos corporativos vinculados a compañías del sector de defensa y vigilancia.",
       "puntos_clave": [
-        "Discusión técnica en foros especializados sobre mejoras al algoritmo de Shor y la resistencia de la criptografía de retículos ante la IA.",
-        "Controversia social y llamadas al boicot por la celebración de eventos de firmas vinculadas al sector de defensa en centros culturales."
+        "Criptógrafos e ingenieros debaten en X la capacidad de la IA para descifrar algoritmos matemáticos complejos como Shor y celosías.",
+        "Discusión polarizada en redes en torno a la legitimidad y eficacia de la intervención armada salvadoreña en Haití.",
+        "Críticas virales en Reddit contra instituciones culturales por colaborar con contratistas de seguridad tecnológica."
       ]
     }
   ]
