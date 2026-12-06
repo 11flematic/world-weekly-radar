@@ -1,59 +1,59 @@
 {
-  "fecha_actualizacion": "05/12/2026 16:38",
-  "titular_semana": "Escalada militar en el estrecho de Ormuz e inicio de la transición política en España con el PSOE en gestora",
+  "fecha_actualizacion": "06/12/2026 00:38",
+  "titular_semana": "Escalada militar en el estrecho de Ormuz e hitos en criptoanálisis e inteligencia artificial marcan la agenda internacional",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La política nacional entra en una fase de transición marcada por el inicio formal del traspaso de poderes, en el que el Partido Popular ha exigido neutralidad institucional al Ejecutivo en funciones. Paralelamente, el PSOE ha constituido una comisión gestora liderada por Francina Armengol para pilotar la etapa posterior a Pedro Sánchez y contener el avance de la oposición, mientras en el ámbito técnico continúan las complejas labores para extraer el combustible del buque Med Emre en el puerto de Cartagena.",
+      "resumen": "El tablero político español se centra en la reorganización interna del PSOE ante una nueva etapa post-Sánchez, con llamamientos a la estabilidad orgánica para evitar divisiones del pasado. Paralelamente, el Partido Popular exige al Ejecutivo saliente frenar cualquier compromiso presupuestario o institucional relevante antes del relevo, en un contexto en el que se analiza el papel del auge de Vox en la normalización de fuerzas similares en el resto de Europa.",
       "puntos_clave": [
-        "El PSOE constituye una gestora presidida por Francina Armengol para gestionar el relevo orgánico y hacer frente común contra PP y Vox.",
-        "El Partido Popular inicia los contactos para el traspaso de poderes solicitando neutralidad al Gobierno saliente.",
-        "Dispositivo técnico en Cartagena para vaciar el combustible del petrolero naufragado Med Emre bajo estrictas medidas de seguridad."
+        "El PSOE aborda su reestructuración federal y busca evitar fricciones internas de cara al nuevo ciclo político.",
+        "El Partido Popular demanda contención en el gasto y nombramientos al Gobierno saliente para no hipotecar la investidura.",
+        "Análisis del impacto y afianzamiento de Vox en la homologación de la ultraderecha en el panorama europeo."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la inteligencia artificial afronta un endurecimiento del escrutinio técnico y regulatorio. Mientras los ingresos anualizados de OpenAI alcanzan los 50.000 millones de dólares, firmas como Anthropic han pausado el entrenamiento de nuevos modelos por motivos de seguridad y destacados líderes tecnológicos piden frenar riesgos ante el Congreso de EE. UU. En paralelo, China ha rechazado abiertamente las llamadas occidentales a ralentizar la investigación, priorizando el desarrollo tecnológico.",
+      "resumen": "OpenAI y Anthropic han identificado vulnerabilidades teóricas en esquemas criptográficos avanzados, acelerando la petición conjunta de la industria y la administración estadounidense para blindar los sistemas digitales. Entretanto, plataformas como YouTube han comenzado a excluir a las pistas íntegramente compuestas por IA de los pagos por suscripción, mientras los investigadores en China descartan desacelerar el desarrollo pese a las advertencias de Occidente.",
       "puntos_clave": [
-        "Anthropic paraliza temporalmente la instrucción de su próximo modelo para reforzar las garantías de seguridad y alineamiento.",
-        "OpenAI eleva su estimación de ingresos anualizados a 50.000 millones de dólares en medio de quejas sobre trabas a evaluadores independientes.",
-        "China descarta frenar la investigación en IA frente a los llamamientos de contención emitidos desde Washington."
+        "OpenAI y Anthropic publican investigaciones sobre fallos teóricos en criptografía sin riesgo inmediato, pero apremian a renovar estándares.",
+        "YouTube retira la monetización por derechos de suscripción a canciones generadas en su totalidad por inteligencia artificial.",
+        "Expertos e instituciones en China rechazan frenar el desarrollo tecnológico frente a las peticiones regulatorias occidentales."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La inestabilidad internacional se intensifica con un grave incidente en el estrecho de Ormuz tras el derribo de un caza estadounidense F-16 y el ataque a tres buques cisterna. En Washington, Donald Trump ha designado a Mike Waltz como portavoz de la Casa Blanca, mientras la justicia condena al exasesor John Bolton. En el Parlamento Europeo, el acercamiento del Partido Popular Europeo a los grupos de extrema derecha ha alterado los equilibrios de gobernabilidad comunitaria.",
+      "resumen": "La tensión se ha disparado en Oriente Medio tras el derribo de un caza del ejército estadounidense y el ataque a tres petroleros en las aguas del estrecho de Ormuz. En América Latina, las diferencias ideológicas entre Brasil y Argentina amenazan la cohesión interna de Mercosur, mientras tropas salvadoreñas han comenzado a operar en territorio haitiano para recuperar infraestructuras clave en apoyo a las fuerzas locales.",
       "puntos_clave": [
-        "Un caza de combate estadounidense es derribado en las inmediaciones del estrecho de Ormuz en un contexto de ataques a petroleros.",
-        "El Partido Popular Europeo fractura las mayorías tradicionales en Bruselas al apoyarse en las formaciones ultraconservadoras.",
-        "Donald Trump nombra al congresista Mike Waltz como nuevo secretario de prensa de la Casa Blanca."
+        "Un piloto estadounidense es rescatado tras el derribo de su caza en el estrecho de Ormuz en plena oleada de ataques a petroleros.",
+        "Lula da Silva advierte a Javier Milei de una 'línea roja' para salvaguardar la viabilidad del bloque Mercosur.",
+        "Tropas de El Salvador aseguran puntos estratégicos en Haití en el marco de la misión de contención contra las bandas."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El pulso por el control de la cadena de suministro tecnológica domina los mercados financieros, con TSMC comprometiendo 100.000 millones de dólares adicionales para su complejo en Arizona. Por su parte, Nvidia atraviesa turbulencias regulatorias e internas ante la SEC tras la controvertida comparecencia parlamentaria de Jensen Huang. En América Latina, las diferencias ideológicas entre Argentina y Brasil continúan tensionando el futuro del Mercosur.",
+      "resumen": "El sector de los microchips continúa su expansión masiva con el anuncio de TSMC de inyectar 100.000 millones de dólares adicionales en su planta estadounidense de Arizona para responder a la demanda de hardware para IA. Al mismo tiempo, OpenAI consolida un ritmo de ingresos anualizados próximo a los 50.000 millones de dólares, mientras Nvidia afronta investigaciones de los reguladores bursátiles sobre la gestión de su dirección.",
       "puntos_clave": [
-        "TSMC inyecta 100.000 millones de dólares en su fábrica de Arizona para atender la elevada demanda mundial de semiconductores.",
-        "Nvidia reconoce fallas de control interno ante la SEC tras las pesquisas sobre su dirección ejecutiva.",
-        "Fricciones diplomáticas y comerciales entre Milei y Lula traban los avances estructurales en el seno de Mercosur."
+        "TSMC compromete 100.000 millones de dólares adicionales en sus instalaciones de semiconductores en Estados Unidos.",
+        "OpenAI alcanza una estimación de 50.000 millones de dólares en ingresos anualizados gracias al empuje empresarial.",
+        "Nvidia se somete a escrutinio formal ante la SEC por cuestiones relativas a su gobierno corporativo y directivos."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La comunidad científica debate nuevas investigaciones teóricas en criptoanálisis que comprometen los estándares actuales de cifrado ante el avance del cálculo algorítmico y cuántico. En el ámbito social y de sucesos, un grave incendio en un túnel viario en China ha provocado la muerte de al menos 26 personas, mientras París conmemora el centenario del fallecimiento del pintor impresionista Claude Monet.",
+      "resumen": "Las Fuerzas Armadas estadounidenses han ejecutado mediante pelotón de fusilamiento a Nidal Hasan por la matanza militar de Fort Hood en 2009, en lo que supone el primer castigo capital castrense de este tipo en más de seis décadas. Por otra parte, la defensa de Luigi Mangione ha solicitado una condena máxima de 25 años tras las disculpas del acusado, mientras en el ámbito educativo proliferan demandas contra Google para prohibir herramientas de IA en las aulas.",
       "puntos_clave": [
-        "Publicaciones sobre criptografía de retículos y mejoras al algoritmo de Shor reabren el debate sobre la seguridad del cifrado de datos.",
-        "Al menos 26 fallecidos tras desatarse un incendio en un túnel de autopista en la República Popular China.",
-        "Francia celebra el centenario de la muerte de Claude Monet con exposiciones conmemorativas en la red de museos parisinos."
+        "Estados Unidos aplica la pena de muerte por fusilamiento a Nidal Hasan tras 65 años sin ejecuciones militares con este método.",
+        "La defensa de Luigi Mangione reclama un límite penal de 25 años tras desmarcarse este de cualquier halo reivindicativo.",
+        "Familias y colectivos en EE. UU. demandan a Google para excluir el modelo Gemini de las escuelas públicas."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han concentrado su atención en las especulaciones sobre una posible quiebra de los sistemas de cifrado global a raíz de recientes informes de laboratorios de IA y computación cuántica. Asimismo, el despliegue de tropas salvadoreñas en Haití para recuperar infraestructuras clave y la declaración de Jensen Huang ante el Congreso estadounidense han generado amplias divisiones en X y Reddit.",
+      "resumen": "El debate en X y Reddit se ha polarizado en torno a los recientes avances en criptografía de retículos y algoritmos cuánticos, que reabren la discusión sobre la caducidad inminente del cifrado clásico. En el plano político, la intervención militar de El Salvador en Haití suscita división entre quienes apoyan el modelo Bukele y los críticos de su exteriorización, sumado a la alarma por el uso de agentes autónomos de IA en ciberataques corporativos.",
       "puntos_clave": [
-        "Intensa conversación sobre el denominado 'cripto-apocalipsis' y la necesidad urgente de migrar hacia estándares post-cuánticos.",
-        "Debates sobre la eficacia e implicaciones legales del despliegue militar impulsado por El Salvador en territorio haitiano.",
-        "Críticas y análisis virales sobre la vulneración cibernética de plataformas como DoorDash mediante herramientas automatizadas de IA."
+        "Discusión técnica sobre la resiliencia del cifrado en internet ante el avance conjunto del cómputo cuántico y modelos de lenguaje.",
+        "División de opiniones sobre el despliegue de tropas de El Salvador en Haití y su impacto en la seguridad regional.",
+        "Preocupación entre expertos en ciberseguridad por el empleo de herramientas automatizadas de IA en filtraciones corporativas."
       ]
     }
   ]
