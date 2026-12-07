@@ -1,59 +1,53 @@
 {
-  "fecha_actualizacion": "07/12/2026 00:38",
-  "titular_semana": "Eisenkot anuncia un acuerdo para formar gobierno en Israel mientras los avances de la IA en criptografía sacuden la seguridad digital",
+  "fecha_actualizacion": "07/12/2026 09:17",
+  "titular_semana": "Inestabilidad política en Israel y temores por vulnerabilidades criptográficas impulsadas por la IA",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La política nacional ha estado marcada por los actos del Día de la Constitución y las negociaciones de investidura y gobernabilidad. Alberto Núñez Feijóo ha acelerado los contactos y se ha mostrado favorable a pactar un gobierno de coalición con Vox tras constatar una alta sintonía mutua. Paralelamente, el PSOE afronta tensiones internas y críticas hacia las investigaciones de la UCO, cerrando filas en su Comité Federal en torno a Francina Armengol para aplazar disputas de liderazgo. En el plano judicial y de seguridad, la Junta Electoral de Melilla ha desestimado las denuncias de irregularidades de PP y Vox sobre las elecciones del 29N, y las fuerzas de seguridad han vuelto a detener al histórico narcotraficante Sito Miñanco en una operación con cinco toneladas de cocaína incautadas.",
+      "resumen": "La escena política española permanece marcada por la interinidad y la presión de negociaciones para la formación de gobierno, con el Partido Popular buscando coaliciones tras la reciente salida de Pedro Sánchez. Paralelamente, la crónica de sucesos destaca la detención del narcotraficante Sito Miñanco en una operación a gran escala en Galicia.",
       "puntos_clave": [
-        "Feijóo acelera las negociaciones con Vox y defiende la viabilidad de una coalición de gobierno.",
-        "El PSOE busca cohesión interna en torno a Armengol y rechaza abrir el debate sucesorio en su Comité Federal.",
-        "Detenido de nuevo Sito Miñanco en un operativo policial con cinco toneladas de cocaína."
+        "Feijóo negocia con Vox mientras se busca estabilidad gubernamental.",
+        "Detención de Sito Miñanco tras la incautación de cinco toneladas de cocaína."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La seguridad criptográfica y la sostenibilidad económica han centrado la agenda tecnológica. Modelos de OpenAI y Anthropic han identificado debilidades teóricas en protocolos de cifrado y redes de celosías (lattice), obligando a ambas compañías a restringir accesos a sus investigaciones y acelerar la modernización de los estándares de ciberseguridad. Por motivos de seguridad y alineamiento, Anthropic ha pospuesto el entrenamiento de su próximo modelo fundacional. En el plano comercial, YouTube ha anunciado la desmonetización total de pistas musicales generadas íntegramente por IA, mientras la emergente 'Anything', valorada en 100 millones de dólares en pleno auge del 'vibe-coding', ha cerrado abruptamente sus operaciones.",
+      "resumen": "La industria se encuentra en alerta ante el hallazgo de vulnerabilidades en los sistemas de cifrado de internet por parte de OpenAI y Anthropic, lo que ha acelerado los planes de actualización de seguridad. En el ámbito corporativo, destaca el cierre de la startup 'Anything' y las nuevas restricciones de YouTube a la monetización de música generada por IA.",
       "puntos_clave": [
-        "OpenAI y Anthropic descubren vulnerabilidades teóricas en sistemas criptográficos y restringen accesos.",
-        "Anthropic paraliza temporalmente el entrenamiento de su nuevo modelo por motivos de seguridad.",
-        "YouTube retira los pagos por suscripción a las canciones producidas exclusivamente mediante IA."
+        "OpenAI y Anthropic detectan riesgos teóricos en la criptografía actual.",
+        "YouTube deja de monetizar contenidos musicales creados íntegramente por IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Gadi Eisenkot ha comunicado al presidente israelí Isaac Herzog que dispone de los apoyos para formar un gobierno de emergencia en minoría destinado a desbancar a Benjamin Netanyahu, cuyo entorno advierte de la inestabilidad de la fórmula con respaldo árabe. El anuncio coincide con la muerte del jefe militar de Hamás en Gaza y con un incidente en el golfo de Omán, donde el ejército estadounidense derribó por fuego amigo uno de sus propios cazas F-16. En Europa, Marine Le Pen ha propuesto un eje con los gobiernos de Italia y España para reformar la Unión Europea, mientras en el plano de misiones internacionales, contingentes de El Salvador han tomado posiciones estratégicas de infraestructura en Haití.",
+      "resumen": "Israel afronta un cambio de mando tras el anuncio de Eisenkot de formar un nuevo gobierno para sustituir a Netanyahu, generando alta tensión en la clase política. En el plano internacional, preocupa el aumento de las ventas mundiales de armas, la retirada de los cascos azules en Líbano y la creciente influencia del independentismo en Taiwán.",
       "puntos_clave": [
-        "Eisenkot declara estar listo para liderar un nuevo ejecutivo en Israel y sustituir a Netanyahu.",
-        "EE. UU. investiga el derribo por fuego amigo de un caza F-16 propio cerca del estrecho de Ormuz.",
-        "Tropas salvadoreñas aseguran infraestructuras energéticas clave contra las bandas en Haití."
+        "Eisenkot anuncia un pacto para desplazar a Netanyahu del poder.",
+        "Incidentes de fuego amigo en el Golfo y ataques hutíes en Arabia Saudí."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El sector tecnológico y de semiconductores experimenta un escrutinio regulatorio creciente, reflejado en la comparecencia de Jensen Huang (Nvidia) ante el Senado estadounidense, donde el Departamento de Justicia ha descartado por el momento conductas criminales antimonopolio. El cierre de la startup de desarrollo asistido Anything constata el inicio de una corrección en las valoraciones de herramientas de código generativo. Al mismo tiempo, el sector bancario e infraestructuras críticas han comenzado a revisar sus calendarios de gasto en ciberseguridad ante la aceleración de modelos matemáticos capaces de comprometer el cifrado tradicional.",
+      "resumen": "Los mercados financieros globales han comenzado a adoptar sesiones de negociación extendidas de 23 horas en Asia, marcando un cambio estructural en el comercio bursátil. Por otro lado, la industria armamentística registra cifras récord de ventas en un contexto de incertidumbre global.",
       "puntos_clave": [
-        "El cierre de Anything evidencia ajustes de valoración en el sector de herramientas de software basadas en IA.",
-        "Nvidia supera la presión del Senado estadounidense tras clarificar la Fiscalía que no aprecia indicios penales.",
-        "Las alertas sobre cifrado impulsan revisiones preventivas de costes tecnológicos en el sector financiero."
+        "Lanzamiento del trading de 23 horas en Asia.",
+        "Máximos históricos en ventas de grandes fabricantes de armamento."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "En el terreno científico, la divulgación de dos trabajos teóricos que optimizan el algoritmo de Shor ha reabierto el debate sobre los plazos reales para la computación cuántica aplicada a la ruptura de sistemas RSA y curvas elípticas. En el ámbito social, Irán ha autorizado formalmente a las mujeres a conducir motocicletas, aunque sujeta el permiso al uso obligatorio del hiyab. En Australia, la sociedad civil y las instituciones han conmemorado el primer aniversario de las víctimas del tiroteo en Bondi Beach, mientras en Nigeria los ataques armados contra aldeas rurales se han cobrado al menos 80 víctimas mortales.",
+      "resumen": "Destaca la reanudación de la búsqueda del vuelo MH370 por parte de Malasia y la alerta sanitaria en Australia ante un posible caso de ébola importado. A nivel social, persisten las tensiones en América Latina tras altercados violentos en Colombia y Somalia, así como manifestaciones contra el INE en México.",
       "puntos_clave": [
-        "Avances teóricos en el algoritmo de Shor reducen los márgenes de seguridad del cifrado asimétrico clásico.",
-        "Irán autoriza a las mujeres a circular en motocicleta bajo la condición estricta de vestir el velo.",
-        "Ataques armados en el norte de Nigeria dejan más de 80 fallecidos en comunidades agrícolas."
+        "Malasia reabre la investigación sobre el MH370.",
+        "Australia investiga un posible caso de ébola en un viajero procedente del Congo."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "El foco de debate en X y Reddit ha virado con fuerza hacia las implicaciones de las investigaciones criptográficas de MIT CSAIL y Anthropic, donde criptógrafos y desarrolladores discuten la urgencia de migrar hacia sistemas post-cuánticos. Igualmente, el cierre repentino de 'Anything' tras recaudar capital millonario ha disparado las conversaciones sobre la viabilidad a largo plazo de la programación basada exclusivamente en prompts ('vibe-coding'). La sátira televisiva sobre las audiencias de Silicon Valley en Washington y el debate sobre los derechos de autor frente a la música sintética completan las tendencias más compartidas.",
+      "resumen": "El debate digital se concentra en las implicaciones de las brechas de seguridad criptográfica detectadas por laboratorios de IA y su potencial impacto en la infraestructura bancaria y estatal. Asimismo, se viralizan críticas y parodias sobre el papel de las grandes corporaciones tecnológicas en las audiencias gubernamentales en EE. UU.",
       "puntos_clave": [
-        "Amplia discusión técnica en foros sobre la resiliencia del cifrado bancario ante modelos avanzados de IA.",
-        "Escepticismo y debate sobre la burbuja del 'vibe-coding' tras la caída repentina de startups punteras.",
-        "Polémica en la industria creativa tras la decisión de YouTube de desmonetizar la música generada por IA."
+        "Debate técnico sobre la ruptura de algoritmos de cifrado (Shor, RSA).",
+        "Críticas a la relación entre grandes firmas tecnológicas y organismos de defensa."
       ]
     }
   ]
