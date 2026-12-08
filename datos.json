@@ -1,53 +1,59 @@
 {
-  "fecha_actualizacion": "07/12/2026 09:17",
-  "titular_semana": "Inestabilidad política en Israel y temores por vulnerabilidades criptográficas impulsadas por la IA",
+  "fecha_actualizacion": "08/12/2026 00:46",
+  "titular_semana": "La IA expone fisuras en la criptografía mundial mientras Eisenkot cerca el relevo de Netanyahu en Israel",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La escena política española permanece marcada por la interinidad y la presión de negociaciones para la formación de gobierno, con el Partido Popular buscando coaliciones tras la reciente salida de Pedro Sánchez. Paralelamente, la crónica de sucesos destaca la detención del narcotraficante Sito Miñanco en una operación a gran escala en Galicia.",
+      "resumen": "La vida política nacional está marcada por las tensiones del traspaso de poderes tras los recientes comicios. El Partido Popular ha exigido fiscalizar y conocer con antelación las medidas que adopte el Gobierno en funciones de Pedro Sánchez en el Consejo de Ministros. Paralelamente, Fernando Grande-Marlaska ha formalizado su renuncia al acta de diputado en el Congreso para regresar a la judicatura, mientras la administración electoral tumba las impugnaciones sobre las garantías del escrutinio.",
       "puntos_clave": [
-        "Feijóo negocia con Vox mientras se busca estabilidad gubernamental.",
-        "Detención de Sito Miñanco tras la incautación de cinco toneladas de cocaína."
+        "El Partido Popular exige al Ejecutivo en funciones limitar sus decisiones y coordinar el traspaso de poderes.",
+        "Fernando Grande-Marlaska renuncia a su escaño parlamentario para reincorporarse a la carrera judicial.",
+        "La Junta Electoral desestima las denuncias promovidas sobre presuntas irregularidades en los comicios del 29N."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria se encuentra en alerta ante el hallazgo de vulnerabilidades en los sistemas de cifrado de internet por parte de OpenAI y Anthropic, lo que ha acelerado los planes de actualización de seguridad. En el ámbito corporativo, destaca el cierre de la startup 'Anything' y las nuevas restricciones de YouTube a la monetización de música generada por IA.",
+      "resumen": "Salto de alerta e hitos de coordinación en la industria tecnológica. Investigadores de OpenAI y Anthropic han descubierto debilidades teóricas en los protocolos de cifrado que sustentan internet, lo que ha obligado a restringir accesos de investigación y acelerar la transición hacia criptografía postcuántica. En paralelo, Bruselas ha incoado pesquisas formales por la autonomía de agentes de IA, mientras Nvidia, Microsoft y OpenAI sellan una alianza para interoperar sistemas agénticos.",
       "puntos_clave": [
-        "OpenAI y Anthropic detectan riesgos teóricos en la criptografía actual.",
-        "YouTube deja de monetizar contenidos musicales creados íntegramente por IA."
+        "Anthropic y OpenAI hallan vulnerabilidades en algoritmos de cifrado de datos, acelerando reformas en ciberseguridad.",
+        "La Unión Europea abre investigaciones preliminares sobre el comportamiento y contención de agentes autónomos.",
+        "Nvidia, OpenAI y Microsoft aúnan tecnologías para desplegar plataformas integradas de agentes de IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Israel afronta un cambio de mando tras el anuncio de Eisenkot de formar un nuevo gobierno para sustituir a Netanyahu, generando alta tensión en la clase política. En el plano internacional, preocupa el aumento de las ventas mundiales de armas, la retirada de los cascos azules en Líbano y la creciente influencia del independentismo en Taiwán.",
+      "resumen": "Oriente Próximo encara un momento decisivo con las negociaciones del exgeneral Gadi Eisenkot para articular una coalición que logre desbancar del poder a Benjamin Netanyahu en el Parlamento israelí. En el continente europeo, la ultraderecha de AfD aspira a romper el cordón sanitario en Sajonia-Anhalt para encabezar su primer gobierno regional, al tiempo que Donald Trump redobla sus advertencias de retirar tropas y suprimir el respaldo financiero a Ucrania.",
       "puntos_clave": [
-        "Eisenkot anuncia un pacto para desplazar a Netanyahu del poder.",
-        "Incidentes de fuego amigo en el Golfo y ataques hutíes en Arabia Saudí."
+        "Gadi Eisenkot avanza en la ronda de apoyos parlamentarios para forzar la salida de Netanyahu en Israel.",
+        "Alarma en Alemania ante la posibilidad de que AfD alcance la presidencia regional en Sajonia-Anhalt.",
+        "Los 125 miembros del Tribunal Penal Internacional recurren a la vía diplomática frente al castigo sancionador de Estados Unidos."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Los mercados financieros globales han comenzado a adoptar sesiones de negociación extendidas de 23 horas en Asia, marcando un cambio estructural en el comercio bursátil. Por otro lado, la industria armamentística registra cifras récord de ventas en un contexto de incertidumbre global.",
+      "resumen": "Inestabilidad en el sector tecnológico y financiero internacional. Las acciones de Nvidia continúan bajo presión tras posponer la presentación de sus estados contables y desvelarse concesiones regulatorias pasadas con Pekín relativas al suministro de semiconductores. En el terreno corporativo, Elon Musk ha cancelado la proyectada integración entre Tesla y SpaceX por discrepancias de valoración patrimonial.",
       "puntos_clave": [
-        "Lanzamiento del trading de 23 horas en Asia.",
-        "Máximos históricos en ventas de grandes fabricantes de armamento."
+        "Nvidia retrocede en los parqués debido a demoras contables y a la divulgación de compromisos regulatorios en China.",
+        "Se frustra definitivamente la fusión entre Tesla y SpaceX al no existir consenso sobre la valoración entre ambas partes.",
+        "Los análisis de mercado advierten de un endurecimiento del acceso al primer empleo para graduados ante la automatización."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Destaca la reanudación de la búsqueda del vuelo MH370 por parte de Malasia y la alerta sanitaria en Australia ante un posible caso de ébola importado. A nivel social, persisten las tensiones en América Latina tras altercados violentos en Colombia y Somalia, así como manifestaciones contra el INE en México.",
+      "resumen": "La reconstrucción de la catedral de Notre-Dame de París alcanza un hito con la inauguración de sus nuevas vidrieras, en una semana de relevancia cultural marcada también por las nominaciones cinematográficas de los Globos de Oro. En el plano neurocientífico, nuevas investigaciones respaldan la incidencia directa del estímulo musical en la regeneración de la salud cerebral y el tratamiento de trastornos cognitivos.",
       "puntos_clave": [
-        "Malasia reabre la investigación sobre el MH370.",
-        "Australia investiga un posible caso de ébola en un viajero procedente del Congo."
+        "Notre-Dame de París presenta públicamente las nuevas vidrieras diseñadas para su reapertura.",
+        "Estudios neurológicos constatan beneficios mensurables de la música sobre la plasticidad y salud del cerebro humano.",
+        "Conmoción en Bélgica ante la fuga carcelaria de un condenado por asesinato tras intercambiar vestimenta con su hija."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "El debate digital se concentra en las implicaciones de las brechas de seguridad criptográfica detectadas por laboratorios de IA y su potencial impacto en la infraestructura bancaria y estatal. Asimismo, se viralizan críticas y parodias sobre el papel de las grandes corporaciones tecnológicas en las audiencias gubernamentales en EE. UU.",
+      "resumen": "Las plataformas X y Reddit concentran el debate técnico en el impacto del criptanálisis avanzado y la computación reticular desvelada por los modelos de IA, señalando riesgos sistémicos para la banca y las transacciones digitales. Igualmente, genera una fuerte repercusión la intervención de tropas salvadoreñas en las áreas portuarias de Haití contra el crimen organizado y el veto de YouTube a la monetización de temas musicales sintéticos.",
       "puntos_clave": [
-        "Debate técnico sobre la ruptura de algoritmos de cifrado (Shor, RSA).",
-        "Críticas a la relación entre grandes firmas tecnológicas y organismos de defensa."
+        "Debate encendido entre desarrolladores ante la capacidad de la IA para comprometer estándares clásicos de encriptación.",
+        "Amplia repercusión en redes sobre la efectividad y el alcance del despliegue de fuerzas de seguridad salvadoreñas en Haití.",
+        "Controversia en la comunidad creativa por la desmonetización impuesta por YouTube a la música generada íntegramente por IA."
       ]
     }
   ]
