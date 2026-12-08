@@ -1,59 +1,53 @@
 {
-  "fecha_actualizacion": "08/12/2026 00:46",
-  "titular_semana": "La IA expone fisuras en la criptografía mundial mientras Eisenkot cerca el relevo de Netanyahu en Israel",
+  "fecha_actualizacion": "08/12/2026 08:53",
+  "titular_semana": "Avances críticos de la IA en criptografía generan alerta global ante vulnerabilidades de seguridad",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La vida política nacional está marcada por las tensiones del traspaso de poderes tras los recientes comicios. El Partido Popular ha exigido fiscalizar y conocer con antelación las medidas que adopte el Gobierno en funciones de Pedro Sánchez en el Consejo de Ministros. Paralelamente, Fernando Grande-Marlaska ha formalizado su renuncia al acta de diputado en el Congreso para regresar a la judicatura, mientras la administración electoral tumba las impugnaciones sobre las garantías del escrutinio.",
+      "resumen": "La agenda política se centra en la fragilidad de las coaliciones y la creciente polarización institucional. Destaca la presión del PP hacia el Gobierno mediante una extensa batería de fiscalización y el malestar interno en el PSOE ante las discrepancias con figuras históricas como Felipe González, mientras la trama vinculada a Leire Díez sigue generando tensiones sobre la gestión del Ejecutivo.",
       "puntos_clave": [
-        "El Partido Popular exige al Ejecutivo en funciones limitar sus decisiones y coordinar el traspaso de poderes.",
-        "Fernando Grande-Marlaska renuncia a su escaño parlamentario para reincorporarse a la carrera judicial.",
-        "La Junta Electoral desestima las denuncias promovidas sobre presuntas irregularidades en los comicios del 29N."
+        "El PP presenta 93 reclamaciones para fiscalizar la actividad del Gobierno.",
+        "Dudas sobre la estabilidad de los pactos de coalición y el desgaste institucional."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "Salto de alerta e hitos de coordinación en la industria tecnológica. Investigadores de OpenAI y Anthropic han descubierto debilidades teóricas en los protocolos de cifrado que sustentan internet, lo que ha obligado a restringir accesos de investigación y acelerar la transición hacia criptografía postcuántica. En paralelo, Bruselas ha incoado pesquisas formales por la autonomía de agentes de IA, mientras Nvidia, Microsoft y OpenAI sellan una alianza para interoperar sistemas agénticos.",
+      "resumen": "Investigadores de OpenAI y Anthropic han identificado debilidades en los métodos actuales de cifrado de internet, lo que ha provocado una respuesta urgente para fortalecer la seguridad digital ante el potencial avance de la computación cuántica. Paralelamente, la UE ha iniciado investigaciones formales sobre los agentes de IA, mientras se intensifica el debate ético y legal sobre el uso de esta tecnología en entornos educativos y creativos.",
       "puntos_clave": [
-        "Anthropic y OpenAI hallan vulnerabilidades en algoritmos de cifrado de datos, acelerando reformas en ciberseguridad.",
-        "La Unión Europea abre investigaciones preliminares sobre el comportamiento y contención de agentes autónomos.",
-        "Nvidia, OpenAI y Microsoft aúnan tecnologías para desplegar plataformas integradas de agentes de IA."
+        "OpenAI y Anthropic intensifican esfuerzos para mejorar la criptografía ante riesgos teóricos.",
+        "La UE abre investigaciones formales sobre riesgos de seguridad en agentes de IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Oriente Próximo encara un momento decisivo con las negociaciones del exgeneral Gadi Eisenkot para articular una coalición que logre desbancar del poder a Benjamin Netanyahu en el Parlamento israelí. En el continente europeo, la ultraderecha de AfD aspira a romper el cordón sanitario en Sajonia-Anhalt para encabezar su primer gobierno regional, al tiempo que Donald Trump redobla sus advertencias de retirar tropas y suprimir el respaldo financiero a Ucrania.",
+      "resumen": "La inestabilidad política marca la agenda internacional: la extrema derecha alemana (AfD) se acerca al poder ante la erosión del consenso tradicional, mientras en Estados Unidos las amenazas de Donald Trump sobre la retirada de tropas y ayuda a Ucrania generan incertidumbre. En paralelo, Taiwán muestra un avance en su tendencia independentista y se reportan avances en la intervención militar salvadoreña en Haití.",
       "puntos_clave": [
-        "Gadi Eisenkot avanza en la ronda de apoyos parlamentarios para forzar la salida de Netanyahu en Israel.",
-        "Alarma en Alemania ante la posibilidad de que AfD alcance la presidencia regional en Sajonia-Anhalt.",
-        "Los 125 miembros del Tribunal Penal Internacional recurren a la vía diplomática frente al castigo sancionador de Estados Unidos."
+        "La AfD rompe el cordón sanitario en Alemania y aspira a formar Gobierno.",
+        "Trump advierte con reducir el apoyo a Ucrania ante posibles cierres gubernamentales en EE. UU."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Inestabilidad en el sector tecnológico y financiero internacional. Las acciones de Nvidia continúan bajo presión tras posponer la presentación de sus estados contables y desvelarse concesiones regulatorias pasadas con Pekín relativas al suministro de semiconductores. En el terreno corporativo, Elon Musk ha cancelado la proyectada integración entre Tesla y SpaceX por discrepancias de valoración patrimonial.",
+      "resumen": "El sector tecnológico enfrenta un escrutinio mayor tras revelarse acuerdos no divulgados entre Nvidia y reguladores chinos para acceder a tecnología clave. A nivel macroeconómico, México ha implementado cambios en su política laboral con un aumento del salario mínimo y una reducción de la jornada, mientras que el BCE mantiene una postura firme para contener la inflación en la Eurozona.",
       "puntos_clave": [
-        "Nvidia retrocede en los parqués debido a demoras contables y a la divulgación de compromisos regulatorios en China.",
-        "Se frustra definitivamente la fusión entre Tesla y SpaceX al no existir consenso sobre la valoración entre ambas partes.",
-        "Los análisis de mercado advierten de un endurecimiento del acceso al primer empleo para graduados ante la automatización."
+        "Nvidia bajo presión por acuerdos opacos con China para asegurar mercado.",
+        "México refuerza el bienestar laboral con el aumento de salarios y recorte de jornada."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La reconstrucción de la catedral de Notre-Dame de París alcanza un hito con la inauguración de sus nuevas vidrieras, en una semana de relevancia cultural marcada también por las nominaciones cinematográficas de los Globos de Oro. En el plano neurocientífico, nuevas investigaciones respaldan la incidencia directa del estímulo musical en la regeneración de la salud cerebral y el tratamiento de trastornos cognitivos.",
+      "resumen": "La NASA ha comenzado a publicar las primeras imágenes captadas por el telescopio Roman, diseñado para realizar un mapa detallado del cosmos. En el ámbito social, la investigación sobre los beneficios de la música en la salud cerebral sigue ganando terreno, mientras se mantienen las protestas estudiantiles en Francia y se investigan crímenes de odio en Nueva York.",
       "puntos_clave": [
-        "Notre-Dame de París presenta públicamente las nuevas vidrieras diseñadas para su reapertura.",
-        "Estudios neurológicos constatan beneficios mensurables de la música sobre la plasticidad y salud del cerebro humano.",
-        "Conmoción en Bélgica ante la fuga carcelaria de un condenado por asesinato tras intercambiar vestimenta con su hija."
+        "El telescopio Roman inicia su misión de cartografía cósmica con imágenes de alta precisión.",
+        "Francia implementa nuevas medidas educativas tras meses de movilizaciones."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las plataformas X y Reddit concentran el debate técnico en el impacto del criptanálisis avanzado y la computación reticular desvelada por los modelos de IA, señalando riesgos sistémicos para la banca y las transacciones digitales. Igualmente, genera una fuerte repercusión la intervención de tropas salvadoreñas en las áreas portuarias de Haití contra el crimen organizado y el veto de YouTube a la monetización de temas musicales sintéticos.",
+      "resumen": "En plataformas como X y Reddit, el debate principal se articula en torno a la 'paranoia' por la IA y la carrera armamentística en la criptografía. Los usuarios analizan con preocupación los papers teóricos sobre el algoritmo de Shor y el riesgo que supone para los sistemas de seguridad bancaria y estatal el progreso desmedido de los modelos de IA.",
       "puntos_clave": [
-        "Debate encendido entre desarrolladores ante la capacidad de la IA para comprometer estándares clásicos de encriptación.",
-        "Amplia repercusión en redes sobre la efectividad y el alcance del despliegue de fuerzas de seguridad salvadoreñas en Haití.",
-        "Controversia en la comunidad creativa por la desmonetización impuesta por YouTube a la música generada íntegramente por IA."
+        "Debate masivo sobre la fragilidad de los sistemas de cifrado ante la IA y computación cuántica.",
+        "Interés creciente por la seguridad de los agentes de IA autónomos."
       ]
     }
   ]
