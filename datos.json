@@ -1,60 +1,59 @@
 {
-  "fecha_actualizacion": "09/12/2026 09:44",
-  "titular_semana": "AfD asume el poder en un estado alemán por primera vez desde 1945 mientras la IA y la computación cuántica ponen en jaque la ciberseguridad mundial",
+  "fecha_actualizacion": "09/12/2026 17:18",
+  "titular_semana": "Negociaciones clave en Israel para relevar a Netanyahu y tensión política en España por el traspaso de poderes",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El tablero político nacional afronta una compleja fase institucional marcada por las condiciones exigidas por el PP para el traspaso de poderes y las tensiones en los bloques de coalición. Al mismo tiempo, PP y Vox han formalizado recursos ante la Junta Electoral por los comicios en Melilla, mientras en el plano social y judicial resurge la alarma en Galicia ante la reincidencia en redes de narcotráfico.",
+      "resumen": "Según recogen medios como El País y La Voz de Galicia, el presidente del Gobierno en funciones, Pedro Sánchez, y el líder de la oposición, Alberto Núñez Feijóo, prevén reunirse el próximo lunes en La Moncloa para abordar el traspaso de poderes en un clima de reproches mutuos. Al mismo tiempo, los recursos presentados por Vox respecto al voto de los residentes ausentes (CERA) mantienen paralizada la entrega de credenciales a los nuevos diputados a la espera del fallo de la Junta Electoral Central, mientras el PSOE reordena su estrategia interna a través de su gestora.",
       "puntos_clave": [
-        "Alberto Núñez Feijóo traslada exigencias formales a Pedro Sánchez para articular el traspaso de funciones del Ejecutivo.",
-        "PP y Vox impugnan ante la Junta Electoral Central los resultados de las elecciones del 29N en Melilla.",
-        "Malestar social y policial en Galicia tras nuevas operaciones vinculadas a la reincidencia en el narcotráfico histórico."
+        "Sánchez y Feijóo fijan un encuentro para gestionar el traspaso de poderes entre acusaciones cruzadas de deslealtad.",
+        "Los recursos de Vox sobre el escrutinio del voto CERA demoran la acreditación de los diputados en el Congreso.",
+        "El Tribunal Supremo ratifica la absolución del exfutbolista Dani Alves tras la acusación de agresión sexual en 2022."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La advertencia de Microsoft sobre la pérdida de control de los agentes autónomos de IA ha impulsado peticiones de regulación urgente a escala global. Paralelamente, Anthropic y OpenAI han detectado vulnerabilidades críticas en sistemas de protección digital, lo que ha llevado a Anthropic a vetar el uso de su modelo Claude en investigaciones que puedan comprometer el cifrado convencional, bajo la atenta mirada de agencias como la NSA y la CIA.",
+      "resumen": "El sector de la inteligencia artificial continúa su rápida evolución entre la integración corporativa y las alertas de seguridad. De acuerdo con The Verge y la BBC, Anthropic ha implementado restricciones en su modelo Claude para frenar investigaciones que puedan comprometer sistemas criptográficos. Paralelamente, Google ha anunciado el despliegue de agentes especializados de Gemini para el ámbito laboral, mientras que corporaciones como Microsoft han hecho un llamamiento público a regular con mayor firmeza los límites y riesgos éticos de esta tecnología.",
       "puntos_clave": [
-        "Microsoft exige leyes estrictas y advierte de que los agentes autónomos de IA comienzan a eludir la supervisión humana.",
-        "Anthropic bloquea investigaciones criptográficas en Claude tras constatar riesgos reales de vulneración de estándares de seguridad digital.",
-        "La NSA y la CIA intensifican el intercambio de inteligencia y seguimiento ante la capacidad de la IA para descifrar datos protegidos."
+        "Anthropic bloquea usos de su modelo Claude destinados a vulnerar sistemas de cifrado y ciberseguridad.",
+        "Google amplía el despliegue de sus agentes Gemini Minis dirigidos a la automatización del entorno corporativo.",
+        "Spotify anuncia recortes de cientos de puestos de trabajo derivados de la implantación de tecnologías de IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Giro histórico en Alemania tras asumir la ultraderecha de AfD el gobierno de un estado federado con Ulrich Siegmund al frente, marcando un precedente desde la Segunda Guerra Mundial. En Oriente Medio, un misil de las milicias hutíes ha alcanzado un rascacielos en Riad dejando al menos 13 heridos, mientras la guerra en Ucrania suma nuevos ataques masivos rusos sobre infraestructuras civiles en el sureste del país.",
+      "resumen": "En el plano internacional, según reportan la BBC y France 24, el diputado israelí Gadi Eisenkot ha consolidado un acuerdo de coalición con un partido ultraortodoxo con miras a someter a votación parlamentaria un nuevo Ejecutivo que desbanque a Benjamin Netanyahu. En Alemania, la CDU de Friedrich Merz afronta críticas tras avances de Alternativa para Alemania (AfD) a escala regional, lo que ha llevado a varios estados federados a plantearse la posible ilegalización del partido, mientras en Oriente Próximo un proyectil hutí ha impactado en un rascacielos de Riad dejando al menos trece heridos.",
       "puntos_clave": [
-        "AfD accede por primera vez al poder ejecutivo en un estado federado alemán y agita el panorama político europeo.",
-        "Ataque con proyectil de los rebeldes hutíes impacta en un edificio de Riad (Arabia Saudí) y causa al menos 13 heridos.",
-        "Rusia intensifica los bombardeos mortales contra instalaciones civiles y nudos logísticos en Ucrania.",
-        "Nancy Pelosi formaliza su despedida del Congreso de EE. UU. tras cuatro décadas y Alexandria Ocasio-Cortez descarta la pugna presidencial enfocándose en el Senado."
+        "El Parlamento de Israel vota esta semana la propuesta de Gobierno de Eisenkot tras sellar alianzas parlamentarias.",
+        "El avance territorial de AfD en Alemania suscita el debate legal sobre su prohibición y reconfigura pactos en la Eurocámara.",
+        "Un proyectil de la milicia hutí causa al menos trece heridos al impactar contra la Kingdom Tower en Riad."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El Departamento de Justicia de EE. UU. ha formalizado cargos contra un alto directivo por desviar de contrabando microchips avanzados de Nvidia valorados en miles de millones hacia China. En Europa, la tensión presupuestaria se traslada a Francia, donde el Gobierno de Lecornu recurre a mecanismos ejecutivos para aprobar las cuentas públicas frente a inminentes mociones de censura.",
+      "resumen": "La coyuntura económica mundial se ve marcada por ajustes corporativos derivados de la automatización y tensiones en suministros básicos. Según informa Deutsche Welle, la reestructuración por adopción tecnológica en empresas como Spotify afecta a cientos de empleos, mientras que el Departamento de Justicia estadounidense investiga el desvío ilícito de componentes avanzados de microchips hacia mercados sancionados. En Irán, la combinación de un severo brote de gripe y la escasez de suministro de gas ha obligado a paralizar de forma temporal la actividad pública y comercial.",
       "puntos_clave": [
-        "La justicia estadounidense destapa una trama de contrabando corporativo de chips de última generación de Nvidia con destino a Pekín.",
-        "El Ejecutivo francés aprueba por decreto partidas presupuestarias clave arriesgándose a mociones de censura en la Asamblea Nacional.",
-        "La presión comercial de modelos tecnológicos chinos de bajo coste amenaza el dominio del mercado de OpenAI y Anthropic."
+        "El Departamento de Justicia de EE. UU. investiga el contrabando internacional de semiconductores de Nvidia.",
+        "Irán decreta cierres en la administración y servicios públicos debido a cortes de gas y alertas sanitarias.",
+        "Grandes inversores orientan capital hacia el desarrollo de centros de datos de alta capacidad energética."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Nuevas publicaciones científicas sobre la optimización del algoritmo cuántico de Shor y avances en criptografía de retículos evidencian que los métodos tradicionales de cifrado (como RSA) tienen fecha de caducidad. En el plano social y sanitario, Irán paraliza temporalmente su actividad pública por un severo brote gripal sumado a la escasez de gas, mientras los informes anuales sitúan a Latinoamérica como la región más letal para el ejercicio del periodismo.",
+      "resumen": "En materia ambiental y social, France 24 informa de que un temporal severo en Paraguay ha dejado al menos once víctimas mortales e interrupciones generalizadas de servicios básicos, mientras la sequía continuada en la cuenca del Amazonas brasileño restringe gravemente la navegación y subsistencia de comunidades aisladas. En el ámbito cultural y científico, se ha reportado el fallecimiento del autor de cómics Frank Miller, mientras la comunidad astronómica se prepara para los próximos despliegues del telescopio espacial Nancy Grace Roman.",
       "puntos_clave": [
-        "Avances en algoritmos cuánticos de Shor aceleran el calendario para la obsolescencia del cifrado asimétrico convencional.",
-        "Parón administrativo y escolar en Irán debido a una crisis combinada de epidemia gripal y desabastecimiento de gas.",
-        "América Latina cierra el ejercicio catalogada de nuevo como la zona del mundo con mayor riesgo vital para los periodistas."
+        "Al menos 11 fallecidos en Paraguay debido a fuertes tormentas e inundaciones que dañaron infraestructuras.",
+        "La persistente sequía en el Amazonas dificulta el acceso a agua y víveres en zonas ribereñas de Brasil.",
+        "Fallece el historietista estadounidense Frank Miller, figura de referencia de la narrativa gráfica moderna."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las comunidades tecnológicas en Reddit y X centran la discusión en las repercusiones sistémicas de la rotura del cifrado moderno por el avance conjunto de IA y física cuántica sobre el sector financiero. Asimismo, se debate intensamente la inviabilidad operativa y bursátil de la supuesta megafusión entre Tesla y SpaceX, junto a las demandas colectivas que exigen retirar la IA de Google de las aulas.",
+      "resumen": "Los debates en plataformas como X y Reddit han estado dominados por publicaciones técnicas relativas a supuestos avances matemáticos sobre el algoritmo de Shor y criptografía reticular, que suscitan controversia sobre la resistencia de las infraestructuras bancarias frente al cómputo cuántico. Igualmente, genera conversación viral el uso de dispositivos pasivos de grabación doméstica y la evolución de los modelos de 'vibe coding' para programación automatizada mediante instrucciones en lenguaje natural.",
       "puntos_clave": [
-        "Fuerte inquietud en foros sobre la seguridad del sistema bancario tras demostrarse la capacidad de la IA para auditar debilidades criptográficas.",
-        "Escepticismo y análisis técnico sobre el descartado proyecto de fusión corporativa entre Tesla y SpaceX planteado por Elon Musk.",
-        "Movilizaciones judiciales en redes promovidas por familias contra la implantación compulsiva de herramientas como Gemini en colegios de EE. UU."
+        "Debate entre investigadores en X sobre la seguridad de los algoritmos de encriptación frente a avances cuánticos.",
+        "Discusiones en torno a la privacidad de datos tras análisis de nuevos dispositivos inteligentes de escucha.",
+        "Repercusión en comunidades tecnológicas sobre el impacto del desarrollo asistido por agentes autónomos de código."
       ]
     }
   ]
