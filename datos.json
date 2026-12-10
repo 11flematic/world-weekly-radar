@@ -1,59 +1,58 @@
 {
-  "fecha_actualizacion": "10/12/2026 01:05",
-  "titular_semana": "Eisenkot ultima los apoyos para desbancar a Netanyahu en Israel mientras la ultraderecha alemana asume su primer gobierno regional desde 1945",
+  "fecha_actualizacion": "10/12/2026 09:52",
+  "titular_semana": "Avanzan los cambios políticos en Israel y Alemania mientras la ciberseguridad y la criptografía post-cuántica acaparan la atención tecnológica global.",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El panorama político nacional permanece condicionado por el escenario poselectoral y el futuro traspaso de poderes. Pedro Sánchez y Alberto Núñez Feijóo han programado un encuentro en La Moncloa en un clima de reproches cruzados por supuesta deslealtad institucional. Paralelamente, los recursos presentados por Vox respecto al voto exterior (CERA) mantienen en suspenso la acreditación final de actas parlamentarias a la espera de la Junta Electoral Central, mientras el PSOE sopesa retrasar su congreso a mayo para organizar su labor de oposición.",
+      "resumen": "El panorama político nacional está marcado por el debate sobre el traspaso de poderes tras las recientes elecciones y las tensiones institucionales. El presidente del Gobierno, Pedro Sánchez, y el líder de la oposición, Alberto Núñez Feijóo, mantendrán una reunión en la Moncloa, mientras que los recursos judiciales y parlamentarios ralentizan la acreditación de nuevos diputados y la configuración de alianzas de gobierno.",
       "puntos_clave": [
-        "Reunión fijada entre Sánchez y Feijóo en La Moncloa en pleno intercambio de críticas por la transición gubernamental.",
-        "Los recursos de Vox sobre el voto exterior paralizan temporalmente la expedición de actas de diputados.",
-        "El PSOE diseña su estrategia opositora y evalúa posponer su congreso federal hasta después de mayo."
+        "Sánchez y Feijóo se reúnen en la Moncloa para abordar el traspaso de poderes y la postura ante el Consejo Europeo.",
+        "Los recursos de Vox al voto exterior paralizan temporalmente la acreditación de los nuevos diputados en el Congreso.",
+        "Francina Armengol descarta optar al liderazgo del PSOE, abriendo el debate sucesorio interno."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La capacidad de los nuevos modelos de IA para detectar vulnerabilidades en los sistemas de cifrado estándar ha desatado alarmas en agencias de seguridad nacional como la NSA. Ante este escenario, tanto OpenAI como Anthropic han restringido el acceso de sus herramientas a investigaciones avanzadas de ciberseguridad para mitigar riesgos criptográficos. En el ámbito corporativo, la CIA ha estrechado lazos compartiendo inteligencia económica con empresas punteras de IA, mientras Google inicia el despliegue de sus agentes Gemini enfocados a la automatización laboral.",
+      "resumen": "El sector de la IA vive semanas de máxima tensión regulatoria y científica tras revelarse que los avances en investigación algorítmica y computación cuántica podrían amenazar la seguridad del cifrado digital actual. Anthropic y OpenAI han restringido el acceso a investigaciones sensibles ante el riesgo de vulnerar sistemas de encriptación, y la CIA colabora estrechamente con grandes tecnológicas del sector.",
       "puntos_clave": [
-        "Anthropic y OpenAI limitan el uso de sus modelos en criptografía tras constatar fallas en la protección de datos digitales.",
-        "La NSA advierte del impacto que la IA avanzada representa para las infraestructuras de seguridad informática tradicionales.",
-        "Google acelera la implementación de Gemini Agent para entornos de trabajo y la CIA comparte inteligencia estratégica con firmas del sector."
+        "Anthropic y OpenAI limitan el acceso a investigaciones sobre criptografía y ciberseguridad ante el temor de romper algoritmos de cifrado.",
+        "La CIA comparte secretos e inteligencia económica con las principales empresas estadounidenses de inteligencia artificial.",
+        "Google despliega su agente Gemini para entornos laborales y Nvidia afronta recortes salariales de su CEO y posibles sanciones por una supuesta filtración en China."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Semana de alta tensión diplomática y cambios de equilibrio territorial. En Israel, Gadi Eisenkot ha cerrado un pacto clave con los partidos ultraortodoxos para someter a votación un nuevo ejecutivo que desplazaría a Benjamin Netanyahu. En Alemania, el triunfo regional de AfD ha roto el cordón sanitario histórico, forzando a conservadores y socialistas en Bruselas a blindar su coalición. Mientras tanto, en Washington el Senado no logró acuerdo presupuestario inmediato, y en el frente ucraniano las fricciones entre Kiev y miembros del entorno estadounidense se intensificaron tras duras declaraciones cruzadas.",
+      "resumen": "En el ámbito internacional, el Parlamento israelí avanza en la aprobación de un nuevo gobierno liderado por Eisenkot en sustitución de Netanyahu, con una línea enfocada en la defensa y el control de asentamientos. En Europa, la UE acelera acuerdos para la movilidad militar frente a la inestabilidad en el Báltico, y Alemania afronta una crisis política regional tras la ruptura del cordón sanitario a la extrema derecha en Sajonia-Anhalt.",
       "puntos_clave": [
-        "Eisenkot consolida apoyos parlamentarios para someter a votación la sustitución de Netanyahu en Israel.",
-        "AfD accede por primera vez a un gobierno estatal en Alemania, generando fuerte contestación en la Unión Europea.",
-        "Tensiones entre Kiev y Washington agravadas por declaraciones de Marco Rubio y el bloqueo presupuestario en el Senado estadounidense."
+        "El Parlamento de Israel tramita la investidura de Eisenkot como primer ministro en relevo de Benjamin Netanyahu.",
+        "Alemania busca responsabilidades tras el pacto regional en Sajonia-Anhalt que rompe el cordón sanitario a la formación de extrema derecha AfD.",
+        "La Unión Europea alcanza un acuerdo estratégico para agilizar el movimiento rápido de sus tropas en territorio comunitario."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La Reserva Federal estadounidense ha elevado nuevamente los tipos de interés e insinuado incrementos adicionales de cara al ejercicio de 2027 para contener la inflación. Por su parte, el sector de semiconductores experimenta incertidumbre tras los avisos operativos emitidos por Nvidia, cuyo consejero delegado Jensen Huang ha reducido simbólicamente su retribución base a un dólar. En América Latina, Brasil ha propuesto un nuevo marco fiscal que incluye tipos impositivos extraordinarios a las multinacionales tecnológicas, en tanto que Irán sufre una parálisis administrativa severa por escasez de gas.",
+      "resumen": "Los mercados globales experimentan ajustes ante la desaceleración económica en Rusia —evidenciada en la comparecencia anual de Vladímir Putin— y las tensiones en torno al sector tecnológico. Nvidia emite advertencias sobre su operativa comercial tras el endurecimiento de controles y auditorías, mientras la inflación y el desgaste industrial condicionan las políticas monetarias internacionales.",
       "puntos_clave": [
-        "La Fed incrementa los tipos de interés y anticipa una política monetaria restrictiva prolongada hasta 2027.",
-        "Nvidia emite advertencias sobre su ritmo operativo y su consejero delegado recorta su salario a un dólar.",
-        "Brasil proyecta un paquete fiscal que gravará la actividad de las grandes corporaciones digitales."
+        "Nvidia reduce el sueldo nominal de su consejero delegado a un dólar y advierte de riesgos regulatorios y posibles multas.",
+        "Vladímir Putin celebra su conferencia anual reconociendo el impacto de la inflación y el estancamiento económico derivado del esfuerzo bélico.",
+        "Persisten los problemas logísticos y de contratación fraudulenta de empleo en mercados asiáticos como el chino."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "El ámbito científico y computacional acelera la transición hacia la criptografía postcuántica y los esquemas basados en retículos, impulsado por nuevas publicaciones que optimizan el algoritmo de Shor. En el terreno sociosanitario, el Ministerio de Sanidad de España ha reportado caídas generalizadas en las tasas de consumo de alcohol, tabaco y sustancias estupefacientes. En el apartado cultural e histórico, se confirmó el fallecimiento a los 101 años de Ginette Kolinka, referente de los supervivientes de Auschwitz, y la subasta en Nueva York del célebre vestido de Diana de Gales por 5,8 millones de dólares.",
+      "resumen": "La comunidad científica alerta sobre los efectos persistentes del fenómeno meteorológico 'Super El Niño' en los patrones climáticos globales. Paralelamente, se multiplican las investigaciones sobre criptografía basada en redes reticulares para preparar la infraestructura digital global ante la inminente llegada de la computación cuántica.",
       "puntos_clave": [
-        "Avances en algoritmos cuánticos apresuran la necesidad de adoptar estándares de criptografía postcuántica.",
-        "Sanidad constata un descenso en el consumo de drogas legales e ilegales en España.",
-        "Fallece a los 101 años Ginette Kolinka, una de las últimas supervivientes de los campos de exterminio nazis."
+        "Nuevos estudios sobre el fenómeno 'Super El Niño' exigen replantear los modelos de predicción ante la aceleración del cambio climático.",
+        "Publicación de avances teóricos en criptografía de red (lattice cryptography) para asegurar los datos frente a ataques de ordenadores cuánticos.",
+        "Tropas salvadoreñas colaboran en operaciones de seguridad internacional en Haití para estabilizar zonas controladas por bandas armadas."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han registrado un intenso debate técnico en torno a las vulnerabilidades criptográficas descubiertas por modelos de IA, confrontando a expertos en ciberseguridad con la comunidad 'cripto'. Asimismo, el éxito electoral de AfD en Alemania ha desatado una ola de discusiones de carácter histórico, mientras que en el terreno geopolítico las críticas vertidas sobre Volodímir Zelenski por parte de congresistas estadounidenses han monopolizado las tendencias en X y foros de discusión internacional.",
+      "resumen": "Las plataformas digitales y foros como X y Reddit debaten intensamente sobre las implicaciones de seguridad de los recientes avances cuánticos y su impacto en la infraestructura financiera mundial. Asimismo, genera gran controversia la intervención de OpenAI y Anthropic limitando investigaciones de ciberseguridad por motivos preventivos.",
       "puntos_clave": [
-        "Polémica en la comunidad tecnológica sobre la resistencia del cifrado bancario frente a los avances de la IA y la computación cuántica.",
-        "Fuerte polarización en redes tras la llegada de la extrema derecha a un gobierno regional germano.",
-        "Debate encendido sobre el respaldo militar occidental tras los cruces de acusaciones diplomáticas entre EE. UU. y Ucrania."
+        "Intenso debate sobre la urgencia de la transición global hacia protocolos de criptografía post-cuántica.",
+        "Discusión en la red sobre el equilibrio entre la apertura de la investigación en IA y la prevención de riesgos vinculados a ciberataques."
       ]
     }
   ]
