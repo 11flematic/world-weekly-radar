@@ -1,59 +1,59 @@
 {
-  "fecha_actualizacion": "09/12/2026 17:18",
-  "titular_semana": "Negociaciones clave en Israel para relevar a Netanyahu y tensión política en España por el traspaso de poderes",
+  "fecha_actualizacion": "10/12/2026 01:05",
+  "titular_semana": "Eisenkot ultima los apoyos para desbancar a Netanyahu en Israel mientras la ultraderecha alemana asume su primer gobierno regional desde 1945",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "Según recogen medios como El País y La Voz de Galicia, el presidente del Gobierno en funciones, Pedro Sánchez, y el líder de la oposición, Alberto Núñez Feijóo, prevén reunirse el próximo lunes en La Moncloa para abordar el traspaso de poderes en un clima de reproches mutuos. Al mismo tiempo, los recursos presentados por Vox respecto al voto de los residentes ausentes (CERA) mantienen paralizada la entrega de credenciales a los nuevos diputados a la espera del fallo de la Junta Electoral Central, mientras el PSOE reordena su estrategia interna a través de su gestora.",
+      "resumen": "El panorama político nacional permanece condicionado por el escenario poselectoral y el futuro traspaso de poderes. Pedro Sánchez y Alberto Núñez Feijóo han programado un encuentro en La Moncloa en un clima de reproches cruzados por supuesta deslealtad institucional. Paralelamente, los recursos presentados por Vox respecto al voto exterior (CERA) mantienen en suspenso la acreditación final de actas parlamentarias a la espera de la Junta Electoral Central, mientras el PSOE sopesa retrasar su congreso a mayo para organizar su labor de oposición.",
       "puntos_clave": [
-        "Sánchez y Feijóo fijan un encuentro para gestionar el traspaso de poderes entre acusaciones cruzadas de deslealtad.",
-        "Los recursos de Vox sobre el escrutinio del voto CERA demoran la acreditación de los diputados en el Congreso.",
-        "El Tribunal Supremo ratifica la absolución del exfutbolista Dani Alves tras la acusación de agresión sexual en 2022."
+        "Reunión fijada entre Sánchez y Feijóo en La Moncloa en pleno intercambio de críticas por la transición gubernamental.",
+        "Los recursos de Vox sobre el voto exterior paralizan temporalmente la expedición de actas de diputados.",
+        "El PSOE diseña su estrategia opositora y evalúa posponer su congreso federal hasta después de mayo."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la inteligencia artificial continúa su rápida evolución entre la integración corporativa y las alertas de seguridad. De acuerdo con The Verge y la BBC, Anthropic ha implementado restricciones en su modelo Claude para frenar investigaciones que puedan comprometer sistemas criptográficos. Paralelamente, Google ha anunciado el despliegue de agentes especializados de Gemini para el ámbito laboral, mientras que corporaciones como Microsoft han hecho un llamamiento público a regular con mayor firmeza los límites y riesgos éticos de esta tecnología.",
+      "resumen": "La capacidad de los nuevos modelos de IA para detectar vulnerabilidades en los sistemas de cifrado estándar ha desatado alarmas en agencias de seguridad nacional como la NSA. Ante este escenario, tanto OpenAI como Anthropic han restringido el acceso de sus herramientas a investigaciones avanzadas de ciberseguridad para mitigar riesgos criptográficos. En el ámbito corporativo, la CIA ha estrechado lazos compartiendo inteligencia económica con empresas punteras de IA, mientras Google inicia el despliegue de sus agentes Gemini enfocados a la automatización laboral.",
       "puntos_clave": [
-        "Anthropic bloquea usos de su modelo Claude destinados a vulnerar sistemas de cifrado y ciberseguridad.",
-        "Google amplía el despliegue de sus agentes Gemini Minis dirigidos a la automatización del entorno corporativo.",
-        "Spotify anuncia recortes de cientos de puestos de trabajo derivados de la implantación de tecnologías de IA."
+        "Anthropic y OpenAI limitan el uso de sus modelos en criptografía tras constatar fallas en la protección de datos digitales.",
+        "La NSA advierte del impacto que la IA avanzada representa para las infraestructuras de seguridad informática tradicionales.",
+        "Google acelera la implementación de Gemini Agent para entornos de trabajo y la CIA comparte inteligencia estratégica con firmas del sector."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "En el plano internacional, según reportan la BBC y France 24, el diputado israelí Gadi Eisenkot ha consolidado un acuerdo de coalición con un partido ultraortodoxo con miras a someter a votación parlamentaria un nuevo Ejecutivo que desbanque a Benjamin Netanyahu. En Alemania, la CDU de Friedrich Merz afronta críticas tras avances de Alternativa para Alemania (AfD) a escala regional, lo que ha llevado a varios estados federados a plantearse la posible ilegalización del partido, mientras en Oriente Próximo un proyectil hutí ha impactado en un rascacielos de Riad dejando al menos trece heridos.",
+      "resumen": "Semana de alta tensión diplomática y cambios de equilibrio territorial. En Israel, Gadi Eisenkot ha cerrado un pacto clave con los partidos ultraortodoxos para someter a votación un nuevo ejecutivo que desplazaría a Benjamin Netanyahu. En Alemania, el triunfo regional de AfD ha roto el cordón sanitario histórico, forzando a conservadores y socialistas en Bruselas a blindar su coalición. Mientras tanto, en Washington el Senado no logró acuerdo presupuestario inmediato, y en el frente ucraniano las fricciones entre Kiev y miembros del entorno estadounidense se intensificaron tras duras declaraciones cruzadas.",
       "puntos_clave": [
-        "El Parlamento de Israel vota esta semana la propuesta de Gobierno de Eisenkot tras sellar alianzas parlamentarias.",
-        "El avance territorial de AfD en Alemania suscita el debate legal sobre su prohibición y reconfigura pactos en la Eurocámara.",
-        "Un proyectil de la milicia hutí causa al menos trece heridos al impactar contra la Kingdom Tower en Riad."
+        "Eisenkot consolida apoyos parlamentarios para someter a votación la sustitución de Netanyahu en Israel.",
+        "AfD accede por primera vez a un gobierno estatal en Alemania, generando fuerte contestación en la Unión Europea.",
+        "Tensiones entre Kiev y Washington agravadas por declaraciones de Marco Rubio y el bloqueo presupuestario en el Senado estadounidense."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La coyuntura económica mundial se ve marcada por ajustes corporativos derivados de la automatización y tensiones en suministros básicos. Según informa Deutsche Welle, la reestructuración por adopción tecnológica en empresas como Spotify afecta a cientos de empleos, mientras que el Departamento de Justicia estadounidense investiga el desvío ilícito de componentes avanzados de microchips hacia mercados sancionados. En Irán, la combinación de un severo brote de gripe y la escasez de suministro de gas ha obligado a paralizar de forma temporal la actividad pública y comercial.",
+      "resumen": "La Reserva Federal estadounidense ha elevado nuevamente los tipos de interés e insinuado incrementos adicionales de cara al ejercicio de 2027 para contener la inflación. Por su parte, el sector de semiconductores experimenta incertidumbre tras los avisos operativos emitidos por Nvidia, cuyo consejero delegado Jensen Huang ha reducido simbólicamente su retribución base a un dólar. En América Latina, Brasil ha propuesto un nuevo marco fiscal que incluye tipos impositivos extraordinarios a las multinacionales tecnológicas, en tanto que Irán sufre una parálisis administrativa severa por escasez de gas.",
       "puntos_clave": [
-        "El Departamento de Justicia de EE. UU. investiga el contrabando internacional de semiconductores de Nvidia.",
-        "Irán decreta cierres en la administración y servicios públicos debido a cortes de gas y alertas sanitarias.",
-        "Grandes inversores orientan capital hacia el desarrollo de centros de datos de alta capacidad energética."
+        "La Fed incrementa los tipos de interés y anticipa una política monetaria restrictiva prolongada hasta 2027.",
+        "Nvidia emite advertencias sobre su ritmo operativo y su consejero delegado recorta su salario a un dólar.",
+        "Brasil proyecta un paquete fiscal que gravará la actividad de las grandes corporaciones digitales."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "En materia ambiental y social, France 24 informa de que un temporal severo en Paraguay ha dejado al menos once víctimas mortales e interrupciones generalizadas de servicios básicos, mientras la sequía continuada en la cuenca del Amazonas brasileño restringe gravemente la navegación y subsistencia de comunidades aisladas. En el ámbito cultural y científico, se ha reportado el fallecimiento del autor de cómics Frank Miller, mientras la comunidad astronómica se prepara para los próximos despliegues del telescopio espacial Nancy Grace Roman.",
+      "resumen": "El ámbito científico y computacional acelera la transición hacia la criptografía postcuántica y los esquemas basados en retículos, impulsado por nuevas publicaciones que optimizan el algoritmo de Shor. En el terreno sociosanitario, el Ministerio de Sanidad de España ha reportado caídas generalizadas en las tasas de consumo de alcohol, tabaco y sustancias estupefacientes. En el apartado cultural e histórico, se confirmó el fallecimiento a los 101 años de Ginette Kolinka, referente de los supervivientes de Auschwitz, y la subasta en Nueva York del célebre vestido de Diana de Gales por 5,8 millones de dólares.",
       "puntos_clave": [
-        "Al menos 11 fallecidos en Paraguay debido a fuertes tormentas e inundaciones que dañaron infraestructuras.",
-        "La persistente sequía en el Amazonas dificulta el acceso a agua y víveres en zonas ribereñas de Brasil.",
-        "Fallece el historietista estadounidense Frank Miller, figura de referencia de la narrativa gráfica moderna."
+        "Avances en algoritmos cuánticos apresuran la necesidad de adoptar estándares de criptografía postcuántica.",
+        "Sanidad constata un descenso en el consumo de drogas legales e ilegales en España.",
+        "Fallece a los 101 años Ginette Kolinka, una de las últimas supervivientes de los campos de exterminio nazis."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Los debates en plataformas como X y Reddit han estado dominados por publicaciones técnicas relativas a supuestos avances matemáticos sobre el algoritmo de Shor y criptografía reticular, que suscitan controversia sobre la resistencia de las infraestructuras bancarias frente al cómputo cuántico. Igualmente, genera conversación viral el uso de dispositivos pasivos de grabación doméstica y la evolución de los modelos de 'vibe coding' para programación automatizada mediante instrucciones en lenguaje natural.",
+      "resumen": "Las redes sociales han registrado un intenso debate técnico en torno a las vulnerabilidades criptográficas descubiertas por modelos de IA, confrontando a expertos en ciberseguridad con la comunidad 'cripto'. Asimismo, el éxito electoral de AfD en Alemania ha desatado una ola de discusiones de carácter histórico, mientras que en el terreno geopolítico las críticas vertidas sobre Volodímir Zelenski por parte de congresistas estadounidenses han monopolizado las tendencias en X y foros de discusión internacional.",
       "puntos_clave": [
-        "Debate entre investigadores en X sobre la seguridad de los algoritmos de encriptación frente a avances cuánticos.",
-        "Discusiones en torno a la privacidad de datos tras análisis de nuevos dispositivos inteligentes de escucha.",
-        "Repercusión en comunidades tecnológicas sobre el impacto del desarrollo asistido por agentes autónomos de código."
+        "Polémica en la comunidad tecnológica sobre la resistencia del cifrado bancario frente a los avances de la IA y la computación cuántica.",
+        "Fuerte polarización en redes tras la llegada de la extrema derecha a un gobierno regional germano.",
+        "Debate encendido sobre el respaldo militar occidental tras los cruces de acusaciones diplomáticas entre EE. UU. y Ucrania."
       ]
     }
   ]
