@@ -1,59 +1,53 @@
 {
-  "fecha_actualizacion": "11/12/2026 00:58",
-  "titular_semana": "Gadi Eisenkot desbanca a Netanyahu y asume la jefatura de Gobierno en Israel",
+  "fecha_actualizacion": "11/12/2026 09:37",
+  "titular_semana": "Gadi Eisenkot asume la jefatura de Gobierno en Israel tras el relevo de Netanyahu",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La agenda política española está marcada por los avances en las negociaciones entre PP y Vox, con los populares ratificando su compromiso de derogar las leyes de memoria democrática y amnistía, al tiempo que censuran la gestión del Gobierno de Pedro Sánchez en el aplazamiento a enero del presupuesto europeo. En el terreno judicial y policial, destaca la captura del narcotraficante Sito Miñanco tras intentar escapar arrojándose al mar. En el plano institucional, la Real Academia Española vive un hito histórico.",
+      "resumen": "La política nacional se centra en las negociaciones entre PP y Vox para la formación de gobiernos, mientras el PSOE afronta una etapa de redefinición estratégica. En el ámbito electoral, el Frente Amplio trabaja por consolidar su estructura ante la salida de Compromís y el PP proyecta su agenda internacional.",
       "puntos_clave": [
-        "Inés Fernández-Ordóñez es elegida directora de la RAE, la primera mujer en encabezar la institución en más de 300 años.",
-        "El Partido Popular avanza en sus acuerdos con Vox y ratifica que derogará la ley de amnistía y la de memoria democrática.",
-        "Detenido el histórico capo Sito Miñanco tras un intento de fuga en alta mar y un nuevo operativo antidroga."
+        "Negociaciones activas entre PP y Vox con presión añadida por parte de Abascal.",
+        "El Frente Amplio intenta contener la fuga de votos y aliados tras la salida de Compromís."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La seguridad cibernética y la gobernanza de la IA han alcanzado un punto crítico tras confirmar OpenAI y Anthropic el hallazgo de vulnerabilidades en sistemas criptográficos tradicionales durante los ensayos de sus modelos, lo que ha motivado investigaciones en criptografía postcuántica y la intervención de la Unión Europea con pesquisas formales sobre la contención de agentes autónomos. Paralelamente, Google continúa desplegando herramientas prácticas en Chrome y Gemini, pese a la dimisión de uno de sus ingenieros por la velocidad imprudente del sector.",
+      "resumen": "El sector vive una semana de intensa presión regulatoria y debates éticos, marcada por la comparecencia de Jensen Huang ante el Congreso de EE. UU. respecto al control de chips. Google continúa integrando modelos Gemini, mientras crece el debate interno sobre la seguridad del desarrollo de la IA.",
       "puntos_clave": [
-        "OpenAI y Anthropic restringen el acceso a investigaciones tras revelar fallos criptográficos identificados por sus modelos de IA.",
-        "La Comisión Europea inicia pesquisas formales contra Anthropic y OpenAI ante el riesgo de escapes operativos de agentes autónomos.",
-        "Un ingeniero de Google dimite en protesta contra el ritmo desenfrenado e imprudente de desarrollo de la inteligencia artificial."
+        "Nvidia implementará un nuevo modelo de control de propiedad y distribución de chips para frenar el contrabando.",
+        "Dimisión de un ingeniero de Google por críticas a la velocidad imprudente del desarrollo de IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Oriente Próximo experimenta un cambio de ciclo con la investidura de Gadi Eisenkot como primer ministro de Israel, desbancando a Benjamin Netanyahu con una coalición pragmática que promete firmeza defensiva y mayor control sobre los colonos violentos. En el frente oriental de Europa, prosigue la intensa ofensiva balística entre Rusia y Ucrania, con ataques masivos rusos sobre Kiev y Dnipró frente a un bombardeo ucraniano con víctimas en la ciudad rusa de Taganrog. Asimismo, fuerzas salvadoreñas logran sus primeros avances tácticos en Haití.",
+      "resumen": "Israel inicia una nueva etapa política con la investidura de Gadi Eisenkot, quien ha prometido mano dura en defensa y control de asentamientos. Mientras tanto, las tensiones geopolíticas globales aumentan con la postura de Corea del Norte sobre la desnuclearización y la confirmación de la asistencia de Xi Jinping a la cumbre del G20 en Miami.",
       "puntos_clave": [
-        "El Parlamento de Israel inviste a Gadi Eisenkot como nuevo primer ministro, poniendo fin a la era de Benjamin Netanyahu.",
-        "Ataques recíprocos de alta intensidad en la guerra de Ucrania, con misiles balísticos rusos sobre Kiev e impactos ucranianos en Taganrog.",
-        "Tropas enviadas por Nayib Bukele aseguran infraestructuras estratégicas en Puerto Príncipe para contener a las bandas haitianas."
+        "Gadi Eisenkot sucede a Netanyahu como primer ministro de Israel con un gabinete centrado en la unidad y seguridad.",
+        "Corea del Norte define la desnuclearización como un objetivo enemigo, endureciendo su retórica."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El sector tecnológico y de semiconductores acapara la atención financiera global tras las pérdidas de valor bursátil de Nvidia. Su consejero delegado, Jensen Huang, anunció la reducción de su salario a un dólar y un cambio de modelo operativo mediante el cual la compañía retendrá la propiedad de los sistemas en la nube para frenar el contrabando de chips avanzados hacia China. En el marco europeo, los Veintisiete posponen a comienzos de 2027 las negociaciones del nuevo marco presupuestario.",
+      "resumen": "Las tensiones comerciales entre potencias dominan la agenda económica, con China amenazando con represalias ante nuevas restricciones de EE. UU. a la exportación de tecnología. En paralelo, los mercados tecnológicos reaccionan con volatilidad ante los cambios en la estrategia operativa de Nvidia.",
       "puntos_clave": [
-        "Las acciones de Nvidia retroceden mientras Jensen Huang fija su sueldo en un dólar y defiende medidas contra el desvío ilícito de chips.",
-        "Nvidia prevé retener el control directo de su infraestructura 'cloud' para evitar filtraciones tecnológicas no autorizadas.",
-        "La Unión Europea aplaza a enero las negociaciones definitivas del presupuesto comunitario tras las gestiones del Gobierno español."
+        "Amenazas de China ante las posibles restricciones de EE. UU. sobre el mercado de chips.",
+        "Reajuste en el valor bursátil de Nvidia tras los anuncios de su cúpula sobre el control de suministros."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "El ámbito cultural e intelectual celebra la histórica elección de Inés Fernández-Ordóñez al frente de la Real Academia Española tras más de tres siglos de liderazgo masculino. En el panorama internacional, la música despide al cantautor estadounidense Don McLean, autor del himno 'American Pie', a los 81 años, mientras que los tribunales estadounidenses imponen diez años más de prisión al hombre responsable del atentado contra el novelista Salman Rushdie.",
+      "resumen": "La inestabilidad climática y la crisis humanitaria marcan la agenda social. Sudán del Sur enfrenta una grave crisis alimentaria, mientras que los desastres naturales, como el ciclón en las Maldivas, subrayan la vulnerabilidad de la región ante los fenómenos extremos.",
       "puntos_clave": [
-        "Elección histórica de la filóloga Inés Fernández-Ordóñez como máxima mandataria de la Real Academia Española.",
-        "Fallece a los 81 años Don McLean, figura legendaria de la música folk y autor de 'American Pie'.",
-        "Pena adicional de 10 años de cárcel en Estados Unidos para el agresor del escritor Salman Rushdie."
+        "Más de la mitad de la población de Sudán del Sur en situación de hambre aguda.",
+        "Impacto devastador de un ciclón en Maldivas tras el episodio de inundaciones en Sri Lanka."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las comunidades especializadas en X y Reddit concentran el debate en el impacto que las capacidades matemáticas de los grandes modelos de IA pueden tener sobre la criptografía que sostiene las finanzas y la seguridad de Internet, acelerando el interés por los modelos basados en retículos. En paralelo, suscitan amplia controversia tanto el alcance operativo de las tropas salvadoreñas desplegadas en Haití como el relevo político en Israel tras la salida de Netanyahu.",
+      "resumen": "El debate público en plataformas digitales se divide entre la preocupación por el auge de la extrema derecha en Europa, reflejada en el ascenso de AfD en Alemania, y la creciente inquietud por la ética corporativa y la velocidad del progreso tecnológico.",
       "puntos_clave": [
-        "Preocupación e intensos hilos en redes sobre la solidez del cifrado digital ante avances imprevistos de la IA en resolución matemática.",
-        "Discusión polarizada en torno a la eficacia y la legalidad del despliegue militar internacional liderado por El Salvador en Haití.",
-        "Amplia repercusión en redes globales sobre las consecuencias geopolíticas del cambio de mando gubernamental en Israel."
+        "Debates sobre el auge de AfD en Alemania y su paralelismo con otros partidos europeos.",
+        "Conversaciones virales sobre los riesgos éticos de la inteligencia artificial y el control de la privacidad."
       ]
     }
   ]
