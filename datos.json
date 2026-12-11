@@ -1,58 +1,59 @@
 {
-  "fecha_actualizacion": "10/12/2026 09:52",
-  "titular_semana": "Avanzan los cambios políticos en Israel y Alemania mientras la ciberseguridad y la criptografía post-cuántica acaparan la atención tecnológica global.",
+  "fecha_actualizacion": "11/12/2026 00:58",
+  "titular_semana": "Gadi Eisenkot desbanca a Netanyahu y asume la jefatura de Gobierno en Israel",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El panorama político nacional está marcado por el debate sobre el traspaso de poderes tras las recientes elecciones y las tensiones institucionales. El presidente del Gobierno, Pedro Sánchez, y el líder de la oposición, Alberto Núñez Feijóo, mantendrán una reunión en la Moncloa, mientras que los recursos judiciales y parlamentarios ralentizan la acreditación de nuevos diputados y la configuración de alianzas de gobierno.",
+      "resumen": "La agenda política española está marcada por los avances en las negociaciones entre PP y Vox, con los populares ratificando su compromiso de derogar las leyes de memoria democrática y amnistía, al tiempo que censuran la gestión del Gobierno de Pedro Sánchez en el aplazamiento a enero del presupuesto europeo. En el terreno judicial y policial, destaca la captura del narcotraficante Sito Miñanco tras intentar escapar arrojándose al mar. En el plano institucional, la Real Academia Española vive un hito histórico.",
       "puntos_clave": [
-        "Sánchez y Feijóo se reúnen en la Moncloa para abordar el traspaso de poderes y la postura ante el Consejo Europeo.",
-        "Los recursos de Vox al voto exterior paralizan temporalmente la acreditación de los nuevos diputados en el Congreso.",
-        "Francina Armengol descarta optar al liderazgo del PSOE, abriendo el debate sucesorio interno."
+        "Inés Fernández-Ordóñez es elegida directora de la RAE, la primera mujer en encabezar la institución en más de 300 años.",
+        "El Partido Popular avanza en sus acuerdos con Vox y ratifica que derogará la ley de amnistía y la de memoria democrática.",
+        "Detenido el histórico capo Sito Miñanco tras un intento de fuga en alta mar y un nuevo operativo antidroga."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector de la IA vive semanas de máxima tensión regulatoria y científica tras revelarse que los avances en investigación algorítmica y computación cuántica podrían amenazar la seguridad del cifrado digital actual. Anthropic y OpenAI han restringido el acceso a investigaciones sensibles ante el riesgo de vulnerar sistemas de encriptación, y la CIA colabora estrechamente con grandes tecnológicas del sector.",
+      "resumen": "La seguridad cibernética y la gobernanza de la IA han alcanzado un punto crítico tras confirmar OpenAI y Anthropic el hallazgo de vulnerabilidades en sistemas criptográficos tradicionales durante los ensayos de sus modelos, lo que ha motivado investigaciones en criptografía postcuántica y la intervención de la Unión Europea con pesquisas formales sobre la contención de agentes autónomos. Paralelamente, Google continúa desplegando herramientas prácticas en Chrome y Gemini, pese a la dimisión de uno de sus ingenieros por la velocidad imprudente del sector.",
       "puntos_clave": [
-        "Anthropic y OpenAI limitan el acceso a investigaciones sobre criptografía y ciberseguridad ante el temor de romper algoritmos de cifrado.",
-        "La CIA comparte secretos e inteligencia económica con las principales empresas estadounidenses de inteligencia artificial.",
-        "Google despliega su agente Gemini para entornos laborales y Nvidia afronta recortes salariales de su CEO y posibles sanciones por una supuesta filtración en China."
+        "OpenAI y Anthropic restringen el acceso a investigaciones tras revelar fallos criptográficos identificados por sus modelos de IA.",
+        "La Comisión Europea inicia pesquisas formales contra Anthropic y OpenAI ante el riesgo de escapes operativos de agentes autónomos.",
+        "Un ingeniero de Google dimite en protesta contra el ritmo desenfrenado e imprudente de desarrollo de la inteligencia artificial."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "En el ámbito internacional, el Parlamento israelí avanza en la aprobación de un nuevo gobierno liderado por Eisenkot en sustitución de Netanyahu, con una línea enfocada en la defensa y el control de asentamientos. En Europa, la UE acelera acuerdos para la movilidad militar frente a la inestabilidad en el Báltico, y Alemania afronta una crisis política regional tras la ruptura del cordón sanitario a la extrema derecha en Sajonia-Anhalt.",
+      "resumen": "Oriente Próximo experimenta un cambio de ciclo con la investidura de Gadi Eisenkot como primer ministro de Israel, desbancando a Benjamin Netanyahu con una coalición pragmática que promete firmeza defensiva y mayor control sobre los colonos violentos. En el frente oriental de Europa, prosigue la intensa ofensiva balística entre Rusia y Ucrania, con ataques masivos rusos sobre Kiev y Dnipró frente a un bombardeo ucraniano con víctimas en la ciudad rusa de Taganrog. Asimismo, fuerzas salvadoreñas logran sus primeros avances tácticos en Haití.",
       "puntos_clave": [
-        "El Parlamento de Israel tramita la investidura de Eisenkot como primer ministro en relevo de Benjamin Netanyahu.",
-        "Alemania busca responsabilidades tras el pacto regional en Sajonia-Anhalt que rompe el cordón sanitario a la formación de extrema derecha AfD.",
-        "La Unión Europea alcanza un acuerdo estratégico para agilizar el movimiento rápido de sus tropas en territorio comunitario."
+        "El Parlamento de Israel inviste a Gadi Eisenkot como nuevo primer ministro, poniendo fin a la era de Benjamin Netanyahu.",
+        "Ataques recíprocos de alta intensidad en la guerra de Ucrania, con misiles balísticos rusos sobre Kiev e impactos ucranianos en Taganrog.",
+        "Tropas enviadas por Nayib Bukele aseguran infraestructuras estratégicas en Puerto Príncipe para contener a las bandas haitianas."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Los mercados globales experimentan ajustes ante la desaceleración económica en Rusia —evidenciada en la comparecencia anual de Vladímir Putin— y las tensiones en torno al sector tecnológico. Nvidia emite advertencias sobre su operativa comercial tras el endurecimiento de controles y auditorías, mientras la inflación y el desgaste industrial condicionan las políticas monetarias internacionales.",
+      "resumen": "El sector tecnológico y de semiconductores acapara la atención financiera global tras las pérdidas de valor bursátil de Nvidia. Su consejero delegado, Jensen Huang, anunció la reducción de su salario a un dólar y un cambio de modelo operativo mediante el cual la compañía retendrá la propiedad de los sistemas en la nube para frenar el contrabando de chips avanzados hacia China. En el marco europeo, los Veintisiete posponen a comienzos de 2027 las negociaciones del nuevo marco presupuestario.",
       "puntos_clave": [
-        "Nvidia reduce el sueldo nominal de su consejero delegado a un dólar y advierte de riesgos regulatorios y posibles multas.",
-        "Vladímir Putin celebra su conferencia anual reconociendo el impacto de la inflación y el estancamiento económico derivado del esfuerzo bélico.",
-        "Persisten los problemas logísticos y de contratación fraudulenta de empleo en mercados asiáticos como el chino."
+        "Las acciones de Nvidia retroceden mientras Jensen Huang fija su sueldo en un dólar y defiende medidas contra el desvío ilícito de chips.",
+        "Nvidia prevé retener el control directo de su infraestructura 'cloud' para evitar filtraciones tecnológicas no autorizadas.",
+        "La Unión Europea aplaza a enero las negociaciones definitivas del presupuesto comunitario tras las gestiones del Gobierno español."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La comunidad científica alerta sobre los efectos persistentes del fenómeno meteorológico 'Super El Niño' en los patrones climáticos globales. Paralelamente, se multiplican las investigaciones sobre criptografía basada en redes reticulares para preparar la infraestructura digital global ante la inminente llegada de la computación cuántica.",
+      "resumen": "El ámbito cultural e intelectual celebra la histórica elección de Inés Fernández-Ordóñez al frente de la Real Academia Española tras más de tres siglos de liderazgo masculino. En el panorama internacional, la música despide al cantautor estadounidense Don McLean, autor del himno 'American Pie', a los 81 años, mientras que los tribunales estadounidenses imponen diez años más de prisión al hombre responsable del atentado contra el novelista Salman Rushdie.",
       "puntos_clave": [
-        "Nuevos estudios sobre el fenómeno 'Super El Niño' exigen replantear los modelos de predicción ante la aceleración del cambio climático.",
-        "Publicación de avances teóricos en criptografía de red (lattice cryptography) para asegurar los datos frente a ataques de ordenadores cuánticos.",
-        "Tropas salvadoreñas colaboran en operaciones de seguridad internacional en Haití para estabilizar zonas controladas por bandas armadas."
+        "Elección histórica de la filóloga Inés Fernández-Ordóñez como máxima mandataria de la Real Academia Española.",
+        "Fallece a los 81 años Don McLean, figura legendaria de la música folk y autor de 'American Pie'.",
+        "Pena adicional de 10 años de cárcel en Estados Unidos para el agresor del escritor Salman Rushdie."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las plataformas digitales y foros como X y Reddit debaten intensamente sobre las implicaciones de seguridad de los recientes avances cuánticos y su impacto en la infraestructura financiera mundial. Asimismo, genera gran controversia la intervención de OpenAI y Anthropic limitando investigaciones de ciberseguridad por motivos preventivos.",
+      "resumen": "Las comunidades especializadas en X y Reddit concentran el debate en el impacto que las capacidades matemáticas de los grandes modelos de IA pueden tener sobre la criptografía que sostiene las finanzas y la seguridad de Internet, acelerando el interés por los modelos basados en retículos. En paralelo, suscitan amplia controversia tanto el alcance operativo de las tropas salvadoreñas desplegadas en Haití como el relevo político en Israel tras la salida de Netanyahu.",
       "puntos_clave": [
-        "Intenso debate sobre la urgencia de la transición global hacia protocolos de criptografía post-cuántica.",
-        "Discusión en la red sobre el equilibrio entre la apertura de la investigación en IA y la prevención de riesgos vinculados a ciberataques."
+        "Preocupación e intensos hilos en redes sobre la solidez del cifrado digital ante avances imprevistos de la IA en resolución matemática.",
+        "Discusión polarizada en torno a la eficacia y la legalidad del despliegue militar internacional liderado por El Salvador en Haití.",
+        "Amplia repercusión en redes globales sobre las consecuencias geopolíticas del cambio de mando gubernamental en Israel."
       ]
     }
   ]
