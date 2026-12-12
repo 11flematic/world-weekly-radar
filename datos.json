@@ -1,58 +1,61 @@
 {
-  "fecha_actualizacion": "12/12/2026 09:10",
-  "titular_semana": "El relevo político en Israel y la alerta sobre el impacto de la IA en la criptografía marcan la agenda internacional",
+  "fecha_actualizacion": "12/12/2026 16:52",
+  "titular_semana": "El retorno de Puigdemont a España y la alerta de seguridad criptográfica por la IA marcan la actualidad internacional",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La política nacional se encuentra expectante ante el inminente regreso de Carles Puigdemont a Cataluña tras nueve años en Bélgica, un hito que analistas y fuerzas políticas interpretan como el cierre formal del ciclo del 'procés'. En el plano parlamentario e institucional, el Partido Popular y Vox evalúan fórmulas de gobernabilidad conjunta a nivel estatal, mientras Génova presiona a Bruselas y al Gobierno central para que no se relajen las sanciones a la vicepresidenta venezolana Delcy Rodríguez. Paralelamente, la Audiencia Nacional ha suspendido de forma cautelar la extinción legal de la Fundación Franco por garantías procesales, y la policía española ha ubicado a altos mandos marroquíes en la frontera durante las recientes entradas masivas en Ceuta.",
+      "resumen": "El regreso a Cataluña del expresidente Carles Puigdemont tras casi una década en el extranjero ha centrado el panorama político nacional, con su llamamiento a reactivar la vía soberanista y defender la vigencia del referéndum de 2017. En paralelo, la Junta Electoral Central ha desestimado las reclamaciones de Vox sobre el voto exterior, mientras se suceden los movimientos partidistas para la conformación de mayorías. En el ámbito social e institucional, la actualidad ha estado marcada por la preocupación ante el delicado estado de salud del expresidente Pasqual Maragall y las discrepancias entre el Gobierno y la oposición respecto a la política de sanciones a Venezuela en el marco de la UE.",
       "puntos_clave": [
-        "Inminente retorno de Carles Puigdemont a Barcelona tras casi una década en el exterior.",
-        "PP y Vox tantean su encaje en un posible Ejecutivo mientras el PP exige mantener sanciones de la UE a Delcy Rodríguez.",
-        "Suspensión cautelar de la disolución de la Fundación Franco y novedades policiales sobre la gestión fronteriza en Ceuta."
+        "Carles Puigdemont regresa a Cataluña tras nueve años en el extranjero y pide relanzar el proyecto independentista.",
+        "Preocupación por el estado de salud de Pasqual Maragall, expresidente de la Generalitat, que permanece bajo atención médica en su domicilio.",
+        "La Junta Electoral Central tumba los recursos de Vox relativos al recuento del voto CERA.",
+        "Divergencias en política exterior tras pedir el Ejecutivo posponer la votación europea sobre sanciones a Venezuela."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria tecnológica afronta un momento crítico tras revelarse que las pruebas avanzadas de OpenAI y Anthropic han identificado vulnerabilidades potenciales en los sistemas de cifrado convencionales mediante modelos matemáticos de IA, lo que ha alertado a agencias de seguridad como la NSA y obligado a acelerar la transición hacia nuevos protocolos criptográficos. En el plano corporativo y de producto, OpenAI ha presentado GPT-6.3 Astra con procesamiento multimodal nativo de vídeo y audio, mientras Dario Amodei, director ejecutivo de Anthropic, ha sido nombrado Persona del Año 2026 por la revista Time. Paralelamente, los líderes del sector, encabezados por Jensen Huang de Nvidia, han vuelto a comparecer bajo fuerte presión regulatoria en el Congreso estadounidense.",
+      "resumen": "OpenAI y Anthropic han encendido las alarmas del sector tras constatar que sus modelos avanzados han descubierto debilidades en los estándares de cifrado de Internet, lo que ha llevado a restringir el acceso a sus investigaciones para mitigar riesgos sistémicos. En el terreno de producto, OpenAI ha anunciado el modelo multimodal GPT-6.3 Astra con comprensión nativa de audio y vídeo, al tiempo que Dario Amodei ha sido nombrado Persona del Año por la revista Time. Paralelamente, arrecia la presión institucional en Estados Unidos, con comparecencias tensas en el Congreso y advertencias de endurecimiento regulatorio sobre los grandes líderes de la industria.",
       "puntos_clave": [
-        "OpenAI y Anthropic detectan debilidades criptográficas en sus modelos y restringen el acceso a sus investigaciones.",
-        "OpenAI lanza GPT-6.3 Astra con comprensión nativa de audio y vídeo en tiempo real.",
-        "Dario Amodei (Anthropic) es designado Persona del Año y el Congreso de EE. UU. intensifica el escrutinio sobre el sector de la IA."
+        "OpenAI y Anthropic limitan la difusión de investigaciones tras detectar fallos en la criptografía de Internet mediante IA.",
+        "Presentación de GPT-6.3 Astra, diseñado para procesar vídeo y audio de forma nativa.",
+        "Dario Amodei, consejero delegado de Anthropic, es distinguido como Persona del Año 2026 por Time.",
+        "El Congreso estadounidense incrementa el escrutinio sobre el sector de la IA y el control sobre infraestructuras críticas."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Oriente Próximo experimenta un cambio de liderazgo con la asunción del general retirado Gadi Eisenkot como nuevo primer ministro de Israel en sustitución de Benjamín Netanyahu, en una coyuntura marcada por continuos bombardeos en Gaza y el compromiso inicial de rebajar la tensión con los colonos en Cisjordania. En Europa del Este, Kiev y Moscú han dejado entrever su disposición a considerar un alto el fuego temporal navideño promovido desde Washington, en medio de las alertas de los países bálticos por tácticas de sabotaje híbrido ruso. En Francia, el primer ministro Sébastien Lecornu ha superado dos mociones de censura gracias a la abstención de la ultraderecha, y en Centroamérica trascienden informes sobre el estado crítico de salud del mandatario nicaragüense Daniel Ortega.",
+      "resumen": "Una devastadora deflagración en una planta industrial de armamento y explosivos en las inmediaciones de Belgrado (Serbia) ha causado varios fallecidos y más de 1.600 heridos, sin que las autoridades descarten la posibilidad de un sabotaje. En Oriente Próximo, el nuevo Gobierno israelí liderado por Gadi Eisenkot asume el poder bajo la amenaza directa de oposición total por parte de Benjamin Netanyahu, mientras la escalada en Yemen deja decenas de víctimas en bombardeos atribuidos a la coalición saudí. En Europa central, la falta de consenso en torno al presupuesto ha desembocado en la dimisión del Gobierno de Bélgica.",
       "puntos_clave": [
-        "Gadi Eisenkot asume como primer ministro de Israel en sustitución de Netanyahu.",
-        "Ucrania y Rusia exploran la viabilidad de una tregua temporal para las fiestas navideñas respaldada por EE. UU.",
-        "Sébastien Lecornu sobrevive a dos mociones de censura en la Asamblea Nacional francesa."
+        "Más de 1.600 heridos y víctimas mortales en una serie de explosiones en una fábrica de defensa en Serbia, con sospechas de sabotaje.",
+        "Gadi Eisenkot asume el liderazgo del Gobierno israelí mientras Netanyahu promete una ofensiva parlamentaria constante.",
+        "Dimisión en bloque del Gobierno de Bélgica tras encallar las negociaciones para sacar adelante los presupuestos.",
+        "Al menos 57 fallecidos en Yemen tras un bombardeo contra una prisión atribuido a Arabia Saudí."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El Congreso de Estados Unidos ha aprobado in extremis el paquete de financiación presupuestaria que evita el cierre de la administración federal antes de las vacaciones de Navidad, dando certidumbre a los mercados financieros internacionales. El sector aeroespacial y de centros de datos continúa atrayendo masivas inversiones de capital, destacando rondas de financiación para soluciones térmicas de refrigeración y construcciones a gran escala vinculadas al ecosistema de SpaceX. En el sector corporativo europeo, las aerolíneas Ryanair y Jet2 han confirmado una brecha de seguridad que ha expuesto los datos de más de 575.000 viajeros.",
+      "resumen": "La infraestructura vinculada a los centros de datos se consolida como uno de los sectores de mayor tracción inversora, ejemplificado por rondas de financiación de más de 300 millones de dólares para tecnologías de refrigeración industrial y proyectos de contención energética por parte de operadores aeroespaciales. Por su parte, la ciberseguridad corporativa se ha visto tensionada tras ataques informáticos dirigidos contra compañías aéreas como Ryanair y Wizz Air, comprometiendo plataformas operativas y afectando a miles de pasajeros.",
       "puntos_clave": [
-        "El Senado de EE. UU. aprueba el presupuesto temporal para eludir el 'shutdown' gubernamental.",
-        "Inversiones millonarias en infraestructura y sistemas de refrigeración para centros de computación de alto rendimiento.",
-        "Filtración masiva de datos en las aerolíneas Ryanair y Jet2 afecta a más de medio millón de clientes."
+        "Inversiones millonarias destinadas a sistemas térmicos y de disipación de calor para macrocentros de procesamiento de datos.",
+        "Ataques cibernéticos contra aerolíneas de bajo coste europeas provocan incidencias en servicios de atención y reservas.",
+        "La crisis presupuestaria en el seno de la UE reabre debates sobre la estabilidad fiscal y el control del gasto soberano."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La comunidad internacional registra el fallecimiento a los 117 años de la británica Ethel Caterham, considerada la persona más longeva del mundo. En el ámbito cultural, el sable histórico de Napoleón ha sido subastado por 3,16 millones de euros bajo la condición legal de permanecer de forma inamovible en territorio francés. Por otra parte, la consternación social se ha trasladado a Milwaukee (EE. UU.), donde un ataque armado en un centro islámico se ha saldado con dos víctimas mortales, incluido el agresor, en lo que las autoridades investigan como un crimen de odio.",
+      "resumen": "Los efectos extremos derivados del fenómeno de El Niño han alcanzado máximos históricos en 2026, desencadenando graves problemas de inseguridad alimentaria y sequías severas en América Central. En el ámbito legislativo y de libertades civiles, la Asamblea Nacional francesa ha aprobado la eliminación definitiva del denominado «deber conyugal» de su ordenamiento jurídico. En el campo de la trazabilidad digital, avanzan los estándares de autentificación como SynthID y C2PA para verificar la procedencia de contenidos sintéticos en la red.",
       "puntos_clave": [
-        "Fallece a los 117 años Ethel Caterham, la persona más longeva del mundo.",
-        "Subastado el sable de Napoleón por más de tres millones de euros con prohibición de exportación.",
-        "Tiroteo con dos víctimas mortales en una mezquita de Milwaukee, investigado como ataque deliberado."
+        "El récord del fenómeno de El Niño agrava la crisis humanitaria y alimentaria en el corredor seco centroamericano.",
+        "Francia aprueba la reforma del Código Civil para suprimir la presunción de 'deber conyugal' en el matrimonio.",
+        "Google y consorcios del sector amplían la certificación de metadatos C2PA para identificar imágenes generadas artificialmente."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han focalizado su atención técnica en el debate sobre la seguridad criptográfica mundial: expertos en ciberseguridad y comunidades de criptomonedas analizan en X las implicaciones de que la IA pueda romper algoritmos que sostienen la banca tradicional e infraestructuras críticas. En el ámbito regional latinoamericano, genera gran repercusión el despliegue de tropas salvadoreñas bajo el mandato de Nayib Bukele en Haití, donde han asegurado instalaciones estratégicas frente a las bandas armadas.",
+      "resumen": "Las plataformas X y Reddit han centrado su atención en el impacto que el descifrado asistido por IA puede ocasionar sobre la criptografía que protege la banca digital y la seguridad informática mundial, con intervenciones de figuras destacadas como Sam Altman, Yann LeCun y líderes de ciberseguridad. Asimismo, proliferan debates sobre la saturación tecnológica y el resurgimiento de teléfonos minimalistas como respuesta a los dispositivos con agentes autónomos permanentes.",
       "puntos_clave": [
-        "Debate viral en X y foros técnicos sobre la resistencia del cifrado digital ante el avance matemático de la IA.",
-        "Discusión y viralización de vídeos sobre la intervención militar salvadoreña en infraestructuras clave de Puerto Príncipe."
+        "Debate entre expertos y tecnólogos sobre la resiliencia del cifrado financiero global frente a las capacidades matemáticas de la IA.",
+        "Creciente conversación en redes en favor de dispositivos móviles simplificados frente al despliegue de asistentes inteligentes invasivos."
       ]
     }
   ]
