@@ -1,60 +1,58 @@
 {
-  "fecha_actualizacion": "12/12/2026 01:00",
-  "titular_semana": "Rusia y Ucrania aceptan una tregua navideña mediada por Trump en una semana marcada por el relevo en Israel y avances críticos en IA",
+  "fecha_actualizacion": "12/12/2026 09:10",
+  "titular_semana": "El relevo político en Israel y la alerta sobre el impacto de la IA en la criptografía marcan la agenda internacional",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El tablero político español intensifica sus movimientos ante las presiones electorales y los pactos territoriales. Mientras el Partido Popular y Vox avanzan en negociaciones clave no exentas de fricciones internas, la Junta Electoral Central ha desestimado los recursos sobre el voto exterior. Por su parte, la izquierda parlamentaria afronta tensiones tras la ruptura de alianzas previas y Carles Puigdemont prepara su regreso a Cataluña con una intensa agenda pública.",
+      "resumen": "La política nacional se encuentra expectante ante el inminente regreso de Carles Puigdemont a Cataluña tras nueve años en Bélgica, un hito que analistas y fuerzas políticas interpretan como el cierre formal del ciclo del 'procés'. En el plano parlamentario e institucional, el Partido Popular y Vox evalúan fórmulas de gobernabilidad conjunta a nivel estatal, mientras Génova presiona a Bruselas y al Gobierno central para que no se relajen las sanciones a la vicepresidenta venezolana Delcy Rodríguez. Paralelamente, la Audiencia Nacional ha suspendido de forma cautelar la extinción legal de la Fundación Franco por garantías procesales, y la policía española ha ubicado a altos mandos marroquíes en la frontera durante las recientes entradas masivas en Ceuta.",
       "puntos_clave": [
-        "La JEC tumba los recursos de PP y Vox por el voto exterior, cerrando la vía administrativa.",
-        "PP y Vox perfilan sus acuerdos mientras la oposición acusa a Sánchez de aislamiento exterior por el caso Delcy Rodríguez.",
-        "Compromís consuma su distanciamiento de los bloques de izquierda y Puigdemont organiza su agenda de regreso en Cataluña."
+        "Inminente retorno de Carles Puigdemont a Barcelona tras casi una década en el exterior.",
+        "PP y Vox tantean su encaje en un posible Ejecutivo mientras el PP exige mantener sanciones de la UE a Delcy Rodríguez.",
+        "Suspensión cautelar de la disolución de la Fundación Franco y novedades policiales sobre la gestión fronteriza en Ceuta."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "Semana de alta trascendencia en el sector de la inteligencia artificial. OpenAI ha presentado capacidades nativas de vídeo y audio en su modelo GPT-6.3 Astra, mientras Anthropic y OpenAI han restringido accesos tras descubrir que sus modelos identifican vulnerabilidades críticas en algoritmos criptográficos globales. La revista Time ha designado a Dario Amodei personalidad del año, al tiempo que en el Congreso de EE. UU. arrecia el escrutinio regulatorio sobre los gigantes de semiconductores.",
+      "resumen": "La industria tecnológica afronta un momento crítico tras revelarse que las pruebas avanzadas de OpenAI y Anthropic han identificado vulnerabilidades potenciales en los sistemas de cifrado convencionales mediante modelos matemáticos de IA, lo que ha alertado a agencias de seguridad como la NSA y obligado a acelerar la transición hacia nuevos protocolos criptográficos. En el plano corporativo y de producto, OpenAI ha presentado GPT-6.3 Astra con procesamiento multimodal nativo de vídeo y audio, mientras Dario Amodei, director ejecutivo de Anthropic, ha sido nombrado Persona del Año 2026 por la revista Time. Paralelamente, los líderes del sector, encabezados por Jensen Huang de Nvidia, han vuelto a comparecer bajo fuerte presión regulatoria en el Congreso estadounidense.",
       "puntos_clave": [
-        "OpenAI y Anthropic limitan investigaciones tras hallar fallos de cifrado en la red mediante modelos avanzados.",
-        "OpenAI anuncia el lanzamiento de GPT-6.3 Astra con procesamiento nativo multimodal.",
-        "El Congreso estadounidense incrementa la presión sobre los líderes de la industria y la CIA estrecha lazos de inteligencia económica con el sector."
+        "OpenAI y Anthropic detectan debilidades criptográficas en sus modelos y restringen el acceso a sus investigaciones.",
+        "OpenAI lanza GPT-6.3 Astra con comprensión nativa de audio y vídeo en tiempo real.",
+        "Dario Amodei (Anthropic) es designado Persona del Año y el Congreso de EE. UU. intensifica el escrutinio sobre el sector de la IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La diplomacia global vive un punto de inflexión. Donald Trump ha arrancado a Moscú y Kiev el compromiso de un alto el fuego con motivo de las navidades, a pesar de los intensos bombardeos previos en suelo ucraniano. En Oriente Próximo, el exgeneral Gadi Eisenkot releva a Benjamin Netanyahu al frente del gobierno de Israel prometiendo medidas contra la violencia radical en Cisjordania, mientras Francia esquiva la caída del gobierno de Lecornu gracias a la abstención estratégica de la ultraderecha.",
+      "resumen": "Oriente Próximo experimenta un cambio de liderazgo con la asunción del general retirado Gadi Eisenkot como nuevo primer ministro de Israel en sustitución de Benjamín Netanyahu, en una coyuntura marcada por continuos bombardeos en Gaza y el compromiso inicial de rebajar la tensión con los colonos en Cisjordania. En Europa del Este, Kiev y Moscú han dejado entrever su disposición a considerar un alto el fuego temporal navideño promovido desde Washington, en medio de las alertas de los países bálticos por tácticas de sabotaje híbrido ruso. En Francia, el primer ministro Sébastien Lecornu ha superado dos mociones de censura gracias a la abstención de la ultraderecha, y en Centroamérica trascienden informes sobre el estado crítico de salud del mandatario nicaragüense Daniel Ortega.",
       "puntos_clave": [
-        "Ucrania y Rusia acuerdan una tregua temporal navideña respaldada por la mediación de Donald Trump.",
-        "Gadi Eisenkot asume como primer ministro de Israel en sustitución de Netanyahu y anuncia arrestos contra colonos extremistas.",
-        "El primer ministro francés Sébastien Lecornu supera dos mociones de censura gracias a los votos de Marine Le Pen.",
-        "Fuerzas militares salvadoreñas aseguran infraestructuras estratégicas en Haití en apoyo a la seguridad del país."
+        "Gadi Eisenkot asume como primer ministro de Israel en sustitución de Netanyahu.",
+        "Ucrania y Rusia exploran la viabilidad de una tregua temporal para las fiestas navideñas respaldada por EE. UU.",
+        "Sébastien Lecornu sobrevive a dos mociones de censura en la Asamblea Nacional francesa."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La infraestructura energética y física vinculada al auge de los centros de datos acapara el foco financiero y empresarial. Empresas como SpaceX levantan barreras de contención acústica e invierten sumas millonarias en rondas de financiación para refrigeración industrial. A su vez, los inversores evalúan el impacto de posibles brechas criptográficas generadas por software avanzado en el sector bancario y corporativo.",
+      "resumen": "El Congreso de Estados Unidos ha aprobado in extremis el paquete de financiación presupuestaria que evita el cierre de la administración federal antes de las vacaciones de Navidad, dando certidumbre a los mercados financieros internacionales. El sector aeroespacial y de centros de datos continúa atrayendo masivas inversiones de capital, destacando rondas de financiación para soluciones térmicas de refrigeración y construcciones a gran escala vinculadas al ecosistema de SpaceX. En el sector corporativo europeo, las aerolíneas Ryanair y Jet2 han confirmado una brecha de seguridad que ha expuesto los datos de más de 575.000 viajeros.",
       "puntos_clave": [
-        "Ronda de 320 millones de dólares para startups de climatización de centros de datos de IA.",
-        "Preocupación en los mercados ante el impacto potencial de la computación avanzada sobre los sistemas de cifrado financiero.",
-        "Avanza la tramitación presupuestaria en Francia tras el desbloqueo parlamentario de las cuentas públicas."
+        "El Senado de EE. UU. aprueba el presupuesto temporal para eludir el 'shutdown' gubernamental.",
+        "Inversiones millonarias en infraestructura y sistemas de refrigeración para centros de computación de alto rendimiento.",
+        "Filtración masiva de datos en las aerolíneas Ryanair y Jet2 afecta a más de medio millón de clientes."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "En el terreno cultural y social destaca la inauguración definitiva del Museo Guggenheim de Abu Dabi tras dos décadas de desarrollo arquitectónico. En el ámbito deportivo y del pensamiento, el uzbeko Javokhir Sindarov se corona como nuevo campeón mundial de ajedrez. En paralelo, filtraciones masivas de datos en el Reino Unido exponen documentos oficiales de figuras de la realeza y la política británica.",
+      "resumen": "La comunidad internacional registra el fallecimiento a los 117 años de la británica Ethel Caterham, considerada la persona más longeva del mundo. En el ámbito cultural, el sable histórico de Napoleón ha sido subastado por 3,16 millones de euros bajo la condición legal de permanecer de forma inamovible en territorio francés. Por otra parte, la consternación social se ha trasladado a Milwaukee (EE. UU.), donde un ataque armado en un centro islámico se ha saldado con dos víctimas mortales, incluido el agresor, en lo que las autoridades investigan como un crimen de odio.",
       "puntos_clave": [
-        "Abre sus puertas el museo Guggenheim de Abu Dabi tras veinte años de obras y retrasos.",
-        "El gran maestro Sindarov se proclama nuevo campeón del mundo de ajedrez.",
-        "Una brecha de seguridad en Reino Unido compromete los datos de pasaportes de ex primeros ministros y miembros de la Casa Real."
+        "Fallece a los 117 años Ethel Caterham, la persona más longeva del mundo.",
+        "Subastado el sable de Napoleón por más de tres millones de euros con prohibición de exportación.",
+        "Tiroteo con dos víctimas mortales en una mezquita de Milwaukee, investigado como ataque deliberado."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La conversación pública en X y Reddit se polariza en torno a dos ejes principales: la fragilidad de la infraestructura criptográfica de internet tras los avisos de OpenAI y Anthropic, y la viabilidad real del alto el fuego en Ucrania tras años de desgaste bélico. Asimismo, suscita debate la intervención militar salvadoreña en Haití capitaneada por Nayib Bukele.",
+      "resumen": "Las redes sociales han focalizado su atención técnica en el debate sobre la seguridad criptográfica mundial: expertos en ciberseguridad y comunidades de criptomonedas analizan en X las implicaciones de que la IA pueda romper algoritmos que sostienen la banca tradicional e infraestructuras críticas. En el ámbito regional latinoamericano, genera gran repercusión el despliegue de tropas salvadoreñas bajo el mandato de Nayib Bukele en Haití, donde han asegurado instalaciones estratégicas frente a las bandas armadas.",
       "puntos_clave": [
-        "Debate encendido sobre si los avances matemáticos de la IA comprometen la seguridad bancaria y de blockchain.",
-        "Escepticismo y esperanza en redes ante la tregua navideña anunciada entre Rusia y Ucrania.",
-        "Discusión viral sobre el despliegue de tropas salvadoreñas en las calles de Puerto Príncipe."
+        "Debate viral en X y foros técnicos sobre la resistencia del cifrado digital ante el avance matemático de la IA.",
+        "Discusión y viralización de vídeos sobre la intervención militar salvadoreña en infraestructuras clave de Puerto Príncipe."
       ]
     }
   ]
