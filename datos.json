@@ -1,61 +1,62 @@
 {
-  "fecha_actualizacion": "12/12/2026 16:52",
-  "titular_semana": "El retorno de Puigdemont a España y la alerta de seguridad criptográfica por la IA marcan la actualidad internacional",
+  "fecha_actualizacion": "13/12/2026 01:10",
+  "titular_semana": "La tragedia industrial en Serbia y los saltos de la IA en criptografía marcan una semana de alta tensión política en Europa",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "El regreso a Cataluña del expresidente Carles Puigdemont tras casi una década en el extranjero ha centrado el panorama político nacional, con su llamamiento a reactivar la vía soberanista y defender la vigencia del referéndum de 2017. En paralelo, la Junta Electoral Central ha desestimado las reclamaciones de Vox sobre el voto exterior, mientras se suceden los movimientos partidistas para la conformación de mayorías. En el ámbito social e institucional, la actualidad ha estado marcada por la preocupación ante el delicado estado de salud del expresidente Pasqual Maragall y las discrepancias entre el Gobierno y la oposición respecto a la política de sanciones a Venezuela en el marco de la UE.",
+      "resumen": "La escena política española ha estado dominada por el regreso de Carles Puigdemont a Cataluña tras años en el extranjero, reivindicando la validez del 1-O y reabriendo el debate territorial sobre el cierre definitivo del ciclo del 'procés'. Entretanto, en el bloque conservador, Santiago Abascal evalúa las opciones de gobernabilidad de Vox frente a un posible Ejecutivo presidido por Alberto Núñez Feijóo, mientras Cayetana Álvarez de Toledo se ha desplazado a Caracas para respaldar a la líder opositora venezolana María Corina Machado.",
       "puntos_clave": [
-        "Carles Puigdemont regresa a Cataluña tras nueve años en el extranjero y pide relanzar el proyecto independentista.",
-        "Preocupación por el estado de salud de Pasqual Maragall, expresidente de la Generalitat, que permanece bajo atención médica en su domicilio.",
-        "La Junta Electoral Central tumba los recursos de Vox relativos al recuento del voto CERA.",
-        "Divergencias en política exterior tras pedir el Ejecutivo posponer la votación europea sobre sanciones a Venezuela."
+        "Carles Puigdemont regresa a Cataluña e insiste en la legitimidad del referéndum del 1-O.",
+        "Vox sopesa su encaje y margen de influencia ante futuros acuerdos de investidura con el Partido Popular.",
+        "Cayetana Álvarez de Toledo viaja a Venezuela para reunirse con María Corina Machado en plena controversia sobre sanciones diplomáticas."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "OpenAI y Anthropic han encendido las alarmas del sector tras constatar que sus modelos avanzados han descubierto debilidades en los estándares de cifrado de Internet, lo que ha llevado a restringir el acceso a sus investigaciones para mitigar riesgos sistémicos. En el terreno de producto, OpenAI ha anunciado el modelo multimodal GPT-6.3 Astra con comprensión nativa de audio y vídeo, al tiempo que Dario Amodei ha sido nombrado Persona del Año por la revista Time. Paralelamente, arrecia la presión institucional en Estados Unidos, con comparecencias tensas en el Congreso y advertencias de endurecimiento regulatorio sobre los grandes líderes de la industria.",
+      "resumen": "La semana ha estado protagonizada por la carrera en seguridad, capacidades criptográficas e infraestructura de la IA. Anthropic ha limitado la capacidad de Claude en el análisis y descifrado de códigos de encriptación tras advertencias técnicas, mientras OpenAI ha desplegado GPT-6.3 Astra con soporte multimodal nativo de vídeo y audio. Al mismo tiempo, un grupo de exempleados de seguridad de ambas compañías ha acudido a los legisladores para demandar una supervisión estricta de sus antiguos empleadores, y Dario Amodei ha sido nombrado Persona del Año 2026 por la revista Time.",
       "puntos_clave": [
-        "OpenAI y Anthropic limitan la difusión de investigaciones tras detectar fallos en la criptografía de Internet mediante IA.",
-        "Presentación de GPT-6.3 Astra, diseñado para procesar vídeo y audio de forma nativa.",
-        "Dario Amodei, consejero delegado de Anthropic, es distinguido como Persona del Año 2026 por Time.",
-        "El Congreso estadounidense incrementa el escrutinio sobre el sector de la IA y el control sobre infraestructuras críticas."
+        "Anthropic y OpenAI aceleran cambios en sus sistemas ante la capacidad de la IA de quebrar protocolos criptográficos.",
+        "Lanzamiento de GPT-6.3 Astra por parte de OpenAI con procesamiento nativo e integrado de vídeo y audio.",
+        "Exresponsables de seguridad de OpenAI y Anthropic presionan a los legisladores para regular el desarrollo descontrolado del sector.",
+        "Time nombra a Dario Amodei Persona del Año 2026 en pleno debate sobre la influencia del sector tecnológico."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Una devastadora deflagración en una planta industrial de armamento y explosivos en las inmediaciones de Belgrado (Serbia) ha causado varios fallecidos y más de 1.600 heridos, sin que las autoridades descarten la posibilidad de un sabotaje. En Oriente Próximo, el nuevo Gobierno israelí liderado por Gadi Eisenkot asume el poder bajo la amenaza directa de oposición total por parte de Benjamin Netanyahu, mientras la escalada en Yemen deja decenas de víctimas en bombardeos atribuidos a la coalición saudí. En Europa central, la falta de consenso en torno al presupuesto ha desembocado en la dimisión del Gobierno de Bélgica.",
+      "resumen": "Una masiva serie de explosiones en una fábrica de armamento en Serbia ha provocado al menos 11 muertos y más de 1.600 heridos, desatando sospechas de sabotaje y movilizando ofertas de ayuda de la Unión Europea, Estados Unidos y Rusia. En Oriente Próximo, el nuevo Gobierno israelí liderado por Gadi Eisenkot afronta multitudinarias protestas tanto de detractores como de partidarios en Tel Aviv, mientras prosiguen las operaciones militares en Gaza y un nuevo ataque hutí en el puerto yemení de Adén causa cuatro víctimas mortales.",
       "puntos_clave": [
-        "Más de 1.600 heridos y víctimas mortales en una serie de explosiones en una fábrica de defensa en Serbia, con sospechas de sabotaje.",
-        "Gadi Eisenkot asume el liderazgo del Gobierno israelí mientras Netanyahu promete una ofensiva parlamentaria constante.",
-        "Dimisión en bloque del Gobierno de Bélgica tras encallar las negociaciones para sacar adelante los presupuestos.",
-        "Al menos 57 fallecidos en Yemen tras un bombardeo contra una prisión atribuido a Arabia Saudí."
+        "Catástrofe en una factoría de municiones en Serbia con 11 fallecidos y centenares de heridos; el Gobierno serbio no descarta un sabotaje.",
+        "La formación del Gobierno de Gadi Eisenkot fractura las calles de Israel entre marchas de apoyo y protestas opositoras.",
+        "Ataque atribuido a milicias hutíes deja cuatro muertos en la ciudad yemení de Adén.",
+        "Estonia denuncia una intensificación de las tácticas híbridas y de sabotaje de Moscú en la frontera báltica."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La infraestructura vinculada a los centros de datos se consolida como uno de los sectores de mayor tracción inversora, ejemplificado por rondas de financiación de más de 300 millones de dólares para tecnologías de refrigeración industrial y proyectos de contención energética por parte de operadores aeroespaciales. Por su parte, la ciberseguridad corporativa se ha visto tensionada tras ataques informáticos dirigidos contra compañías aéreas como Ryanair y Wizz Air, comprometiendo plataformas operativas y afectando a miles de pasajeros.",
+      "resumen": "En Europa, Bélgica afronta una profunda parálisis gubernamental tras la renuncia del primer ministro Bart De Wever por el desacuerdo presupuestario de la coalición. En el sector tecnológico, emergen análisis sobre una ralentización en el ritmo de ingresos de firmas de referencia de IA a pesar de las ingentes rondas dirigidas a la infraestructura energética y de refrigeración de centros de datos. Por su parte, la economía china sigue mostrando desajustes estructurales con un severo deterioro de la inserción laboral para los graduados universitarios.",
       "puntos_clave": [
-        "Inversiones millonarias destinadas a sistemas térmicos y de disipación de calor para macrocentros de procesamiento de datos.",
-        "Ataques cibernéticos contra aerolíneas de bajo coste europeas provocan incidencias en servicios de atención y reservas.",
-        "La crisis presupuestaria en el seno de la UE reabre debates sobre la estabilidad fiscal y el control del gasto soberano."
+        "Dimisión de Bart De Wever en Bélgica tras fracasar de nuevo en la negociación del presupuesto estatal.",
+        "Informes señalan una desaceleración de ingresos en OpenAI pese al auge del sector.",
+        "Inversiones millonarias de capital riesgo en tecnologías de refrigeración y potencia para la nueva ola de centros de datos.",
+        "Crece la preocupación por el paro juvenil en China ante la dificultad de los titulados superiores para encontrar empleo."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Los efectos extremos derivados del fenómeno de El Niño han alcanzado máximos históricos en 2026, desencadenando graves problemas de inseguridad alimentaria y sequías severas en América Central. En el ámbito legislativo y de libertades civiles, la Asamblea Nacional francesa ha aprobado la eliminación definitiva del denominado «deber conyugal» de su ordenamiento jurídico. En el campo de la trazabilidad digital, avanzan los estándares de autentificación como SynthID y C2PA para verificar la procedencia de contenidos sintéticos en la red.",
+      "resumen": "Crece el escrutinio social y medioambiental sobre la huella de recursos de los modelos de frontera, cuestionándose la transparencia sobre el consumo de agua y energía de los nuevos complejos computacionales. En el ámbito social y legislativo, Colombia encara los últimos pasos para la clausura definitiva de las corridas de toros, mientras en Estados Unidos se suceden concentraciones ciudadanas en homenaje al cocinero Liang Jie Cai con llamamientos contra la violencia comunitaria.",
       "puntos_clave": [
-        "El récord del fenómeno de El Niño agrava la crisis humanitaria y alimentaria en el corredor seco centroamericano.",
-        "Francia aprueba la reforma del Código Civil para suprimir la presunción de 'deber conyugal' en el matrimonio.",
-        "Google y consorcios del sector amplían la certificación de metadatos C2PA para identificar imágenes generadas artificialmente."
+        "Debate científico y ambiental sobre el volumen real de recursos energéticos e hídricos absorbidos por la inteligencia artificial.",
+        "Colombia inicia la cuenta atrás legal para la desaparición total de la tauromaquia.",
+        "Homenajes y vigilias en Estados Unidos tras el asesinato del chef Liang Jie Cai con peticiones de convivencia y justicia."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las plataformas X y Reddit han centrado su atención en el impacto que el descifrado asistido por IA puede ocasionar sobre la criptografía que protege la banca digital y la seguridad informática mundial, con intervenciones de figuras destacadas como Sam Altman, Yann LeCun y líderes de ciberseguridad. Asimismo, proliferan debates sobre la saturación tecnológica y el resurgimiento de teléfonos minimalistas como respuesta a los dispositivos con agentes autónomos permanentes.",
+      "resumen": "Las redes sociales han centrado la conversación en las repercusiones de los hitos matemáticos de la IA sobre los estándares actuales de cifrado bancario y digital, generando un intenso debate entre expertos de ciberseguridad y desarrolladores. Asimismo, el retorno de Carles Puigdemont y las denuncias presentadas por exempleados de seguridad de grandes tecnológicas copan las tendencias de discusión política y regulatoria en X y foros especializados.",
       "puntos_clave": [
-        "Debate entre expertos y tecnólogos sobre la resiliencia del cifrado financiero global frente a las capacidades matemáticas de la IA.",
-        "Creciente conversación en redes en favor de dispositivos móviles simplificados frente al despliegue de asistentes inteligentes invasivos."
+        "Discusión viral entre especialistas sobre la fragilidad de los algoritmos de encriptación actuales frente a los avances de la IA.",
+        "Amplia repercusión en redes del regreso de Puigdemont y sus implicaciones para la estabilidad del panorama político en España.",
+        "Reacciones al llamamiento de antiguos empleados de Anthropic y OpenAI instando a un control parlamentario vinculante."
       ]
     }
   ]
