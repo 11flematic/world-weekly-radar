@@ -1,60 +1,61 @@
 {
-  "fecha_actualizacion": "13/12/2026 09:31",
-  "titular_semana": "El relevo de poder en Israel y la vuelta de Puigdemont a España marcan una semana de alta tensión política y reajustes en el sector de la IA",
+  "fecha_actualizacion": "13/12/2026 16:53",
+  "titular_semana": "Tensión en las rutas energéticas de Ormuz e intensa reorganización política e industrial marcan la agenda internacional",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La escena política española se ha visto sacudida por el regreso de Carles Puigdemont a Barcelona, movimiento que busca reavivar el pulso del independentismo catalán. Paralelamente, el debate migratorio se intensifica con los intentos del Partido Popular de encajar propuestas de retorno en el nuevo marco regulatorio europeo, mientras los cuerpos de seguridad alertan de un repunte crítico en las operaciones del narcotráfico en Galicia.",
+      "resumen": "La escena política española afronta presiones cruzadas tras la petición del Partido Popular a Pedro Sánchez para articular un equipo de traspaso de poderes, mientras debate el marco normativo europeo de retornos ante las exigencias migratorias de Vox. En el ámbito territorial e institucional, Cataluña asiste a una nueva etapa con el Govern socialista frente al regreso de Carles Puigdemont, al tiempo que se sigue con preocupación el estado de salud del expresidente Pasqual Maragall, reportado en estado grave. En el plano de la seguridad, las fuerzas policiales advierten de una reactivación sin precedentes del narcotráfico gallego, mientras que en la esfera exterior Israel ha devuelto a su embajadora a Madrid, rebajando años de tensión diplomática.",
       "puntos_clave": [
-        "El retorno de Carles Puigdemont a Cataluña reactiva la movilización del independentismo e incrementa la presión sobre el panorama parlamentario estatal.",
-        "El Partido Popular explora vías para adaptar medidas de repatriación y retorno en consonancia con la nueva normativa europea.",
-        "Las fuerzas de seguridad alertan de una actividad sin precedentes de las redes del narcotráfico en las costas gallegas."
+        "Feijóo insta a Sánchez a designar un equipo negociador para el traspaso de poderes.",
+        "Israel restituye a su embajadora en España tras una prolongada crisis diplomática.",
+        "Preocupación por el estado de salud grave del expresidente de la Generalitat Pasqual Maragall.",
+        "Alerta policial por la alta operatividad y repunte de las redes del narco en Galicia."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria tecnológica asiste a importantes avances de producto en paralelo a crecientes tensiones regulatorias e internas. Mientras OpenAI ha presentado GPT-6.3 Astra con capacidades multimodales nativas de audio y vídeo, exmiembros de seguridad de Anthropic y OpenAI han acudido al Congreso estadounidense para pedir supervisión vinculante. Asimismo, la revista Time ha distinguido a Dario Amodei como Persona del Año 2026.",
+      "resumen": "La industria de la inteligencia artificial concentra importantes hitos técnicos y regulatorios. OpenAI ha presentado GPT-6.3 Astra con capacidad multimodal nativa de audio y vídeo, en un contexto en el que se reporta una desaceleración en el crecimiento de sus ingresos y escrutinio sobre el consumo energético y de agua de sus infraestructuras. Por su parte, la revista Time ha designado a Dario Amodei, director ejecutivo de Anthropic, como Persona del Año 2026. En paralelo, Anthropic ha limitado las capacidades criptográficas de Claude, mientras antiguos empleados de seguridad de ambas entidades solicitan a los legisladores controles más estrictos.",
       "puntos_clave": [
-        "OpenAI anuncia GPT-6.3 Astra, un modelo con procesamiento nativo e integrado de señal de vídeo y audio.",
-        "Antiguos responsables de seguridad de OpenAI y Anthropic solicitan a legisladores límites estrictos a los despliegues de modelos avanzados.",
-        "Dario Amodei, director ejecutivo de Anthropic, es nombrado Persona del Año 2026 por la revista Time.",
-        "Google amplía las capacidades de su herramienta SynthID para detectar metadatos bajo el estándar C2PA."
+        "Dario Amodei es elegido Persona del Año 2026 por la revista Time.",
+        "OpenAI presenta GPT-6.3 Astra con procesamiento nativo audiovisual en medio de debates sobre consumo y desaceleración de ingresos.",
+        "Anthropic restringe funciones criptográficas en Claude por motivos de seguridad.",
+        "Investigadores demuestran que mecánicas de videojuegos como Tetris pueden mitigar ciberataques ejecutados por IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Oriente Próximo centra la atención internacional tras la asunción de Gadi Eisenkot como líder del gobierno en Israel, lo que ha provocado multitudinarias marchas tanto de apoyo como de rechazo en Tel Aviv mientras Benjamin Netanyahu maniobra en la oposición. En Europa, la dimisión del primer ministro belga por desacuerdos presupuestarios y el avance electoral de AfD en Alemania evidencian la fragmentación comunitaria. En el plano defensivo, Corea del Norte ha formalizado amenazas contra infraestructuras balísticas de Japón.",
+      "resumen": "Oriente Próximo atraviesa momentos de máxima volatilidad con incidentes en el estrecho de Ormuz, donde tres petroleros han sufrido incendios tras colisionar con minas marinas. En Israel, la transición política hacia el liderazgo de Gadi Eisenkot se produce en medio de tensiones con Benjamín Netanyahu y una grave crisis humanitaria agravada por el frío en la Franja de Gaza. En el plano europeo, Serbia ha declarado luto nacional tras una explosión en una fábrica en Barić que ha dejado al menos 13 fallecidos, Francia reconfigura sus equilibrios electorales ante el auge de David Lisnard y la alianza de los ecologistas con Mélenchon, y Ucrania ha neutralizado 80 de 105 drones lanzados en una nueva oleada rusa.",
       "puntos_clave": [
-        "La llegada de Gadi Eisenkot al Ejecutivo israelí fractura la calle en Tel Aviv en medio de la grave crisis humanitaria en Gaza.",
-        "Crisis institucional en Bélgica tras dimitir su primer ministro por la incapacidad de consensuar las cuentas públicas.",
-        "Corea del Norte señala formalmente las instalaciones de misiles en territorio japonés como potenciales objetivos militares.",
-        "Canadá e India alcanzan un acuerdo comercial estratégico que restablece sus lazos diplomáticos tras meses de fricciones."
+        "Ataques con minas a tres petroleros en el estrecho de Ormuz disparan la alerta geopolítica.",
+        "Serbia decreta luto nacional tras una mortífera explosión industrial con al menos 13 muertos.",
+        "La política francesa asiste a la irrupción del ultraliberal David Lisnard y al repliegue ecologista hacia Mélenchon.",
+        "Defensa antiaérea ucraniana intercepta 80 de 105 drones en un masivo ataque de Rusia."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La viabilidad del retorno financiero en el ecosistema de la inteligencia artificial entra en fase de escrutinio. Informes de mercado apuntan a una desaceleración en el ritmo de ingresos de OpenAI, al tiempo que analistas advierten de la fragilidad del gasto en infraestructura. El sector enfoca ahora sus inversiones en la sostenibilidad energética, destacando la captación de 320 millones de dólares para refrigeración avanzada de centros de datos.",
+      "resumen": "La seguridad de las rutas marítimas y el suministro de hidrocarburos vuelven al centro de la economía mundial tras los incidentes con minas en el estrecho de Ormuz, un paso estratégico para el crudo global. En el ámbito del comercio bilateral, Canadá e India han alcanzado un acuerdo para recortar o eliminar la mayor parte de sus aranceles bilaterales, distendiendo sus relaciones económicas. Por otro lado, en el sector corporativo tecnológico se analiza la sostenibilidad financiera de las empresas líderes de IA ante la necesidad de sostener enormes inversiones de capital y los primeros signos de enfriamiento en el ritmo de ingresos.",
       "puntos_clave": [
-        "Analistas de Wall Street y Bloomberg cuestionan la sostenibilidad a corto plazo de las astronómicas valoraciones vinculadas a la IA.",
-        "OpenAI experimenta una ralentización notable en su tasa de crecimiento de ingresos operativos.",
-        "Empresas de infraestructura energética y refrigeración para centros de computación cierran rondas de financiación récord frente a las restricciones de red."
+        "Riesgo de interrupción en el suministro energético global tras el minado en el estrecho de Ormuz.",
+        "Canadá e India acuerdan una reducción drástica de aranceles bilaterales.",
+        "Presión sobre los modelos de negocio del sector IA por los costes de infraestructura y ralentización de ventas."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Las emergencias humanitarias y los sucesos de protección civil han dominado la crónica social. La llegada del invierno recrudece la mortalidad infantil y de ancianos en la Franja de Gaza debido a la falta de cobijo y suministros médicos. En Europa del Este, una potente explosión en Serbia ha forzado la evacuación y asistencia urgente de decenas de familias, mientras que en Latinoamérica, Colombia concluye su periodo de transición para la prohibición definitiva de la tauromaquia.",
+      "resumen": "Las inclemencias climáticas agravan dramáticamente la emergencia humanitaria en Gaza, donde la falta de refugio y las bajas temperaturas invernales están provocando fallecimientos por hipotermia entre lactantes y ancianos. En Estados Unidos, la sociedad civil se ha movilizado en homenajes multitudinarios en memoria del chef asesinado Liang Jie Cai con llamamientos a la concordia comunitaria. En el ámbito cultural, el mundo de la televisión despide al actor estadounidense Lee Majors, fallecido a los 87 años.",
       "puntos_clave": [
-        "El descenso térmico invernal eleva dramáticamente las muertes por hipotermia y desnutrición en la población desplazada en Gaza.",
-        "Una fuerte detonación accidental en Serbia destruye viviendas y obliga a desplegar operativos de rescate y realojo.",
-        "Colombia encara la fase final del cese total de la actividad taurina dentro del marco legal de bienestar animal."
+        "El rigor del invierno en Gaza causa muertes por congelación entre la población más vulnerable.",
+        "Movilizaciones en ciudades de Estados Unidos en homenaje al chef asesinado Liang Jie Cai.",
+        "Fallecimiento a los 87 años del veterano actor de televisión Lee Majors."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La conversación digital en X y Reddit se ha polarizado en torno a los recientes hitos matemáticos de la IA y su impacto potencial en el descifrado criptográfico que sustenta la banca global. Al mismo tiempo, figuras del sector tecnológico debaten intensamente sobre el consumo real de agua y energía de los centros de procesamiento de datos frente a las declaraciones voluntarias de las grandes corporaciones.",
+      "resumen": "En plataformas como X y Reddit, el debate tecnológico se ha centrado en la proliferación de contenidos generados por inteligencia artificial sin valor añadido ('AI slop') y el impacto estético de las producciones audiovisuales sintéticas. Paralelamente, figuras prominentes del sector como Yann LeCun y Emad Mostaque han protagonizado discusiones sobre la seguridad computacional, la fiabilidad de las infraestructuras de microchips y la responsabilidad de los grandes laboratorios tecnológicos en la gobernanza algorítmica y su huella en los recursos básicos.",
       "puntos_clave": [
-        "Preocupación en comunidades de desarrolladores por las capacidades de razonamiento matemático de la IA aplicadas a la ruptura de algoritmos de cifrado.",
-        "Debate encendido sobre el balance hídrico y eléctrico de los grandes servidores tras revelaciones sobre el impacto ambiental de los clústeres de entrenamiento."
+        "Debate generalizado sobre la degradación de contenidos digitales y la saturación de creaciones por IA en internet.",
+        "Intercambio técnico en redes sobre ciberseguridad, resiliencia de infraestructuras críticas y límites computacionales de los modelos de vanguardia."
       ]
     }
   ]
