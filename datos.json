@@ -1,61 +1,63 @@
 {
-  "fecha_actualizacion": "13/12/2026 16:53",
-  "titular_semana": "Tensión en las rutas energéticas de Ormuz e intensa reorganización política e industrial marcan la agenda internacional",
+  "fecha_actualizacion": "14/12/2026 01:00",
+  "titular_semana": "El relevo político en Israel y el inicio del traspaso de poderes en España marcan una semana de reconfiguración diplomática e institucional",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La escena política española afronta presiones cruzadas tras la petición del Partido Popular a Pedro Sánchez para articular un equipo de traspaso de poderes, mientras debate el marco normativo europeo de retornos ante las exigencias migratorias de Vox. En el ámbito territorial e institucional, Cataluña asiste a una nueva etapa con el Govern socialista frente al regreso de Carles Puigdemont, al tiempo que se sigue con preocupación el estado de salud del expresidente Pasqual Maragall, reportado en estado grave. En el plano de la seguridad, las fuerzas policiales advierten de una reactivación sin precedentes del narcotráfico gallego, mientras que en la esfera exterior Israel ha devuelto a su embajadora a Madrid, rebajando años de tensión diplomática.",
+      "resumen": "La política nacional entra en una fase de transición institucional con la convocatoria entre Pedro Sánchez y Alberto Núñez Feijóo en el Palacio de la Moncloa para coordinar el traspaso de poderes. En el plano social y judicial, la presión migratoria centra el debate partidista tras explorar el PP vías legales vinculadas a la normativa europea de retorno, mientras que las fuerzas de seguridad alertan de un repunte histórico en el narcotráfico en Galicia. La semana también ha estado marcada por el luto tras el fallecimiento a los 85 años de Pasqual Maragall, histórico alcalde olímpico de Barcelona y expresidente de la Generalitat.",
       "puntos_clave": [
-        "Feijóo insta a Sánchez a designar un equipo negociador para el traspaso de poderes.",
-        "Israel restituye a su embajadora en España tras una prolongada crisis diplomática.",
-        "Preocupación por el estado de salud grave del expresidente de la Generalitat Pasqual Maragall.",
-        "Alerta policial por la alta operatividad y repunte de las redes del narco en Galicia."
+        "Sánchez y Feijóo inician formalmente el traspaso de poderes en Moncloa en un clima de alta tensión política.",
+        "Fallece a los 85 años Pasqual Maragall, figura clave de la transformación de Barcelona y expresidente de Cataluña.",
+        "Alerta policial en Galicia ante la reactivación y descontrol de las redes tradicionales del narcotráfico.",
+        "Álex Grijelmo toma posesión de su plaza en la Real Academia Española conectando retórica y periodismo."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria de la inteligencia artificial concentra importantes hitos técnicos y regulatorios. OpenAI ha presentado GPT-6.3 Astra con capacidad multimodal nativa de audio y vídeo, en un contexto en el que se reporta una desaceleración en el crecimiento de sus ingresos y escrutinio sobre el consumo energético y de agua de sus infraestructuras. Por su parte, la revista Time ha designado a Dario Amodei, director ejecutivo de Anthropic, como Persona del Año 2026. En paralelo, Anthropic ha limitado las capacidades criptográficas de Claude, mientras antiguos empleados de seguridad de ambas entidades solicitan a los legisladores controles más estrictos.",
+      "resumen": "La industria de la IA avanza en capacidades multimodales nativas con la presentación de GPT-6.3 Astra por parte de OpenAI, capaz de procesar vídeo y audio en tiempo real sin conversiones intermedias. Paralelamente, la presión regulatoria y ética se intensifica: exempleados de Anthropic y OpenAI han acudido al Congreso estadounidense para solicitar límites vinculantes, coincidiendo con la designación de Dario Amodei como Persona del Año por Time Magazine. En el ámbito de la verificación, Google ha actualizado SynthID para rastrear metadatos del estándar C2PA en contenidos sintéticos.",
       "puntos_clave": [
-        "Dario Amodei es elegido Persona del Año 2026 por la revista Time.",
-        "OpenAI presenta GPT-6.3 Astra con procesamiento nativo audiovisual en medio de debates sobre consumo y desaceleración de ingresos.",
-        "Anthropic restringe funciones criptográficas en Claude por motivos de seguridad.",
-        "Investigadores demuestran que mecánicas de videojuegos como Tetris pueden mitigar ciberataques ejecutados por IA."
+        "OpenAI presenta GPT-6.3 Astra con procesamiento nativo simultáneo de vídeo y sonido.",
+        "Exmiembros de seguridad de OpenAI y Anthropic piden a los legisladores frenar la carrera de modelos avanzados.",
+        "Dario Amodei, consejero delegado de Anthropic, es elegido Persona del Año 2026 por la revista Time.",
+        "Investigadores descubren que algoritmos recreativos como Tetris pueden mitigar ciberataques orquestados por IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Oriente Próximo atraviesa momentos de máxima volatilidad con incidentes en el estrecho de Ormuz, donde tres petroleros han sufrido incendios tras colisionar con minas marinas. En Israel, la transición política hacia el liderazgo de Gadi Eisenkot se produce en medio de tensiones con Benjamín Netanyahu y una grave crisis humanitaria agravada por el frío en la Franja de Gaza. En el plano europeo, Serbia ha declarado luto nacional tras una explosión en una fábrica en Barić que ha dejado al menos 13 fallecidos, Francia reconfigura sus equilibrios electorales ante el auge de David Lisnard y la alianza de los ecologistas con Mélenchon, y Ucrania ha neutralizado 80 de 105 drones lanzados en una nueva oleada rusa.",
+      "resumen": "Oriente Próximo experimenta un viraje estratégico con el nuevo Gobierno israelí encabezado por Gadi Eisenkot, quien prepara una cumbre con Donald Trump y ha acordado restituir al embajador de Israel en Madrid como parte de un acercamiento a Europa, mientras Benjamin Netanyahu articula una dura oposición. En Estados Unidos, el Partido Republicano consolida su control legislativo tras adjudicarse los últimos escaños pendientes de la Cámara de Representantes en Luisiana. En el plano multilateral, arranca la cumbre del G20 en Miami con la llegada de Xi Jinping, aunque las divergencias geopolíticas auguran dificultades para emitir una declaración conjunta.",
       "puntos_clave": [
-        "Ataques con minas a tres petroleros en el estrecho de Ormuz disparan la alerta geopolítica.",
-        "Serbia decreta luto nacional tras una mortífera explosión industrial con al menos 13 muertos.",
-        "La política francesa asiste a la irrupción del ultraliberal David Lisnard y al repliegue ecologista hacia Mélenchon.",
-        "Defensa antiaérea ucraniana intercepta 80 de 105 drones en un masivo ataque de Rusia."
+        "Israel normaliza lazos diplomáticos con España y anuncia el regreso de su embajador a Madrid.",
+        "Gadi Eisenkot asume el liderazgo en Israel y programa una reunión bilateral con Donald Trump en Washington.",
+        "El Partido Republicano se asegura la mayoría absoluta definitiva en la Cámara Baja estadounidense tras las elecciones en Luisiana.",
+        "Apertura del G20 en Miami con escasas expectativas de consenso entre los bloques de Washington y Pekín."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La seguridad de las rutas marítimas y el suministro de hidrocarburos vuelven al centro de la economía mundial tras los incidentes con minas en el estrecho de Ormuz, un paso estratégico para el crudo global. En el ámbito del comercio bilateral, Canadá e India han alcanzado un acuerdo para recortar o eliminar la mayor parte de sus aranceles bilaterales, distendiendo sus relaciones económicas. Por otro lado, en el sector corporativo tecnológico se analiza la sostenibilidad financiera de las empresas líderes de IA ante la necesidad de sostener enormes inversiones de capital y los primeros signos de enfriamiento en el ritmo de ingresos.",
+      "resumen": "En materia comercial internacional, Canadá e India han alcanzado un principio de acuerdo para recortar y suprimir la mayoría de sus aranceles bilaterales, revitalizando los flujos comerciales entre ambos países tras años de fricciones. En los mercados energéticos, el Pentágono ha desmentido incidentes con minas en petroleros que navegan por el estrecho de Ormuz, disipando temporalmente la volatilidad sobre el precio del crudo. Paralelamente, los mercados tecnológicos siguen concentrando el capital inversor en torno a fabricantes de chips e infraestructura de datos para centros de computación.",
       "puntos_clave": [
-        "Riesgo de interrupción en el suministro energético global tras el minado en el estrecho de Ormuz.",
-        "Canadá e India acuerdan una reducción drástica de aranceles bilaterales.",
-        "Presión sobre los modelos de negocio del sector IA por los costes de infraestructura y ralentización de ventas."
+        "Canadá e India anuncian la eliminación progresiva de la mayoría de sus barreras arancelarias bilaterales.",
+        "EE.UU. descarta daños por minas en petroleros en Ormuz, rebajando la tensión en las rutas de crudo.",
+        "Los analistas sitúan las inversiones en capacidad computacional y semiconductores como motor bursátil prioritario."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Las inclemencias climáticas agravan dramáticamente la emergencia humanitaria en Gaza, donde la falta de refugio y las bajas temperaturas invernales están provocando fallecimientos por hipotermia entre lactantes y ancianos. En Estados Unidos, la sociedad civil se ha movilizado en homenajes multitudinarios en memoria del chef asesinado Liang Jie Cai con llamamientos a la concordia comunitaria. En el ámbito cultural, el mundo de la televisión despide al actor estadounidense Lee Majors, fallecido a los 87 años.",
+      "resumen": "Una potente explosión de origen no esclarecido en Serbia ha causado al menos 14 víctimas mortales y miles de desplazados, movilizando a los equipos de emergencia europeos. En el ámbito eclesiástico, el papa León XIV ha hecho públicos los primeros siete cardenales de su pontificado, perfilando la línea sucesoria y doctrinal de la Iglesia católica. En el sector cultural, el actor estadounidense Lee Majors, icónica figura de la televisión de los años setenta y ochenta por series como 'El hombre de los seis millones de dólares', ha fallecido a los 87 años.",
       "puntos_clave": [
-        "El rigor del invierno en Gaza causa muertes por congelación entre la población más vulnerable.",
-        "Movilizaciones en ciudades de Estados Unidos en homenaje al chef asesinado Liang Jie Cai.",
-        "Fallecimiento a los 87 años del veterano actor de televisión Lee Majors."
+        "Al menos 14 muertos y miles de evacuados tras una explosión masiva de causa desconocida en Serbia.",
+        "El papa León XIV nombra a los primeros siete cardenales de su pontificado.",
+        "Fallece a los 87 años el actor estadounidense Lee Majors.",
+        "Crecen las críticas técnicas sobre la falta de transparencia en el consumo energético e hídrico de la IA."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "En plataformas como X y Reddit, el debate tecnológico se ha centrado en la proliferación de contenidos generados por inteligencia artificial sin valor añadido ('AI slop') y el impacto estético de las producciones audiovisuales sintéticas. Paralelamente, figuras prominentes del sector como Yann LeCun y Emad Mostaque han protagonizado discusiones sobre la seguridad computacional, la fiabilidad de las infraestructuras de microchips y la responsabilidad de los grandes laboratorios tecnológicos en la gobernanza algorítmica y su huella en los recursos básicos.",
+      "resumen": "La conversación pública en X y Reddit se polariza en torno a la saturación de contenidos artificiales de baja calidad frente al encanto de las creaciones independientes, tras viralizarse diversas parodias y productos generados por IA. Asimismo, la comunidad tecnológica debate de forma intensa sobre la necesidad de ralentizar el despliegue de modelos fundacionales ante los riesgos de ciberseguridad, mientras que en el terreno del entretenimiento digital destaca la repercusión de la nueva actualización de Battlefield 6 (Temporada 5: Frozen Aces).",
       "puntos_clave": [
-        "Debate generalizado sobre la degradación de contenidos digitales y la saturación de creaciones por IA en internet.",
-        "Intercambio técnico en redes sobre ciberseguridad, resiliencia de infraestructuras críticas y límites computacionales de los modelos de vanguardia."
+        "Críticas en redes al exceso de contenido audiovisual generado por IA y su impacto en la calidad cultural.",
+        "Exigencia mayoritaria entre usuarios de modelos avanzados de priorizar salvaguardas antes de nuevos despliegues.",
+        "Tendencia global del lanzamiento invernal y parche competitivo del videojuego Battlefield 6."
       ]
     }
   ]
