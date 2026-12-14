@@ -1,59 +1,63 @@
 {
-  "fecha_actualizacion": "14/12/2026 10:13",
-  "titular_semana": "El relevo político en Israel activa la investigación del 7 de octubre mientras España encara una compleja transición y la cumbre del G20 reúne a los líderes globales",
+  "fecha_actualizacion": "14/12/2026 17:22",
+  "titular_semana": "Israel investigará los fallos del 7 de octubre mientras Trump reúne al G20 en Miami y la inestabilidad sacude a Europa",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La escena política española afronta un momento de alta tensión marcado por la reunión entre Pedro Sánchez y Alberto Núñez Feijóo para el traspaso de poderes en La Moncloa, mientras el PSOE debate internamente el calendario de sucesión. En el ámbito territorial y judicial, la aplicación de la ley de amnistía encalla en los casos de nueve activistas tras completarse el proceso a la cúpula del 'procés', coincidiendo con el regreso de Carles Puigdemont. En el plano social e institucional, destaca el duelo oficial por el fallecimiento del expresidente catalán Pasqual Maragall, la prolongación de la huelga educativa en Madrid y el ingreso de Álex Grijelmo en la RAE.",
+      "resumen": "La confrontación política entre Pedro Sánchez y Alberto Núñez Feijóo continúa sin acuerdos mientras en el PSOE se debaten los ritmos de relevos internos. En el ámbito judicial, la Guardia Civil ha detenido a dos ex altos cargos del Gobierno aragonés por presuntas comisiones ilegales en licencias eólicas. Además, el país asiste al luto por la muerte del histórico presidente catalán Pasqual Maragall y del periodista Javier González Ferrari.",
       "puntos_clave": [
-        "Reunión de traspaso de poderes entre Sánchez y Feijóo en Moncloa en un clima de confrontación política",
-        "El retorno de Puigdemont marca la recta final de la amnistía política, con flecos judiciales aún pendientes",
-        "Luto oficial en Cataluña por la muerte del histórico dirigente socialista Pasqual Maragall"
+        "Reunión sin avances entre Sánchez y Feijóo en un clima de alta tensión parlamentaria.",
+        "Detenidos dos exresponsables del Gobierno de Aragón por presuntas mordidas a favor de la promotora Forestalia.",
+        "Cataluña despide al expresidente Pasqual Maragall con un funeral de Estado.",
+        "Bruselas aplaza a propuesta de España el debate sobre las sanciones al entorno del régimen venezolano."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El ecosistema de la inteligencia artificial acelera sus avances técnicos mientras se intensifica el escrutinio sobre su seguridad y sostenibilidad. OpenAI ha anunciado GPT-6.3 Astra, dotado de comprensión nativa de audio y vídeo, al tiempo que afronta cuestionamientos por el balance real del consumo energético e hídrico de sus centros de datos. En el ámbito corporativo y regulatorio, antiguos directivos de seguridad de OpenAI y Anthropic han acudido al Congreso estadounidense para exigir controles más estrictos, en una semana en la que Dario Amodei ha sido designado Persona del Año y Google ha implementado la verificación C2PA en su herramienta SynthID Detector.",
+      "resumen": "La industria avanza hacia sistemas de ejecución autónoma mientras se intensifica el escrutinio de seguridad. Google redefine Gemini con capacidades de agente para competir de manera directa en tareas avanzadas, al tiempo que Anthropic restringe el uso de Claude en criptografía por precaución cibernética. Paralelamente, resurgen las tensiones judiciales sobre derechos de autor por el entrenamiento indiscriminado de modelos.",
       "puntos_clave": [
-        "OpenAI presenta GPT-6.3 Astra con capacidades multimodales nativas en audio y vídeo",
-        "Exresponsables de seguridad de OpenAI y Anthropic piden a los legisladores frenar la falta de límites del sector",
-        "Estudios técnicos demuestran la viabilidad de entorpecer ciberataques autónomos de IA mediante entornos de juego"
+        "Google evoluciona Gemini hacia el paradigma de agentes autónomos.",
+        "Anthropic limita las capacidades de descifrado de su modelo ante los riesgos potenciales de seguridad.",
+        "Meta afronta revelaciones sobre un plan masivo de escaneo no autorizado de libros para alimentar sus algoritmos.",
+        "Cuestionada la transparencia sobre el consumo hídrico y eléctrico real de los centros de cálculo de IA."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "El nuevo Ejecutivo israelí liderado por Gadi Eisenkot ha aprobado la creación de una comisión estatal para investigar los fallos de seguridad en el ataque del 7 de octubre de 2023, iniciativa bloqueada durante el mandato de Benjamin Netanyahu. Paralelamente, los prolegómenos de la cumbre del G20 en Florida centran la diplomacia internacional: los líderes de la Unión Europea y el canciller alemán Friedrich Merz han mantenido contactos de alto nivel con el presidente chino Xi Jinping para abordar el papel de Pekín en la invasión rusa de Ucrania, en medio de tensiones por la posible participación de Vladímir Putin en el foro.",
+      "resumen": "En Oriente Próximo, el nuevo Ejecutivo israelí liderado por Gadi Eisenkot ha autorizado formalmente la comisión de investigación sobre los fallos de seguridad del 7 de octubre. En el plano multilateral, Donald Trump encabeza la cumbre del G20 en Florida dejando fuera a Ucrania, mientras Rusia plantea una tregua temporal por las fiestas navideñas y el Gobierno francés supera in extremis cuatro mociones de censura consecutivas.",
       "puntos_clave": [
-        "Israel autoriza una investigación independiente sobre los ataques de Hamás tras el cambio de Gobierno",
-        "Contactos diplomáticos al máximo nivel entre la UE, Alemania y China en vísperas del G20 en Florida",
-        "La victoria de AfD en Sajonia-Anhalt y la inestabilidad en Serbia elevan la inquietud institucional en Europa"
+        "El gabinete israelí desbloquea la investigación oficial del ataque de Hamás que frenó Netanyahu.",
+        "Donald Trump utiliza la cumbre del G20 en Miami para proyectar su agenda exterior al margen de Kiev.",
+        "Moscú anuncia un cese del fuego limitado en Ucrania para Navidad y Año Nuevo.",
+        "El primer ministro francés supera cuatro mociones de censura por el trámite presupuestario en la Asamblea."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La agenda económica internacional se encuentra condicionada por los debates sobre la asignación de capital en infraestructuras tecnológicas, el suministro de semiconductores y el coste energético asociado a la computación avanzada. Al mismo tiempo, las principales corporaciones de Silicon Valley han comenzado a destinar fondos corporativos —como un paquete conjunto de 200 millones de dólares para vivienda asequible en el área de San Francisco— en un intento por mitigar el impacto socioeconómico y de presión de precios que su actividad genera en el tejido urbano local.",
+      "resumen": "La competencia geoestratégica por las materias primas críticas marca las agendas comerciales, con India liderando alianzas para reducir la dependencia de China en el suministro de tierras raras. En Europa, las sanciones de la Unión Europea se amplían contra infraestructuras iraníes por ciberataques, mientras la estabilidad fiscal francesa se mantiene bajo estrecha vigilancia de los mercados tras el tortuoso trámite de sus cuentas públicas.",
       "puntos_clave": [
-        "Evaluación de riesgos bursátiles y capacidad de negocio a largo plazo en firmas punteras de hardware e IA",
-        "Fondos de impacto urbano por parte de tecnológicas para contener la crisis de vivienda en sus sedes centrales",
-        "Debate en la UE sobre el levantamiento selectivo de sanciones comerciales e institucionales en Latinoamérica"
+        "India impulsa un bloque alternativo para contrarrestar el control casi total de Pekín sobre las tierras raras.",
+        "La Unión Europea aprueba sanciones económicas a entidades iraníes por ataques a redes de distribución comercial.",
+        "El sector industrial y armamentístico serbio queda bajo lupa tras varias explosiones en plantas de producción."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La semana ha dejado graves siniestros naturales e industriales en Asia. Un seísmo en el noroeste de China se ha cobrado la vida de al menos 61 personas, dificultando las labores de salvamento debido a temperaturas bajo cero extremas. En la India, los equipos de emergencia continúan las operaciones de rescate tras quedar atrapadas decenas de personas en una explotación de carbón. En el plano humanitario global, informes de monitoreo sitúan a Nigeria como el segundo país con mayor mortandad por conflictos en el mundo durante el último ejercicio, únicamente por detrás de Ucrania.",
+      "resumen": "Diversas catástrofes naturales y siniestros laborales han dejado un grave balance de víctimas mortales. Un seísmo en el oeste de China ha causado decenas de muertos bajo condiciones de frío extremo que dificultan el rescate, mientras en la India se busca a contrarreloj a trabajadores atrapados por el derrumbe de una mina. Al mismo tiempo, informes internacionales alertan del recrudecimiento de la violencia letal en países como Nigeria y Colombia.",
       "puntos_clave": [
-        "Un terremoto deja decenas de víctimas mortales y graves daños materiales en el noroeste de China",
-        "Operativo de rescate urgente por el colapso de una mina de carbón con trabajadores atrapados en India",
-        "Nigeria se convierte en el segundo territorio con mayor letalidad por conflictos armados a nivel global"
+        "Al menos 62 fallecidos en China tras un fuerte terremoto en una zona montañosa.",
+        "Operativo de emergencia en la India para rescatar a decenas de personas sepultadas en un yacimiento de carbón.",
+        "Trece personas asesinadas en Colombia tras un ataque armado en el departamento del Cauca.",
+        "Un informe sitúa el conflicto interno de Nigeria como el segundo más mortífero a nivel global tras Ucrania."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "En las plataformas digitales, el mayor volumen de conversación ha estado provocado por la interrupción global de servicio en los servicios de Meta (WhatsApp, Instagram y Facebook), que afectó a millones de usuarios. Por otro lado, la proliferación de contenidos generados por inteligencia artificial —desde recreaciones históricas de baja fidelidad hasta producciones audiovisuales no oficiales de personajes de ficción— ha reabierto el debate en Reddit y X acerca de la pérdida de calidad cultural, los derechos de autor y la saturación de contenidos automatizados en los canales públicos.",
+      "resumen": "Los debates en plataformas digitales giran en torno al impacto que tienen los asistentes de código y los agentes automatizados sobre la viabilidad de comunidades técnicas como Stack Overflow. Asimismo, usuarios y especialistas discuten sobre la proliferación de contenidos sintéticos de baja calidad (el fenómeno denominado 'AI slop') y los dilemas sobre si limitar o no a la IA en investigaciones de ciberseguridad.",
       "puntos_clave": [
-        "Caída técnica generalizada en los servicios de mensajería y redes sociales del grupo Meta",
-        "Controversia en X y Reddit sobre la degradación de contenidos y seguridad ante la proliferación de IA generativa",
-        "Discusión polarizada en la comunidad hispanohablante ante los últimos movimientos judiciales en Cataluña"
+        "División en la comunidad técnica ante la decisión de limitar el uso de LLMs en criptografía defensiva.",
+        "Creciente malestar en foros por la invasión de producciones visuales y textos generados artificialmente sin control editorial.",
+        "Discusión en foros de desarrolladores sobre el declive de la interacción humana en plataformas tradicionales de programación."
       ]
     }
   ]
