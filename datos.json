@@ -1,63 +1,59 @@
 {
-  "fecha_actualizacion": "14/12/2026 01:00",
-  "titular_semana": "El relevo político en Israel y el inicio del traspaso de poderes en España marcan una semana de reconfiguración diplomática e institucional",
+  "fecha_actualizacion": "14/12/2026 10:13",
+  "titular_semana": "El relevo político en Israel activa la investigación del 7 de octubre mientras España encara una compleja transición y la cumbre del G20 reúne a los líderes globales",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La política nacional entra en una fase de transición institucional con la convocatoria entre Pedro Sánchez y Alberto Núñez Feijóo en el Palacio de la Moncloa para coordinar el traspaso de poderes. En el plano social y judicial, la presión migratoria centra el debate partidista tras explorar el PP vías legales vinculadas a la normativa europea de retorno, mientras que las fuerzas de seguridad alertan de un repunte histórico en el narcotráfico en Galicia. La semana también ha estado marcada por el luto tras el fallecimiento a los 85 años de Pasqual Maragall, histórico alcalde olímpico de Barcelona y expresidente de la Generalitat.",
+      "resumen": "La escena política española afronta un momento de alta tensión marcado por la reunión entre Pedro Sánchez y Alberto Núñez Feijóo para el traspaso de poderes en La Moncloa, mientras el PSOE debate internamente el calendario de sucesión. En el ámbito territorial y judicial, la aplicación de la ley de amnistía encalla en los casos de nueve activistas tras completarse el proceso a la cúpula del 'procés', coincidiendo con el regreso de Carles Puigdemont. En el plano social e institucional, destaca el duelo oficial por el fallecimiento del expresidente catalán Pasqual Maragall, la prolongación de la huelga educativa en Madrid y el ingreso de Álex Grijelmo en la RAE.",
       "puntos_clave": [
-        "Sánchez y Feijóo inician formalmente el traspaso de poderes en Moncloa en un clima de alta tensión política.",
-        "Fallece a los 85 años Pasqual Maragall, figura clave de la transformación de Barcelona y expresidente de Cataluña.",
-        "Alerta policial en Galicia ante la reactivación y descontrol de las redes tradicionales del narcotráfico.",
-        "Álex Grijelmo toma posesión de su plaza en la Real Academia Española conectando retórica y periodismo."
+        "Reunión de traspaso de poderes entre Sánchez y Feijóo en Moncloa en un clima de confrontación política",
+        "El retorno de Puigdemont marca la recta final de la amnistía política, con flecos judiciales aún pendientes",
+        "Luto oficial en Cataluña por la muerte del histórico dirigente socialista Pasqual Maragall"
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria de la IA avanza en capacidades multimodales nativas con la presentación de GPT-6.3 Astra por parte de OpenAI, capaz de procesar vídeo y audio en tiempo real sin conversiones intermedias. Paralelamente, la presión regulatoria y ética se intensifica: exempleados de Anthropic y OpenAI han acudido al Congreso estadounidense para solicitar límites vinculantes, coincidiendo con la designación de Dario Amodei como Persona del Año por Time Magazine. En el ámbito de la verificación, Google ha actualizado SynthID para rastrear metadatos del estándar C2PA en contenidos sintéticos.",
+      "resumen": "El ecosistema de la inteligencia artificial acelera sus avances técnicos mientras se intensifica el escrutinio sobre su seguridad y sostenibilidad. OpenAI ha anunciado GPT-6.3 Astra, dotado de comprensión nativa de audio y vídeo, al tiempo que afronta cuestionamientos por el balance real del consumo energético e hídrico de sus centros de datos. En el ámbito corporativo y regulatorio, antiguos directivos de seguridad de OpenAI y Anthropic han acudido al Congreso estadounidense para exigir controles más estrictos, en una semana en la que Dario Amodei ha sido designado Persona del Año y Google ha implementado la verificación C2PA en su herramienta SynthID Detector.",
       "puntos_clave": [
-        "OpenAI presenta GPT-6.3 Astra con procesamiento nativo simultáneo de vídeo y sonido.",
-        "Exmiembros de seguridad de OpenAI y Anthropic piden a los legisladores frenar la carrera de modelos avanzados.",
-        "Dario Amodei, consejero delegado de Anthropic, es elegido Persona del Año 2026 por la revista Time.",
-        "Investigadores descubren que algoritmos recreativos como Tetris pueden mitigar ciberataques orquestados por IA."
+        "OpenAI presenta GPT-6.3 Astra con capacidades multimodales nativas en audio y vídeo",
+        "Exresponsables de seguridad de OpenAI y Anthropic piden a los legisladores frenar la falta de límites del sector",
+        "Estudios técnicos demuestran la viabilidad de entorpecer ciberataques autónomos de IA mediante entornos de juego"
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Oriente Próximo experimenta un viraje estratégico con el nuevo Gobierno israelí encabezado por Gadi Eisenkot, quien prepara una cumbre con Donald Trump y ha acordado restituir al embajador de Israel en Madrid como parte de un acercamiento a Europa, mientras Benjamin Netanyahu articula una dura oposición. En Estados Unidos, el Partido Republicano consolida su control legislativo tras adjudicarse los últimos escaños pendientes de la Cámara de Representantes en Luisiana. En el plano multilateral, arranca la cumbre del G20 en Miami con la llegada de Xi Jinping, aunque las divergencias geopolíticas auguran dificultades para emitir una declaración conjunta.",
+      "resumen": "El nuevo Ejecutivo israelí liderado por Gadi Eisenkot ha aprobado la creación de una comisión estatal para investigar los fallos de seguridad en el ataque del 7 de octubre de 2023, iniciativa bloqueada durante el mandato de Benjamin Netanyahu. Paralelamente, los prolegómenos de la cumbre del G20 en Florida centran la diplomacia internacional: los líderes de la Unión Europea y el canciller alemán Friedrich Merz han mantenido contactos de alto nivel con el presidente chino Xi Jinping para abordar el papel de Pekín en la invasión rusa de Ucrania, en medio de tensiones por la posible participación de Vladímir Putin en el foro.",
       "puntos_clave": [
-        "Israel normaliza lazos diplomáticos con España y anuncia el regreso de su embajador a Madrid.",
-        "Gadi Eisenkot asume el liderazgo en Israel y programa una reunión bilateral con Donald Trump en Washington.",
-        "El Partido Republicano se asegura la mayoría absoluta definitiva en la Cámara Baja estadounidense tras las elecciones en Luisiana.",
-        "Apertura del G20 en Miami con escasas expectativas de consenso entre los bloques de Washington y Pekín."
+        "Israel autoriza una investigación independiente sobre los ataques de Hamás tras el cambio de Gobierno",
+        "Contactos diplomáticos al máximo nivel entre la UE, Alemania y China en vísperas del G20 en Florida",
+        "La victoria de AfD en Sajonia-Anhalt y la inestabilidad en Serbia elevan la inquietud institucional en Europa"
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "En materia comercial internacional, Canadá e India han alcanzado un principio de acuerdo para recortar y suprimir la mayoría de sus aranceles bilaterales, revitalizando los flujos comerciales entre ambos países tras años de fricciones. En los mercados energéticos, el Pentágono ha desmentido incidentes con minas en petroleros que navegan por el estrecho de Ormuz, disipando temporalmente la volatilidad sobre el precio del crudo. Paralelamente, los mercados tecnológicos siguen concentrando el capital inversor en torno a fabricantes de chips e infraestructura de datos para centros de computación.",
+      "resumen": "La agenda económica internacional se encuentra condicionada por los debates sobre la asignación de capital en infraestructuras tecnológicas, el suministro de semiconductores y el coste energético asociado a la computación avanzada. Al mismo tiempo, las principales corporaciones de Silicon Valley han comenzado a destinar fondos corporativos —como un paquete conjunto de 200 millones de dólares para vivienda asequible en el área de San Francisco— en un intento por mitigar el impacto socioeconómico y de presión de precios que su actividad genera en el tejido urbano local.",
       "puntos_clave": [
-        "Canadá e India anuncian la eliminación progresiva de la mayoría de sus barreras arancelarias bilaterales.",
-        "EE.UU. descarta daños por minas en petroleros en Ormuz, rebajando la tensión en las rutas de crudo.",
-        "Los analistas sitúan las inversiones en capacidad computacional y semiconductores como motor bursátil prioritario."
+        "Evaluación de riesgos bursátiles y capacidad de negocio a largo plazo en firmas punteras de hardware e IA",
+        "Fondos de impacto urbano por parte de tecnológicas para contener la crisis de vivienda en sus sedes centrales",
+        "Debate en la UE sobre el levantamiento selectivo de sanciones comerciales e institucionales en Latinoamérica"
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Una potente explosión de origen no esclarecido en Serbia ha causado al menos 14 víctimas mortales y miles de desplazados, movilizando a los equipos de emergencia europeos. En el ámbito eclesiástico, el papa León XIV ha hecho públicos los primeros siete cardenales de su pontificado, perfilando la línea sucesoria y doctrinal de la Iglesia católica. En el sector cultural, el actor estadounidense Lee Majors, icónica figura de la televisión de los años setenta y ochenta por series como 'El hombre de los seis millones de dólares', ha fallecido a los 87 años.",
+      "resumen": "La semana ha dejado graves siniestros naturales e industriales en Asia. Un seísmo en el noroeste de China se ha cobrado la vida de al menos 61 personas, dificultando las labores de salvamento debido a temperaturas bajo cero extremas. En la India, los equipos de emergencia continúan las operaciones de rescate tras quedar atrapadas decenas de personas en una explotación de carbón. En el plano humanitario global, informes de monitoreo sitúan a Nigeria como el segundo país con mayor mortandad por conflictos en el mundo durante el último ejercicio, únicamente por detrás de Ucrania.",
       "puntos_clave": [
-        "Al menos 14 muertos y miles de evacuados tras una explosión masiva de causa desconocida en Serbia.",
-        "El papa León XIV nombra a los primeros siete cardenales de su pontificado.",
-        "Fallece a los 87 años el actor estadounidense Lee Majors.",
-        "Crecen las críticas técnicas sobre la falta de transparencia en el consumo energético e hídrico de la IA."
+        "Un terremoto deja decenas de víctimas mortales y graves daños materiales en el noroeste de China",
+        "Operativo de rescate urgente por el colapso de una mina de carbón con trabajadores atrapados en India",
+        "Nigeria se convierte en el segundo territorio con mayor letalidad por conflictos armados a nivel global"
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La conversación pública en X y Reddit se polariza en torno a la saturación de contenidos artificiales de baja calidad frente al encanto de las creaciones independientes, tras viralizarse diversas parodias y productos generados por IA. Asimismo, la comunidad tecnológica debate de forma intensa sobre la necesidad de ralentizar el despliegue de modelos fundacionales ante los riesgos de ciberseguridad, mientras que en el terreno del entretenimiento digital destaca la repercusión de la nueva actualización de Battlefield 6 (Temporada 5: Frozen Aces).",
+      "resumen": "En las plataformas digitales, el mayor volumen de conversación ha estado provocado por la interrupción global de servicio en los servicios de Meta (WhatsApp, Instagram y Facebook), que afectó a millones de usuarios. Por otro lado, la proliferación de contenidos generados por inteligencia artificial —desde recreaciones históricas de baja fidelidad hasta producciones audiovisuales no oficiales de personajes de ficción— ha reabierto el debate en Reddit y X acerca de la pérdida de calidad cultural, los derechos de autor y la saturación de contenidos automatizados en los canales públicos.",
       "puntos_clave": [
-        "Críticas en redes al exceso de contenido audiovisual generado por IA y su impacto en la calidad cultural.",
-        "Exigencia mayoritaria entre usuarios de modelos avanzados de priorizar salvaguardas antes de nuevos despliegues.",
-        "Tendencia global del lanzamiento invernal y parche competitivo del videojuego Battlefield 6."
+        "Caída técnica generalizada en los servicios de mensajería y redes sociales del grupo Meta",
+        "Controversia en X y Reddit sobre la degradación de contenidos y seguridad ante la proliferación de IA generativa",
+        "Discusión polarizada en la comunidad hispanohablante ante los últimos movimientos judiciales en Cataluña"
       ]
     }
   ]
