@@ -1,63 +1,65 @@
 {
-  "fecha_actualizacion": "15/12/2026 08:30",
-  "titular_semana": "El nuevo Ejecutivo de Israel investigará el 7-O en una semana marcada por la cumbre del G20 y el salto a los agentes autónomos de IA",
+  "fecha_actualizacion": "15/12/2026 09:46",
+  "titular_semana": "La cumbre del G20 encauza acuerdos comerciales y tensiones bélicas mientras la IA acelera su impacto geopolítico y corporativo",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La escena política española ha estado marcada por el encuentro institucional entre Pedro Sánchez y Alberto Núñez Feijóo en La Moncloa en un clima de alta tensión electoral, sumado a las fricciones internas en el PSOE y las advertencias de Vox sobre futuros pactos de gobierno. En el ámbito social e institucional, Cataluña ha decretado cuatro días de luto oficial tras el fallecimiento del expresidente de la Generalitat Pasqual Maragall, mientras que en Bruselas el Gobierno español ha solicitado posponer la votación sobre sanciones a la cúpula venezolana.",
+      "resumen": "La escena política española queda marcada por el diálogo sobre el traspaso de poderes y el debate migratorio. Alberto Núñez Feijóo se ha reunido con Pedro Sánchez en La Moncloa, planteando condiciones para la gobernabilidad y acotando el concepto de 'remigración' exclusivamente a extranjeros que cometan delitos, mientras el Gobierno en funciones aprueba una subida media de las pensiones de jubilación. Paralelamente, Cataluña y el resto del país despiden al expresidente de la Generalitat Pasqual Maragall.",
       "puntos_clave": [
-        "Fallece el expresidente catalán Pasqual Maragall; la Generalitat decreta cuatro días de luto oficial.",
-        "Reunión de Sánchez y Feijóo en Moncloa en pleno distanciamiento y con presiones de Vox al PP sobre pactos.",
-        "España solicita en Bruselas aplazar la votación sobre la renovación de sanciones a dirigentes venezolanos."
+        "Encuentro en La Moncloa entre Sánchez y Feijóo marcado por las exigencias del PP para la transición institucional y las preguntas sobre posibles indultos judiciales.",
+        "Feijóo delimita la postura migratoria del PP al plantear la expulsión de delincuentes extranjeros y revisar el acceso a derechos de los irregulares.",
+        "El Gobierno en funciones da luz verde a un incremento medio de 774 euros en las pensiones contributivas de jubilación.",
+        "Actos oficiales de duelo institucional tras el fallecimiento del histórico dirigente catalán Pasqual Maragall."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La carrera de la inteligencia artificial acelera hacia el control directo del ordenador ('computer use') y los sistemas agénticos. OpenAI ha presentado Skydive, una herramienta de interacción ultrarrápida por voz para operar el sistema operativo, al tiempo que Google remodela Gemini hacia capacidades agénticas. Por su parte, Dario Amodei (CEO de Anthropic) ha sido designado Persona del Año 2026 por Time en un contexto de refuerzo de seguridad, limitando el uso de Claude en criptografía. En el plano financiero, Perplexity alcanza una valoración de 35.000 millones de dólares con el respaldo de Nvidia, mientras Apple pospone funciones clave como Siri Recap.",
+      "resumen": "El sector de la inteligencia artificial experimenta una intensa aceleración operativa acompañada de nuevos cortafuegos éticos y de seguridad. Anthropic ha decidido restringir el uso de sus modelos Claude en tareas de criptoanálisis para evitar vulnerabilidades sistémicas, al tiempo que su consejero delegado, Dario Amodei, es reconocido por la revista Time. Por su parte, OpenAI introduce Skydive para el control por voz del ordenador, Perplexity cierra una ronda de financiación de 35.000 millones de dólares con respaldo de Nvidia y Apple pospone funciones clave de Siri como Recap y Live Rewind.",
       "puntos_clave": [
-        "OpenAI presenta Skydive para el control ágil del ordenador por voz; Google prepara la respuesta agéntica de Gemini.",
-        "Dario Amodei es nombrado Persona del Año por Time; Anthropic veta el uso de Claude para vulnerar criptografía.",
-        "Perplexity cierra ronda a una valoración de 35.000 millones de dólares con el apoyo de Nvidia.",
-        "Apple demora el lanzamiento de las herramientas Siri Recap y Live Rewind."
+        "Anthropic veta el uso de Claude para descifrar criptografía ante el riesgo de comprometer la infraestructura de seguridad digital global.",
+        "OpenAI presenta Skydive, una herramienta que permite manejar ordenadores mediante voz a alta velocidad.",
+        "Perplexity alcanza una valoración de 35.000 millones de dólares tras una nueva ronda con la participación de Nvidia.",
+        "Apple retrasa el despliegue de las funciones avanzadas Siri Recap y Live Rewind en sus últimas actualizaciones de sistema.",
+        "Polémica editorial tras revelarse que Meta planeó el escaneo masivo de libros bajo el denominado 'Proyecto Vellum' para entrenar sus sistemas."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "El nuevo Gobierno de Israel ha aprobado formalmente la creación de una comisión de investigación sobre los fallos de seguridad en los ataques del 7 de octubre de 2023, iniciativa largamente bloqueada por Benjamín Netanyahu. En la esfera global, la cumbre del G20 ha estado protagonizada por la presión internacional a Vladímir Putin, quien ha negado la invasión de Ucrania y ha confirmado un alto el fuego temporal para Navidad y Año Nuevo. Paralelamente, António Guterres ha puesto fin a su mandato en la ONU alertando sobre la fragmentación bélica mundial, y Marruecos ha designado a su primera embajadora en Israel.",
+      "resumen": "La cumbre del G20 en Florida centraliza la diplomacia mundial entre negociaciones comerciales y el conflicto de Ucrania, con Donald Trump afirmando que 'hacen falta dos para bailar un tango' tras la intervención de Vladímir Putin. A pesar de los contactos y de un canje masivo de prisioneros coordinado en Bielorrusia, la ONU denuncia un incremento récord en la letalidad de los ataques rusos contra civiles. En Oriente Próximo, el nuevo Ejecutivo israelí liderado por Eisenkot revoca reformas judiciales previas y mantiene operaciones sobre posiciones de Hezbolá en Líbano.",
       "puntos_clave": [
-        "El gabinete israelí aprueba la comisión oficial sobre los ataques del 7 de octubre de 2023.",
-        "Putin afronta reproches en el G20 y anuncia una tregua temporal en Ucrania por Año Nuevo y Navidad.",
-        "António Guterres concluye su etapa al frente de la ONU advirtiendo sobre el deterioro de los conflictos globales.",
-        "Sébastien Lecornu supera mociones de censura en Francia en medio del debate presupuestario."
+        "La cumbre del G20 reúne a los principales mandatarios internacionales con notable protagonismo de Donald Trump y la ausencia de Lula da Silva en la cena de gala.",
+        "Rusia y Ucrania ejecutan un intercambio a gran escala de prisioneros con mediación bielorrusa, mientras la ONU alerta sobre el aumento de víctimas civiles en territorio ucraniano.",
+        "En Israel, el gabinete de Eisenkot anula las leyes que recortaban competencias a la Fiscalía General y efectúa bombardeos contra Hezbolá en el este de Líbano.",
+        "Venezuela decreta el indulto de más de 1.000 personas vinculadas a causas políticas, medida calificada por Washington como un paso relevante."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La transición energética y las cadenas de suministro críticas centran los movimientos macroeconómicos. India intensifica contactos y alianzas estratégicas para reducir la hegemonía de China en el procesamiento de tierras raras y avanza en negociaciones comerciales con Estados Unidos. En Europa, la industria del motor alemana redobla su reestructuración ante el avance del coche eléctrico, mientras el Banco Central Europeo avanza en la redefinición iconográfica de los futuros billetes de euro, dedicados a aves y ríos.",
+      "resumen": "El tablero comercial global se reconfigura en el marco del G20 con la firma de nuevos acuerdos bilaterales de Estados Unidos con India y Vietnam. En el terreno corporativo y de infraestructuras críticas, Oracle asegura su financiación hasta 2030 para la construcción de centros de datos de IA. Por otro lado, la logística terrestre sufre graves fricciones en las fronteras exteriores de la Unión Europea, con colas de decenas de kilómetros de transportistas turcos debido a las nuevas regulaciones comunitarias de tránsito.",
       "puntos_clave": [
-        "India forja alianzas para competir con China en el monopolio global de tierras raras.",
-        "Expectación ante un eventual avance en el acuerdo comercial entre India y Estados Unidos.",
-        "El sector automovilístico alemán afronta tensiones estructurales por la electrificación.",
-        "El BCE perfila el diseño de los nuevos billetes de euro inspirados en fauna y ríos continentales."
+        "Estados Unidos sella pactos comerciales estratégicos con India y Vietnam al margen de la cumbre del G20.",
+        "Oracle afirma contar con financiación cerrada hasta 2030 para expandir su capacidad de centros de computación para IA.",
+        "El transporte de mercancías entre Turquía y la UE colapsa con esperas de hasta cinco días y colas de 50 kilómetros en aduanas.",
+        "Reino Unido acusa formalmente a actores vinculados a Rusia de un ciberataque contra su red de distribución energética."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Varios desastres y emergencias civiles han sacudido la semana a escala internacional. Un fuerte seísmo en China ha dejado más de 60 víctimas mortales con rescates dificultados por temperaturas bajo cero, mientras que Serbia ha declarado el estado de catástrofe y solicitado asistencia a la Unión Europea tras una potente explosión. En India, los equipos de emergencia tratan de rescatar a decenas de trabajadores atrapados en una explotación minera. En el plano técnico, destacan nuevas investigaciones para disipar el calor de procesadores de IA empleando diamantes sintéticos.",
+      "resumen": "Fenómenos meteorológicos extremos y emergencias industriales han marcado la actualidad social global. Ecuador ha decretado la emergencia nacional tras meses de precipitaciones ininterrumpidas, mientras en India avanzan las complejas labores de rescate para liberar a mineros atrapados bajo tierra. En el ámbito social, el Parlamento de Ghana remite a presidencia una controvertida ley que criminaliza al colectivo LGBT y, en el plano filantrópico, Warren Buffett destina millones de dólares a sus empleados históricos.",
       "puntos_clave": [
-        "Un terremoto en China deja más de 60 muertos en condiciones meteorológicas extremas.",
-        "Serbia pide ayuda a la UE y declara la emergencia nacional tras una grave explosión.",
-        "Operativo de rescate en la India por decenas de mineros atrapados en una mina de carbón.",
-        "Kara capta 8,2 millones de dólares para refrigerar chips avanzados con diamantes de laboratorio."
+        "Ecuador decreta el estado de emergencia nacional debido a graves inundaciones y deslizamientos de tierra.",
+        "Operativo contrarreloj en India para rescatar a mineros atrapados en un pozo desde el pasado fin de semana.",
+        "Accidente industrial en Serbia: una explosión en una planta de armamento reabre las denuncias sobre almacenaje defectuoso de explosivos.",
+        "Empresas de hardware exploran el uso de diamantes de laboratorio para disipar el calor extremo en procesadores de inteligencia artificial."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La conversación digital en X y Reddit se polariza en torno a la privacidad y el impacto laboral de la IA agéntica tras el anuncio de OpenAI sobre el control automatizado de interfaces. Asimismo, genera amplia indignación la revelación del proyecto 'Vellum' de Meta para el escaneo masivo de libros como material de entrenamiento algorítmico. En el ámbito geopolítico, los usuarios muestran escepticismo ante el anuncio de tregua rusa y debaten intensamente sobre la opacidad y causas de la explosión en Serbia.",
+      "resumen": "Las redes sociales han concentrado el debate en la intersección entre ciberseguridad, criptografía y avance de la inteligencia artificial. La decisión de Anthropic de bloquear capacidades de descifrado en sus modelos desató discusiones sobre si la IA representa ya un riesgo de ruptura para los estándares de privacidad digital global. Asimismo, las publicaciones de los principales directivos tecnológicos (como Sam Altman y Yann LeCun) y las repercusiones políticas del G20 continúan copando los temas más virales en X y Reddit.",
       "puntos_clave": [
-        "Intenso debate en comunidades tecnológicas por los riesgos de seguridad y autonomía de 'Skydive'.",
-        "Rechazo en redes al presunto plan de Meta para escanear libros protegidos por derechos de autor.",
-        "Escepticismo y cruce de opiniones sobre la efectividad del alto el fuego temporal de Moscú."
+        "Debate encendido sobre el riesgo de que los modelos de lenguaje rompan los sistemas de cifrado bancario e institucional.",
+        "Reacciones encontradas en redes ante la iniciativa de OpenAI y Anthropic de donar 200 millones de dólares para vivienda asequible en San Francisco.",
+        "Discusión viral sobre los plazos y la viabilidad técnica de la mejora recursiva y autónoma de la inteligencia artificial."
       ]
     }
   ]
