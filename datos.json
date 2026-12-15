@@ -1,63 +1,63 @@
 {
-  "fecha_actualizacion": "14/12/2026 17:22",
-  "titular_semana": "Israel investigará los fallos del 7 de octubre mientras Trump reúne al G20 en Miami y la inestabilidad sacude a Europa",
+  "fecha_actualizacion": "15/12/2026 08:30",
+  "titular_semana": "El nuevo Ejecutivo de Israel investigará el 7-O en una semana marcada por la cumbre del G20 y el salto a los agentes autónomos de IA",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La confrontación política entre Pedro Sánchez y Alberto Núñez Feijóo continúa sin acuerdos mientras en el PSOE se debaten los ritmos de relevos internos. En el ámbito judicial, la Guardia Civil ha detenido a dos ex altos cargos del Gobierno aragonés por presuntas comisiones ilegales en licencias eólicas. Además, el país asiste al luto por la muerte del histórico presidente catalán Pasqual Maragall y del periodista Javier González Ferrari.",
+      "resumen": "La escena política española ha estado marcada por el encuentro institucional entre Pedro Sánchez y Alberto Núñez Feijóo en La Moncloa en un clima de alta tensión electoral, sumado a las fricciones internas en el PSOE y las advertencias de Vox sobre futuros pactos de gobierno. En el ámbito social e institucional, Cataluña ha decretado cuatro días de luto oficial tras el fallecimiento del expresidente de la Generalitat Pasqual Maragall, mientras que en Bruselas el Gobierno español ha solicitado posponer la votación sobre sanciones a la cúpula venezolana.",
       "puntos_clave": [
-        "Reunión sin avances entre Sánchez y Feijóo en un clima de alta tensión parlamentaria.",
-        "Detenidos dos exresponsables del Gobierno de Aragón por presuntas mordidas a favor de la promotora Forestalia.",
-        "Cataluña despide al expresidente Pasqual Maragall con un funeral de Estado.",
-        "Bruselas aplaza a propuesta de España el debate sobre las sanciones al entorno del régimen venezolano."
+        "Fallece el expresidente catalán Pasqual Maragall; la Generalitat decreta cuatro días de luto oficial.",
+        "Reunión de Sánchez y Feijóo en Moncloa en pleno distanciamiento y con presiones de Vox al PP sobre pactos.",
+        "España solicita en Bruselas aplazar la votación sobre la renovación de sanciones a dirigentes venezolanos."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria avanza hacia sistemas de ejecución autónoma mientras se intensifica el escrutinio de seguridad. Google redefine Gemini con capacidades de agente para competir de manera directa en tareas avanzadas, al tiempo que Anthropic restringe el uso de Claude en criptografía por precaución cibernética. Paralelamente, resurgen las tensiones judiciales sobre derechos de autor por el entrenamiento indiscriminado de modelos.",
+      "resumen": "La carrera de la inteligencia artificial acelera hacia el control directo del ordenador ('computer use') y los sistemas agénticos. OpenAI ha presentado Skydive, una herramienta de interacción ultrarrápida por voz para operar el sistema operativo, al tiempo que Google remodela Gemini hacia capacidades agénticas. Por su parte, Dario Amodei (CEO de Anthropic) ha sido designado Persona del Año 2026 por Time en un contexto de refuerzo de seguridad, limitando el uso de Claude en criptografía. En el plano financiero, Perplexity alcanza una valoración de 35.000 millones de dólares con el respaldo de Nvidia, mientras Apple pospone funciones clave como Siri Recap.",
       "puntos_clave": [
-        "Google evoluciona Gemini hacia el paradigma de agentes autónomos.",
-        "Anthropic limita las capacidades de descifrado de su modelo ante los riesgos potenciales de seguridad.",
-        "Meta afronta revelaciones sobre un plan masivo de escaneo no autorizado de libros para alimentar sus algoritmos.",
-        "Cuestionada la transparencia sobre el consumo hídrico y eléctrico real de los centros de cálculo de IA."
+        "OpenAI presenta Skydive para el control ágil del ordenador por voz; Google prepara la respuesta agéntica de Gemini.",
+        "Dario Amodei es nombrado Persona del Año por Time; Anthropic veta el uso de Claude para vulnerar criptografía.",
+        "Perplexity cierra ronda a una valoración de 35.000 millones de dólares con el apoyo de Nvidia.",
+        "Apple demora el lanzamiento de las herramientas Siri Recap y Live Rewind."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "En Oriente Próximo, el nuevo Ejecutivo israelí liderado por Gadi Eisenkot ha autorizado formalmente la comisión de investigación sobre los fallos de seguridad del 7 de octubre. En el plano multilateral, Donald Trump encabeza la cumbre del G20 en Florida dejando fuera a Ucrania, mientras Rusia plantea una tregua temporal por las fiestas navideñas y el Gobierno francés supera in extremis cuatro mociones de censura consecutivas.",
+      "resumen": "El nuevo Gobierno de Israel ha aprobado formalmente la creación de una comisión de investigación sobre los fallos de seguridad en los ataques del 7 de octubre de 2023, iniciativa largamente bloqueada por Benjamín Netanyahu. En la esfera global, la cumbre del G20 ha estado protagonizada por la presión internacional a Vladímir Putin, quien ha negado la invasión de Ucrania y ha confirmado un alto el fuego temporal para Navidad y Año Nuevo. Paralelamente, António Guterres ha puesto fin a su mandato en la ONU alertando sobre la fragmentación bélica mundial, y Marruecos ha designado a su primera embajadora en Israel.",
       "puntos_clave": [
-        "El gabinete israelí desbloquea la investigación oficial del ataque de Hamás que frenó Netanyahu.",
-        "Donald Trump utiliza la cumbre del G20 en Miami para proyectar su agenda exterior al margen de Kiev.",
-        "Moscú anuncia un cese del fuego limitado en Ucrania para Navidad y Año Nuevo.",
-        "El primer ministro francés supera cuatro mociones de censura por el trámite presupuestario en la Asamblea."
+        "El gabinete israelí aprueba la comisión oficial sobre los ataques del 7 de octubre de 2023.",
+        "Putin afronta reproches en el G20 y anuncia una tregua temporal en Ucrania por Año Nuevo y Navidad.",
+        "António Guterres concluye su etapa al frente de la ONU advirtiendo sobre el deterioro de los conflictos globales.",
+        "Sébastien Lecornu supera mociones de censura en Francia en medio del debate presupuestario."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La competencia geoestratégica por las materias primas críticas marca las agendas comerciales, con India liderando alianzas para reducir la dependencia de China en el suministro de tierras raras. En Europa, las sanciones de la Unión Europea se amplían contra infraestructuras iraníes por ciberataques, mientras la estabilidad fiscal francesa se mantiene bajo estrecha vigilancia de los mercados tras el tortuoso trámite de sus cuentas públicas.",
+      "resumen": "La transición energética y las cadenas de suministro críticas centran los movimientos macroeconómicos. India intensifica contactos y alianzas estratégicas para reducir la hegemonía de China en el procesamiento de tierras raras y avanza en negociaciones comerciales con Estados Unidos. En Europa, la industria del motor alemana redobla su reestructuración ante el avance del coche eléctrico, mientras el Banco Central Europeo avanza en la redefinición iconográfica de los futuros billetes de euro, dedicados a aves y ríos.",
       "puntos_clave": [
-        "India impulsa un bloque alternativo para contrarrestar el control casi total de Pekín sobre las tierras raras.",
-        "La Unión Europea aprueba sanciones económicas a entidades iraníes por ataques a redes de distribución comercial.",
-        "El sector industrial y armamentístico serbio queda bajo lupa tras varias explosiones en plantas de producción."
+        "India forja alianzas para competir con China en el monopolio global de tierras raras.",
+        "Expectación ante un eventual avance en el acuerdo comercial entre India y Estados Unidos.",
+        "El sector automovilístico alemán afronta tensiones estructurales por la electrificación.",
+        "El BCE perfila el diseño de los nuevos billetes de euro inspirados en fauna y ríos continentales."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "Diversas catástrofes naturales y siniestros laborales han dejado un grave balance de víctimas mortales. Un seísmo en el oeste de China ha causado decenas de muertos bajo condiciones de frío extremo que dificultan el rescate, mientras en la India se busca a contrarreloj a trabajadores atrapados por el derrumbe de una mina. Al mismo tiempo, informes internacionales alertan del recrudecimiento de la violencia letal en países como Nigeria y Colombia.",
+      "resumen": "Varios desastres y emergencias civiles han sacudido la semana a escala internacional. Un fuerte seísmo en China ha dejado más de 60 víctimas mortales con rescates dificultados por temperaturas bajo cero, mientras que Serbia ha declarado el estado de catástrofe y solicitado asistencia a la Unión Europea tras una potente explosión. En India, los equipos de emergencia tratan de rescatar a decenas de trabajadores atrapados en una explotación minera. En el plano técnico, destacan nuevas investigaciones para disipar el calor de procesadores de IA empleando diamantes sintéticos.",
       "puntos_clave": [
-        "Al menos 62 fallecidos en China tras un fuerte terremoto en una zona montañosa.",
-        "Operativo de emergencia en la India para rescatar a decenas de personas sepultadas en un yacimiento de carbón.",
-        "Trece personas asesinadas en Colombia tras un ataque armado en el departamento del Cauca.",
-        "Un informe sitúa el conflicto interno de Nigeria como el segundo más mortífero a nivel global tras Ucrania."
+        "Un terremoto en China deja más de 60 muertos en condiciones meteorológicas extremas.",
+        "Serbia pide ayuda a la UE y declara la emergencia nacional tras una grave explosión.",
+        "Operativo de rescate en la India por decenas de mineros atrapados en una mina de carbón.",
+        "Kara capta 8,2 millones de dólares para refrigerar chips avanzados con diamantes de laboratorio."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Los debates en plataformas digitales giran en torno al impacto que tienen los asistentes de código y los agentes automatizados sobre la viabilidad de comunidades técnicas como Stack Overflow. Asimismo, usuarios y especialistas discuten sobre la proliferación de contenidos sintéticos de baja calidad (el fenómeno denominado 'AI slop') y los dilemas sobre si limitar o no a la IA en investigaciones de ciberseguridad.",
+      "resumen": "La conversación digital en X y Reddit se polariza en torno a la privacidad y el impacto laboral de la IA agéntica tras el anuncio de OpenAI sobre el control automatizado de interfaces. Asimismo, genera amplia indignación la revelación del proyecto 'Vellum' de Meta para el escaneo masivo de libros como material de entrenamiento algorítmico. En el ámbito geopolítico, los usuarios muestran escepticismo ante el anuncio de tregua rusa y debaten intensamente sobre la opacidad y causas de la explosión en Serbia.",
       "puntos_clave": [
-        "División en la comunidad técnica ante la decisión de limitar el uso de LLMs en criptografía defensiva.",
-        "Creciente malestar en foros por la invasión de producciones visuales y textos generados artificialmente sin control editorial.",
-        "Discusión en foros de desarrolladores sobre el declive de la interacción humana en plataformas tradicionales de programación."
+        "Intenso debate en comunidades tecnológicas por los riesgos de seguridad y autonomía de 'Skydive'.",
+        "Rechazo en redes al presunto plan de Meta para escanear libros protegidos por derechos de autor.",
+        "Escepticismo y cruce de opiniones sobre la efectividad del alto el fuego temporal de Moscú."
       ]
     }
   ]
