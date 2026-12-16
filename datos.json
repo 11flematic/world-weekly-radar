@@ -1,59 +1,67 @@
 {
-  "fecha_actualizacion": "15/12/2026 17:10",
-  "titular_semana": "Rusia y Ucrania ejecutan el mayor canje de prisioneros de la guerra en una semana marcada por la condena a Fernández Díaz y la alerta criptográfica en la IA",
+  "fecha_actualizacion": "16/12/2026 00:50",
+  "titular_semana": "Rusia y Ucrania ejecutan el mayor canje de prisioneros de la guerra mientras la IA sacude la seguridad y la política europea",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La Audiencia Nacional ha condenado a 12 años de prisión al exministro del Interior Jorge Fernández Díaz por su implicación en la 'operación Kitchen'. En el plano político, el término «remigración» planteado por la derecha radical ha generado un choque directo entre el Gobierno y el PP, mientras se confirma la subida del 3,5% en las pensiones para 2027 y Adif normaliza el tráfico de alta velocidad en la línea Madrid-Sevilla tras el accidente de Urda.",
+      "resumen": "La escena política nacional está marcada por la condena a doce años de prisión impuesta por la Audiencia Nacional al exministro de Interior Jorge Fernández Díaz por la 'Operación Kitchen', un fallo acatado por el Partido Popular y aprovechado por el Gobierno para exigir responsabilidades a la dirección de Alberto Núñez Feijóo. En el plano institucional, Cataluña rinde homenaje póstumo al expresidente Pasqual Maragall con la apertura de su capilla ardiente en el Palau de la Generalitat, mientras el Ejecutivo central aprueba la actualización de las pensiones de cara al próximo ejercicio presupuestario.",
       "puntos_clave": [
-        "Condena de 12 años de cárcel a Jorge Fernández Díaz por espionaje parapolicial en el caso Kitchen.",
-        "Debate entre los partidos sobre las políticas migratorias a raíz de la propuesta de «remigración» de Vox.",
-        "Aprobación de la revalorización de las pensiones del 3,5% de cara a 2027 y reapertura de la línea AVE Madrid-Sevilla."
+        "Condena de 12 años de prisión al exministro Jorge Fernández Díaz por el caso Kitchen.",
+        "Apertura de la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat.",
+        "Aprobación gubernamental de la revalorización de casi 13 millones de pensiones y prestaciones.",
+        "Advertencia del Gobierno venezolano a la dirección del PP sobre la estabilidad de las inversiones empresariales españolas."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La seguridad y el avance de los sistemas de frontera concentran la atención del sector: Anthropic ha restringido las capacidades de Claude para evitar brechas en criptografía, coincidiendo con la designación de su consejero delegado, Dario Amodei, como Persona del Año de Time. Al mismo tiempo, OpenAI ha anunciado Skydive para la interacción directa con el ordenador, mientras que la autoridad de competencia británica ha obligado a WhatsApp a admitir agentes de IA externos y Nvidia ha detenido cautelarmente el suministro de chips avanzados a China.",
+      "resumen": "El sector tecnológico afronta un punto de inflexión operativo y ético tras declarar Anthropic que la IA ha alcanzado un umbral de evolución que desborda la capacidad de seguimiento humano. La compañía, cuyo consejero delegado Dario Amodei ha sido designado Personaje del Año por Time tras la presentación de sus modelos Claude Fable y Mythos 5.2, ha restringido el acceso del sistema a tareas criptográficas avanzadas por motivos de seguridad digital. En paralelo, Allstate ha confirmado la atribución de un grave colapso técnico reciente a ciberataques automatizados con IA, mientras The New York Times sella una alianza de licencias de contenidos con Google.",
       "puntos_clave": [
-        "Anthropic bloquea usos criptográficos en Claude por los riesgos asociados al descifrado digital.",
-        "OpenAI presenta Skydive para la automatización acelerada de tareas en sistemas operativos.",
-        "Nvidia paraliza envíos de chips a China y el regulador británico abre WhatsApp a modelos de terceros."
+        "Anthropic alerta de que el ritmo de la IA supera al humano y restringe las capacidades de Claude en criptografía.",
+        "Dario Amodei es nombrado Persona del Año 2026 por la revista Time.",
+        "Allstate confirma que una importante caída operativa fue originada por ciberataques basados en IA.",
+        "The New York Times alcanza un acuerdo de licenciamiento de datos y propiedad intelectual con Google.",
+        "Nvidia presenta su primer modelo abierto de toma de decisiones y Google libera el control por ordenador de Gemini en Mac."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Moscú y Kiev han puesto en marcha el intercambio de 3.404 combatientes capturados, el mayor movimiento de este tipo desde el inicio del conflicto. Por otra parte, Donald Trump y Xi Jinping han mantenido su cuarta cumbre del año en el marco del G20, donde la Administración estadounidense ha mostrado un rechazo frontal a regular la IA a escala global. En América Latina, Venezuela ha comenzado la excarcelación de más de un millar de personas tras el anuncio de indulto de Delcy Rodríguez.",
+      "resumen": "Moscú y Kiev han iniciado el mayor intercambio bilateral de prisioneros de guerra desde la invasión de 2022, un hito diplomático materializado en varias fases. En Oriente Próximo, la diplomacia de la Unión Europea e Israel acuerdan recomponer sus lazos bilaterales tras la salida de Benjamin Netanyahu, en un tablero aún cargado de incertidumbre para la población palestina. Por su parte, el Ejecutivo venezolano de Delcy Rodríguez decreta el indulto y excarcelación de más de un millar de reclusos por causas políticas con la vista puesta en el alivio de sanciones internacionales, mientras en Alemania la victoria regional y los planes de 'remigración' del partido ultra AfD en Sajonia-Anhalt desatan la alarma institucional.",
       "puntos_clave": [
-        "Canje histórico de prisioneros entre Ucrania y Rusia con 3.404 personas beneficiadas.",
-        "Cumbre entre Trump y Xi Jinping y oposición explícita de EE. UU. a la supervisión multilateral de la IA en el G20.",
-        "Excarcelación masiva de más de 1.000 presos políticos en Venezuela."
+        "Rusia y Ucrania ejecutan el intercambio de prisioneros más voluminoso de todo el conflicto bélico.",
+        "La Unión Europea e Israel inician una etapa de distensión diplomática tras el relevo en el liderazgo israelí.",
+        "Venezuela excarcela e indulta a más de 1.000 presos políticos para facilitar negociaciones sobre sanciones.",
+        "AfD proyecta la apertura de una oficina de 'remigración' tras su avance electoral en el este alemán.",
+        "Investigaciones independientes denuncian inhumaciones no comunicadas en fosas comunes en el sistema penitenciario salvadoreño."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El Banco Central Europeo ha presentado los diseños ganadores de la nueva serie de billetes de euro, cuya entrada en circulación está prevista para 2030. En los mercados tecnológicos, la interrupción del flujo de procesadores de IA hacia China añade incertidumbre comercial, al tiempo que gigantes de la infraestructura como Oracle han ratificado que cuentan con financiación garantizada para sus centros de datos de IA hasta el cierre de la década.",
+      "resumen": "Las tensiones comerciales en el ámbito tecnológico continúan centradas en los esfuerzos de Estados Unidos por blindar las restricciones a la exportación de semiconductores avanzados de Nvidia con destino a China. En los mercados financieros, los valores vinculados a la infraestructura de inteligencia artificial concentran el mayor flujo de capital de cierre de ejercicio ante previsiones de alta demanda para 2027. En el sector del transporte internacional, Lufthansa ha anunciado la operativa del primer vuelo directo comercial de largo radio que unirá Europa con Australia sin escalas.",
       "puntos_clave": [
-        "El BCE desvela la nueva estética y estándares de seguridad del euro para 2030.",
-        "Incertidumbre en la cadena de suministros por el parón de envíos de procesadores de Nvidia al mercado chino.",
-        "Oracle asegura liquidez y compromisos de capital hasta 2030 para sostener su infraestructura en la nube e IA."
+        "Washington refuerza los controles para cerrar vías secundarias de abastecimiento de microchips de IA a Pekín.",
+        "Lufthansa proyecta la primera ruta comercial de conexión directa sin escalas entre Europa y Australia.",
+        "Fuerte concentración del apetito inversor global en firmas tractoras de IA como Nvidia y Anthropic.",
+        "La tensión diplomática entre España y Venezuela proyecta incertidumbre sobre la cartera de inversión de empresas españolas en la región."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La comunidad internacional y el pueblo kayapó han rendido homenaje en Brasil al cacique Raoni Metuktire, figura clave de la defensa de la Amazonía. Paralelamente, el Tribunal Constitucional de Sudáfrica ha emitido un fallo histórico que revisa la legislación sobre violencia sexual para situar la ausencia explícita de consentimiento como eje probatorio, mientras en la India los equipos de rescate afrontan condiciones críticas para auxiliar a más de 50 mineros sepultados.",
+      "resumen": "El impacto indirecto de la digitalización masiva se hace patente en la infraestructura del conocimiento libre: la Fundación Wikimedia alerta de que sus costes de servidores se han triplicado debido al rastreo constante de robots y rastreadores de modelos de lenguaje. En el ámbito cultural, las autoridades italianas han flexibilizado el aforo y la accesibilidad para contemplar 'La última cena' de Leonardo da Vinci en Milán a costa de una subida de tarifas. En el plano humanitario, colectivos civiles y de mujeres en Yemen elevan sus protestas ante el persistente cerco militar en la ciudad de Taiz.",
       "puntos_clave": [
-        "Fallecimiento del histórico dirigente indígena amazónico Raoni Metuktire en Brasil.",
-        "Sentencia pionera en Sudáfrica que anula lagunas en la tipificación penal del consentimiento sexual.",
-        "Compleja operación de salvamento en India por el colapso y acumulación de gases en una explotación minera."
+        "Wikimedia denuncia una triplicación en sus costes operativos provocada por el tráfico intensivo de agentes de IA.",
+        "Milán reforma el acceso al mural de Da Vinci: más capacidad de visitas a cambio de un billete más caro.",
+        "Nuevas movilizaciones de mujeres en Yemen denuncian la asfixia humanitaria sobre Taiz.",
+        "Informes toxicológicos y de seguridad alertan sobre la conversión de la cocaína en producto de consumo masivo transnacional."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "El debate digital en X y Reddit se ha centrado en los límites de la IA, especialmente tras las alertas sobre la posible quiebra de la infraestructura criptográfica convencional planteadas a raíz de las medidas de Anthropic. En Europa, la creación de una oficina de «remigración» por parte de la ultraderecha de AfD en Sajonia-Anhalt ha generado una fuerte controversia en torno a los derechos fundamentales y la radicalización del discurso político.",
+      "resumen": "Las redes sociales han centrado sus debates en la advertencia sobre la vulnerabilidad criptográfica frente a la inteligencia artificial tras la decisión de Anthropic de bloquear ciertas funciones de descifrado, un movimiento calificado en foros técnicos de problema civilizatorio más allá del ecosistema cripto. Asimismo, el concepto de 'remigración' impulsado por la derecha radical alemana y sus reverberaciones en el debate parlamentario español han acaparado las tendencias políticas en X y Reddit, junto al seguimiento en mercados predictivos del avance hacia la inteligencia artificial general recursiva.",
       "puntos_clave": [
-        "Discusión técnica y ética sobre la amenaza de la IA avanzada contra la privacidad y los sistemas de cifrado.",
-        "Rechazo y movilización en redes ante el proyecto institucional de «remigración» anunciado en Alemania.",
-        "Reacciones encontradas ante el control automatizado del escritorio que prometen los nuevos agentes de OpenAI."
+        "Debate viral en X y Reddit sobre la seguridad de las claves criptográficas modernas ante los avances de la IA.",
+        "Rechazo y polarización en redes ante el concepto y los planes de 'remigración' de AfD en Sajonia-Anhalt.",
+        "Discusión especializada en torno a la automejora recursiva de modelos tras el lanzamiento de Claude 5.2.",
+        "Especulaciones en mercados de predicción como Polymarket sobre los hitos regulatorios y legales de las grandes tecnológicas."
       ]
     }
   ]
