@@ -1,64 +1,61 @@
 {
-  "fecha_actualizacion": "16/12/2026 08:42",
-  "titular_semana": "La sentencia del 'caso Kitchen', las fracturas del G20 sobre Ucrania y las salvaguardas frente a la IA marcan la agenda",
+  "fecha_actualizacion": "16/12/2026 16:22",
+  "titular_semana": "Ofensiva judicial coordinada contra los gigantes de la IA mientras la cumbre del G20 acentúa la fractura sobre Ucrania",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La Audiencia Nacional ha dictado sentencia en el 'caso Kitchen', considerando probado que el Gobierno del Partido Popular utilizó recursos policiales para obstaculizar las pesquisas del 'caso Gürtel'. En el ámbito económico y social, el Consejo de Ministros ha formalizado la revalorización de las pensiones de cara a 2027 y la delegación española ha cerrado el acuerdo de pesca en la Unión Europea con 140 días de faena en el Mediterráneo y recortes más moderados en el Atlántico. En el plano institucional, la actualidad política ha estado marcada por la asistencia del presidente a la capilla ardiente de Pasqual Maragall y las advertencias diplomáticas emitidas desde Caracas sobre las inversiones españolas.",
+      "resumen": "La actividad política y judicial en España ha estado marcada por la petición de la Fiscalía Europea al Parlamento Europeo para que retire la inmunidad al eurodiputado de Vox Jorge Buxadé con el fin de investigarlo. En el plano judicial interno, las repercusiones tras la sentencia del 'caso Kitchen' han generado pronunciamientos del expresidente Mariano Rajoy y del exministro Jorge Fernández Díaz, al tiempo que un juzgado cita a Manos Limpias por su querella contra Félix Tezanos. Asimismo, el Partido Popular y el Gobierno en funciones han iniciado los contactos presenciales para el traspaso de poderes.",
       "puntos_clave": [
-        "La Audiencia Nacional condena el uso de medios policiales para encubrir la trama Gürtel en el 'caso Kitchen'.",
-        "Aprobada la revalorización de cerca de 13 millones de pensiones y prestaciones contributivas.",
-        "La UE fija en 140 días el esfuerzo pesquero en el Mediterráneo y amortigua las restricciones atlánticas.",
-        "Sánchez acude a Barcelona a la capilla ardiente del expresidente catalán Pasqual Maragall."
+        "La Fiscalía Europea solicita a la Eurocámara suspender la inmunidad de Jorge Buxadé para posibilitar su investigación.",
+        "Reacciones políticas a la condena judicial del 'caso Kitchen' y citación judicial sobre la denuncia electoral contra Tezanos.",
+        "Inicio formal de las reuniones entre el PP y el Ejecutivo en funciones para la transferencia institucional de carteras."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La gobernanza y el impacto sistémico de la inteligencia artificial han protagonizado la agenda tras la cumbre bilateral entre Donald Trump y Xi Jinping para debatir salvaguardas mutuas, mientras Australia ha reclamado un marco de contención internacional frente a ciberamenazas. En el ámbito corporativo y técnico, Anthropic ha advertido de que la evolución de los modelos comienza a superar la capacidad humana de supervisión tras presentar Claude Fable 5.2 y Mythos 5.2, al tiempo que Google y Meta aceleran la integración de agentes y modelos multimodales, y Allstate admite haber sufrido un ciberataque a gran escala dirigido por sistemas de IA.",
+      "resumen": "Varios estados de Estados Unidos han presentado una demanda conjunta histórica contra OpenAI, Meta, Anthropic y firmas chinas al catalogar el desarrollo de modelos frontera como una «actividad ultrapeligrosa» con riesgos catastróficos, exigiendo una supervisión independiente. Paralelamente, Anthropic ha lanzado su nueva generación Claude Fable 5.2 y Mythos 5.2 enfocada en razonamiento y programación compleja, mientras Adobe incorpora la opción de desactivar completamente las funciones de IA generativa en Photoshop y Lightroom ante las peticiones de los profesionales.",
       "puntos_clave": [
-        "EE. UU. y China abordan por primera vez límites y salvaguardas recíprocas en materia de IA.",
-        "Anthropic lanza Claude Fable 5.2 y Mythos 5.2 y alerta del riesgo de desbordamiento en la supervisión humana.",
-        "Allstate confirma que una interrupción masiva de sus servicios fue causada por ciberataques impulsados por IA.",
-        "Google extiende el control operativo ('computer use') gratuito de Gemini en Mac y firma un acuerdo de licencias con The New York Times."
+        "Demanda coordinada de fiscales estatales en EE. UU. contra las principales tecnológicas por riesgos no controlados de la IA.",
+        "Presentación de Claude Fable 5.2 y Claude Mythos 5.2 por parte de Anthropic para tareas técnicas y de computación avanzada.",
+        "Adobe permite desactivar las herramientas de IA generativa en su suite creativa a petición de los usuarios.",
+        "Trump y Xi Jinping abordan salvaguardas y mecanismos de control bilateral sobre la inteligencia artificial."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La cumbre del G20 celebrada en Florida ha concluido con una declaración conjunta que evita referencias directas a la guerra de Ucrania, evidenciando las discrepancias de Donald Trump con sus socios occidentales al sugerir que Kiev obstaculiza las negociaciones de paz. Pese a la continuidad de los ataques rusos contra infraestructuras ucranianas, ambos países han iniciado su mayor canje de prisioneros de guerra hasta la fecha. Paralelamente, la pugna entre las grandes potencias en el Consejo de Seguridad mantiene bloqueada la renovación de la Secretaría General de la ONU, lo que acerca la designación de un liderazgo interino.",
+      "resumen": "El cierre del G20 ha evidenciado el distanciamiento entre Donald Trump y los socios tradicionales respecto al conflicto en Ucrania, a pesar de haberse materializado un intercambio a gran escala de prisioneros mediado por emisarios estadounidenses. En Oriente Próximo, un ataque del ejército israelí sobre una posición de Naciones Unidas en el sur de Siria ha causado al menos dos fallecidos, hecho calificado por Tel Aviv como un error operativo. Entretanto, la ONU afronta el riesgo de un mandato interino ante el bloqueo entre las grandes potencias para consensuar su nuevo liderazgo.",
       "puntos_clave": [
-        "El G20 cierra sin consenso sobre el conflicto en Ucrania por las desavenencias entre Washington y sus aliados.",
-        "Rusia y Ucrania ejecutan el mayor intercambio de prisioneros de guerra desde el inicio de la invasión.",
-        "El bloqueo entre potencias amenaza con forzar una jefatura interina al frente de Naciones Unidas.",
-        "La destrucción de una fábrica de munición en Serbia añade presión al suministro armamentístico europeo."
+        "Divergencias en el G20 tras las declaraciones de Donald Trump atribuyendo a Kiev el bloqueo de un acuerdo con Moscú.",
+        "Mueren al menos dos personas en un puesto de la ONU en Siria tras un bombardeo del ejército israelí atribuido a un fallo técnico.",
+        "Bloqueo diplomático en el Consejo de Seguridad para designar la nueva secretaría general de Naciones Unidas.",
+        "Francia fija para principios de 2027 los ensayos del escudo antimisiles Freyja ante las tensiones en el flanco europeo."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "El comercio internacional y la cadena de suministro tecnológico concentran la atención económica. Canadá y Brasil han formalizado el inicio de negociaciones para alcanzar un tratado bilateral de libre comercio con el objetivo de diversificar sus mercados de exportación. Por su parte, la administración estadounidense intensifica los controles sobre semiconductores de última generación ante las dificultades para frenar la entrada de hardware de Nvidia en territorio chino mediante redes de intermediarios.",
+      "resumen": "La plataforma de gestión corporativa Ramp ha captado 3.000 millones de dólares, duplicando prácticamente su valoración en apenas seis meses y reafirmando el apetito inversor en infraestructuras financieras automatizadas. Por otro lado, la explosión accidental de una planta de municiones en Serbia ha generado inquietud en la cadena de suministros industriales vinculada a los planes de rearme comunitario, en un entorno europeo donde persisten desequilibrios estructurales como la brecha salarial de género, situada en el 15 % en Alemania durante el ejercicio 2026.",
       "puntos_clave": [
-        "Canadá y Brasil inician negociaciones formales para un acuerdo de libre comercio.",
-        "Washington refuerza la fiscalización del desvío de chips avanzados hacia el mercado chino.",
-        "La firma de seguridad Goodfire capta 200 millones de dólares con una valoración de 2.100 millones.",
-        "La patronal catalana Pimec exige clarificar el régimen fiscal aplicable a los carburantes antes de final de año."
+        "Ramp levanta 3.000 millones de dólares impulsando con fuerza las valoraciones en el segmento fintech global.",
+        "El siniestro en una factoría clave de munición serbia compromete los plazos de abastecimiento de defensa en Europa.",
+        "Los datos oficiales de Alemania reflejan una brecha salarial de género persistente del 15 % en 2026."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La presión del scraping masivo de datos por parte de modelos de IA ha comenzado a provocar costes operativos críticos en organizaciones sin ánimo de lucro, con Wikimedia alertando de la triplicación de su gasto en servidores. En el plano de los derechos humanos, organismos internacionales denuncian enterramientos clandestinos en el sistema penitenciario de El Salvador, mientras en Afganistán prosiguen las redes clandestinas de escolarización femenina frente al veto talibán. En el patrimonio cultural, Milán aprueba ampliar el aforo para visitar 'La última cena' de Leonardo da Vinci a cambio de un incremento en las tarifas.",
+      "resumen": "El Comité para la Protección de los Periodistas (CPJ) ha certificado que más de 340 profesionales de la información se encuentran encarcelados a nivel global en 2026, lo que consolida una tendencia de hostigamiento a la libertad de prensa. En el ámbito corporativo y social, Meta ha comenzado a implementar avisos de descanso obligatorio para adolescentes tras un acuerdo extrajudicial de 18.000 millones de dólares por daños derivados de sus plataformas. Asimismo, un tribunal federal de EE. UU. ha condenado a 33 años de prisión a un misionero por abusos continuados a menores en Haití.",
       "puntos_clave": [
-        "Wikimedia alerta de que el tráfico generado por bots de IA ha triplicado sus costes de infraestructura.",
-        "Familiares y ONG denuncian muertes e inhumaciones sin notificación en prisiones de El Salvador.",
-        "Redes clandestinas mantienen la educación de niñas en Afganistán ante la prohibición talibán.",
-        "Milán incrementa el precio de las entradas para financiar el acceso ampliado a la obra de Da Vinci."
+        "El CPJ registra más de 340 periodistas encarcelados en el mundo durante 2026 por el ejercicio de su labor informativa.",
+        "Meta aplica límites temporales de uso para menores tras cerrar un litigio multimillonario sobre salud mental juvenil.",
+        "Condena de 33 años de prisión a un ciudadano estadounidense por abusos a menores en orfanatos de Haití."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las redes sociales han concentrado el debate en la vulnerabilidad de las infraestructuras críticas ante agentes de IA autónomos y el impacto potencial de la computación avanzada sobre los estándares mundiales de criptografía. Asimismo, la cobertura de los encuentros del G20 y las valoraciones sobre la gobernanza de grandes modelos de lenguaje han dominado las conversaciones técnicas en X y foros especializados.",
+      "resumen": "Los debates de la semana en plataformas como X y Reddit han girado en torno al impacto que los nuevos descubrimientos en IA avanzada tienen sobre la criptografía clásica y la seguridad de las infraestructuras críticas, calificado por expertos como una amenaza sistémica a la confianza digital. De forma paralela, la decisión de Adobe de permitir el apagado de la IA en su software y las valoraciones de mercado en plataformas predictivas sobre la cumbre Trump-Xi han concentrado gran parte de la conversación tecnológica.",
       "puntos_clave": [
-        "Debate entre investigadores sobre la seguridad criptográfica frente a la resolución algorítmica avanzada.",
-        "Preocupación por vectores de ciberataque dirigidos contra agentes autónomos de programación.",
-        "Repercusión en redes del nombramiento de Dario Amodei como personaje del año por la revista Time."
+        "Alerta entre la comunidad técnica por investigaciones que apuntan al descifrado algorítmico acelerado mediante IA.",
+        "Recepción favorable en foros creativos ante la opción de excluir la IA generativa en herramientas profesionales de edición.",
+        "Conversación viral sobre la legalidad y los límites de la IA fronteriza tras la macrodemanda interpuesta por cuatro estados de EE. UU."
       ]
     }
   ]
