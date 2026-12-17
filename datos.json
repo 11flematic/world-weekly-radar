@@ -1,56 +1,61 @@
 {
-  "fecha_actualizacion": "17/12/2026 00:28",
-  "titular_semana": "El aumento de la presión legal sobre la IA y la crisis diplomática por la sucesión en la ONU marcan la agenda internacional",
+  "fecha_actualizacion": "17/12/2026 08:38",
+  "titular_semana": "Trump veta la publicación de los archivos de Epstein mientras varios estados de EE. UU. demandan a los gigantes de la IA por riesgo catastrófico",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La actualidad política española se centra en la actividad parlamentaria y los nombramientos institucionales. El Parlamento Europeo ha recibido una petición de levantamiento de inmunidad para Jorge Buxadé por presuntas irregularidades, mientras el Gobierno ha confirmado la revalorización de las pensiones para 2027 y la designación de María Jesús Lamas como directora de la Agencia Europea del Medicamento.",
+      "resumen": "La actualidad nacional queda marcada por la solicitud de la Fiscalía Europea para retirar la inmunidad al eurodiputado de Vox Jorge Buxadé por presuntas irregularidades en la contratación de asistentes parlamentarios. En el ámbito judicial y político, las declaraciones de Mariano Rajoy tras la condena a Jorge Fernández Díaz han reavivado el impacto del caso 'Kitchen'. En materia económica, el mercado inmobiliario registra en octubre un retroceso interanual del 22,4% en la compraventa de viviendas, la mayor caída en tres años.",
       "puntos_clave": [
-        "Petición de levantamiento de inmunidad de Jorge Buxadé por la Fiscalía Europea.",
-        "Revalorización de casi 13 millones de pensiones para el próximo año.",
-        "Nombramiento de María Jesús Lamas al frente de la Agencia Europea del Medicamento."
+        "La Fiscalía Europea solicita suspender la inmunidad de Jorge Buxadé por presunto fraude con fondos de la Eurocámara.",
+        "La compraventa de viviendas sufre un desplome del 22,4% en octubre, marcando su peor registro en 36 meses.",
+        "El Partido Popular intenta cerrar filas tras la condena a su exministro del Interior en el marco del caso 'Kitchen'."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector vive una semana de intensa judicialización en EE. UU., donde varios estados han demandado a compañías como OpenAI, Anthropic y Google calificando sus modelos de 'ultrapeligrosos'. En el plano técnico, se han reportado nuevas acusaciones sobre la relajación de estándares de seguridad y Google ha lanzado 'Titanium', su primer modelo especializado en ciberseguridad.",
+      "resumen": "Cuatro estados estadounidenses han presentado una demanda coordinada contra OpenAI, Anthropic, Alphabet y Meta, alegando el desarrollo de modelos 'ultrapeligrosos' y exigiendo supervisión independiente de seguridad tras las revelaciones de exempleados sobre la relajación de protocolos internos para acelerar lanzamientos comerciales. En el apartado corporativo, Jensen Huang, consejero delegado de Nvidia, afronta escrutinio político tras comparecer ante el Congreso de EE. UU. por controversias personales vinculadas a seguridad. Al mismo tiempo, Google presenta Titanium, su modelo especializado en ciberseguridad, y Meta amplía la generación multimedia de Muse en sus dispositivos inteligentes.",
       "puntos_clave": [
-        "Demandas estatales en EE. UU. contra los líderes del sector por riesgos catastróficos.",
-        "Lanzamiento del modelo de ciberseguridad Titanium por parte de Google.",
-        "Denuncias de investigadores sobre la priorización de la competitividad frente a la seguridad."
+        "Demanda judicial de varios estados de EE. UU. contra las principales tecnológicas por riesgos catastróficos en IA avanzada.",
+        "Exinvestigadores denuncian que OpenAI y Anthropic flexibilizaron estándares de seguridad para competir en el mercado.",
+        "Google lanza Titanium, modelo de frontera enfocado exclusivamente en operaciones de ciberseguridad defensiva.",
+        "Escándalo en torno a Nvidia tras las declaraciones de su director ejecutivo ante comisiones del Congreso estadounidense."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La diplomacia internacional enfrenta una parálisis en la ONU tras el fracaso en la elección del sucesor de Guterres. En paralelo, el conflicto en Ucrania ha visto un avance mediante el mayor intercambio de prisioneros desde 2022, mientras que la muerte de cuatro pacificadores de la ONU en Siria por fuego de artillería israelí ha elevado la tensión en la región.",
+      "resumen": "Donald Trump ha vetado in extremis el proyecto de ley que obligaba a la desclasificación de los archivos del caso Jeffrey Epstein. En el plano multilateral, el Consejo de Seguridad de la ONU encadena su undécima votación fallida para elegir al sucesor de António Guterres, encaminando al organismo hacia un liderazgo interino. En Oriente Próximo, cuatro cascos azules han muerto en el sur de Siria por fuego de artillería israelí, mientras que en Europa del Este, Ucrania y sus aliados rechazan las afirmaciones de Trump sobre la falta de voluntad negociadora de Kiev frente a los continuos bombardeos rusos en Járkiv y Zaporiyia.",
       "puntos_clave": [
-        "Crisis en la ONU ante la incapacidad de elegir un sucesor para Antonio Guterres.",
-        "Muerte de cuatro cascos azules en el sur de Siria.",
-        "Mayor intercambio de prisioneros Rusia-Ucrania con mediación internacional."
+        "Trump bloquea a escasos minutos del plazo límite la legislación sobre transparencia de los archivos de Epstein.",
+        "Bloqueo histórico en la ONU tras fracasar los intentos de consenso para designar la nueva Secretaría General.",
+        "Cuatro miembros de la misión de paz de la ONU fallecen en el sur de Siria por disparos de artillería israelí.",
+        "El rechazo judicial de la Corte de Casación francesa pone en entredicho el futuro político de Marine Le Pen."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La semana ha estado marcada por acuerdos energéticos estratégicos y la configuración de nuevas alianzas regionales. Venezuela ha formalizado acuerdos petroleros con Repsol y empresas indias, mientras Canadá, México y Brasil buscan estrechar lazos comerciales bajo la sombra de la nueva administración estadounidense.",
+      "resumen": "La presión regulatoria y las investigaciones sobre las tecnológicas líderes en semiconductores e inteligencia artificial han generado cautela en los mercados de renta variable internacionales. En el sector energético, Nigeria sufrió un colapso total de su red eléctrica que paralizó su actividad productiva nacional. Por su parte, las tensiones diplomáticas entre administraciones latinoamericanas y socios europeos plantean dudas sobre la seguridad jurídica de las inversiones extranjeras, en un contexto global de enfriamiento del mercado de la vivienda e incertidumbre arancelaria.",
       "puntos_clave": [
-        "Nuevo acuerdo petrolero entre Venezuela, Repsol y empresas de la India.",
-        "Alianza económica entre Canadá, México y Brasil para diversificar mercados ante EE. UU."
+        "Inestabilidad en el sector de semiconductores ante las comparecencias y revisiones de seguridad sobre Nvidia.",
+        "Colapso generalizado de la red eléctrica en Nigeria, dejando sin suministro a la mayor economía de África occidental.",
+        "Contracción generalizada en la actividad inmobiliaria europea derivada de los altos tipos de interés reales."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La sociedad civil y el ámbito judicial han sido protagonistas, destacando el fallecimiento del cacique Raoni Metuktire, figura clave en la protección de la Amazonía. Por otro lado, Cuba ha iniciado la liberación de más de 700 presos antes de Navidad, un gesto que ha generado peticiones de amnistía total por parte de la ciudadanía.",
+      "resumen": "La fragilidad de las infraestructuras energéticas globales ha quedado de manifiesto tras el apagón nacional en Nigeria, reabriendo el debate sobre la resiliencia de las redes eléctricas ante la demanda creciente y la transición técnica. En el terreno del software creativo, empresas como Adobe han comenzado a permitir la desactivación manual de herramientas de IA generativa en respuesta al rechazo de comunidades profesionales a la proliferación de contenidos automatizados sin control de autoría.",
       "puntos_clave": [
-        "Fallecimiento del activista ambiental Raoni Metuktire.",
-        "Indulto y liberación de más de 700 detenidos en Cuba."
+        "Crisis energética crítica en Nigeria evidencia la extrema vulnerabilidad de las infraestructuras de distribución.",
+        "Adobe incorpora opciones para prescindir de la IA generativa en Photoshop y Lightroom a petición de los usuarios.",
+        "Debate ético y regulatorio sobre la proliferación de contenidos generados por IA no etiquetados durante el periodo festivo."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "El debate en redes sociales como X se ha centrado en las preocupaciones éticas sobre la Inteligencia General Artificial (AGI) y el papel de la criptografía como desafío civilizatorio. Asimismo, circulan críticas sobre la transparencia y seguridad de los modelos de vanguardia tras los recientes anuncios de las grandes corporaciones.",
+      "resumen": "La conversación pública en X y Reddit se ha concentrado en el veto presidencial a la divulgación de los expedientes de Epstein, generando acusaciones cruzadas de encubrimiento político. Asimismo, la comunidad tecnológica discute intensamente los recientes hallazgos en criptografía asistida por IA y sus posibles amenazas para la seguridad de los protocolos digitales bancarios y de confianza, junto a la repercusión de las demandas estatales contra OpenAI y Meta.",
       "puntos_clave": [
-        "Debate sobre los riesgos de la AGI y la seguridad digital.",
-        "Críticas al secretismo en los estándares de desarrollo de IA."
+        "Reacción masiva y polarización en redes tras el veto sorpresa de Trump a los expedientes de Epstein.",
+        "Debate entre investigadores y analistas sobre el impacto de la IA en la vulnerabilidad de los sistemas criptográficos.",
+        "Repercusión en foros financieros de la crisis de imagen y liderazgo en Nvidia."
       ]
     }
   ]
