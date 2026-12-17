@@ -1,61 +1,65 @@
 {
-  "fecha_actualizacion": "17/12/2026 08:38",
-  "titular_semana": "Trump veta la publicación de los archivos de Epstein mientras varios estados de EE. UU. demandan a los gigantes de la IA por riesgo catastrófico",
+  "fecha_actualizacion": "17/12/2026 16:28",
+  "titular_semana": "Los gigantes de la IA afrontan una macrodemanda en EE. UU. por riesgos de seguridad mientras la UE impone una multa histórica a TikTok",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La actualidad nacional queda marcada por la solicitud de la Fiscalía Europea para retirar la inmunidad al eurodiputado de Vox Jorge Buxadé por presuntas irregularidades en la contratación de asistentes parlamentarios. En el ámbito judicial y político, las declaraciones de Mariano Rajoy tras la condena a Jorge Fernández Díaz han reavivado el impacto del caso 'Kitchen'. En materia económica, el mercado inmobiliario registra en octubre un retroceso interanual del 22,4% en la compraventa de viviendas, la mayor caída en tres años.",
+      "resumen": "La política nacional entra en una fase de relevo institucional tras el inicio formal de las reuniones de traspaso de poderes entre el Gobierno en funciones y el Partido Popular de cara a la investidura de Alberto Núñez Feijóo. Paralelamente, la Fiscalía Europea ha ordenado el registro de la sede central de Vox por presunto fraude en la contratación de asistentes parlamentarios comunitarios, hecho que el PSOE ha aprovechado junto a las sentencias judiciales pendientes para tensionar el bloque conservador. En el ámbito autonómico, Navarra saca adelante sus cuentas públicas y Cataluña despide institucionalmente al expresidente Pasqual Maragall.",
       "puntos_clave": [
-        "La Fiscalía Europea solicita suspender la inmunidad de Jorge Buxadé por presunto fraude con fondos de la Eurocámara.",
-        "La compraventa de viviendas sufre un desplome del 22,4% en octubre, marcando su peor registro en 36 meses.",
-        "El Partido Popular intenta cerrar filas tras la condena a su exministro del Interior en el marco del caso 'Kitchen'."
+        "Moncloa y el Partido Popular inician los contactos presenciales para coordinar el traspaso de poderes.",
+        "La Fiscalía Europea interviene en la sede de Vox para incautar documentación sobre supuestos desvíos en fondos de la Eurocámara.",
+        "Navarra aprueba sus presupuestos con el respaldo de EH Bildu en el cierre del ciclo parlamentario regional.",
+        "Fallece el expresidente catalán Pasqual Maragall, homenajeado por las instituciones en el Palau de la Generalitat."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "Cuatro estados estadounidenses han presentado una demanda coordinada contra OpenAI, Anthropic, Alphabet y Meta, alegando el desarrollo de modelos 'ultrapeligrosos' y exigiendo supervisión independiente de seguridad tras las revelaciones de exempleados sobre la relajación de protocolos internos para acelerar lanzamientos comerciales. En el apartado corporativo, Jensen Huang, consejero delegado de Nvidia, afronta escrutinio político tras comparecer ante el Congreso de EE. UU. por controversias personales vinculadas a seguridad. Al mismo tiempo, Google presenta Titanium, su modelo especializado en ciberseguridad, y Meta amplía la generación multimedia de Muse en sus dispositivos inteligentes.",
+      "resumen": "Se intensifica la presión legal y regulatoria sobre el sector tecnológico tras la demanda coordinada de cuatro estados de EE. UU. contra OpenAI, Anthropic, Meta y Alphabet por incurrir presuntamente en actividades de riesgo catastrófico sin auditorías independientes. La causa coincide con denuncias de extrabajadores que acusan a los laboratorios de flexibilizar sus protocolos de seguridad para acelerar el despliegue comercial. En el apartado corporativo, Google ha presentado Titanium, su primer modelo frontera enfocado en ciberdefensa, mientras Meta integra su modelo multimodal Muse en gafas inteligentes y herramientas de generación de medios.",
       "puntos_clave": [
-        "Demanda judicial de varios estados de EE. UU. contra las principales tecnológicas por riesgos catastróficos en IA avanzada.",
-        "Exinvestigadores denuncian que OpenAI y Anthropic flexibilizaron estándares de seguridad para competir en el mercado.",
-        "Google lanza Titanium, modelo de frontera enfocado exclusivamente en operaciones de ciberseguridad defensiva.",
-        "Escándalo en torno a Nvidia tras las declaraciones de su director ejecutivo ante comisiones del Congreso estadounidense."
+        "Cuatro estados estadounidenses demandan a las grandes firmas de IA exigiendo supervisión externa vinculante.",
+        "Extrabajadores de OpenAI y Anthropic denuncian rebajas deliberadas en estándares de seguridad operativa.",
+        "Google lanza 'Titanium', un modelo diseñado específicamente para la detección y mitigación de ciberamenazas avanzadas.",
+        "Meta expande las funciones de generación de vídeo e imagen de Muse hacia sus dispositivos 'wearables'."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "Donald Trump ha vetado in extremis el proyecto de ley que obligaba a la desclasificación de los archivos del caso Jeffrey Epstein. En el plano multilateral, el Consejo de Seguridad de la ONU encadena su undécima votación fallida para elegir al sucesor de António Guterres, encaminando al organismo hacia un liderazgo interino. En Oriente Próximo, cuatro cascos azules han muerto en el sur de Siria por fuego de artillería israelí, mientras que en Europa del Este, Ucrania y sus aliados rechazan las afirmaciones de Trump sobre la falta de voluntad negociadora de Kiev frente a los continuos bombardeos rusos en Járkiv y Zaporiyia.",
+      "resumen": "La justicia internacional marca un precedente histórico con las dos primeras órdenes de detención del Tribunal Penal Internacional contra mandos militares venezolanos por crímenes de lesa humanidad. En Washington, Donald Trump ha bloqueado a última hora la ley para desclasificar los archivos del caso Epstein y ha descalificado los planes de paz del presidente ucraniano Volodímir Zelenski. En Oriente Próximo, el nuevo Ejecutivo israelí desata críticas internacionales al impulsar 3.000 viviendas en asentamientos, mientras cierra con Alemania la venta de misiles por 5.000 millones de dólares. Por su parte, Filipinas expulsa del poder e inhabilita a la vicepresidenta Sara Duterte.",
       "puntos_clave": [
-        "Trump bloquea a escasos minutos del plazo límite la legislación sobre transparencia de los archivos de Epstein.",
-        "Bloqueo histórico en la ONU tras fracasar los intentos de consenso para designar la nueva Secretaría General.",
-        "Cuatro miembros de la misión de paz de la ONU fallecen en el sur de Siria por disparos de artillería israelí.",
-        "El rechazo judicial de la Corte de Casación francesa pone en entredicho el futuro político de Marine Le Pen."
+        "El TPI emite órdenes de arresto internacional contra dos altos mandos militares del régimen de Venezuela.",
+        "Trump veta 'in extremis' la desclasificación de los expedientes de Jeffrey Epstein antes de su promulgación.",
+        "Israel suscita condenas diplomáticas por la ampliación de asentamientos tras sellar un contrato armamentístico milmillonario con Berlín.",
+        "La vicepresidenta filipina Sara Duterte queda inhabilitada y destituida de su cargo por el parlamento."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La presión regulatoria y las investigaciones sobre las tecnológicas líderes en semiconductores e inteligencia artificial han generado cautela en los mercados de renta variable internacionales. En el sector energético, Nigeria sufrió un colapso total de su red eléctrica que paralizó su actividad productiva nacional. Por su parte, las tensiones diplomáticas entre administraciones latinoamericanas y socios europeos plantean dudas sobre la seguridad jurídica de las inversiones extranjeras, en un contexto global de enfriamiento del mercado de la vivienda e incertidumbre arancelaria.",
+      "resumen": "Las autoridades regulatorias europeas han asestado un golpe sin precedentes a la economía de plataformas al multar a TikTok con 1.900 millones de euros por el uso de patrones de diseño adictivos perjudiciales para los usuarios jóvenes. En el plano monetario, el Banco Central Europeo ha sorprendido con un repunte de 25 puntos básicos en los tipos de interés, situándolos en el 2,75 % para contener presiones inflacionistas persistentes. En los mercados industriales, las fuerzas de seguridad han desarticulado una red que custodiaba procesadores de Nvidia robados valorados en cientos de millones.",
       "puntos_clave": [
-        "Inestabilidad en el sector de semiconductores ante las comparecencias y revisiones de seguridad sobre Nvidia.",
-        "Colapso generalizado de la red eléctrica en Nigeria, dejando sin suministro a la mayor economía de África occidental.",
-        "Contracción generalizada en la actividad inmobiliaria europea derivada de los altos tipos de interés reales."
+        "La Comisión Europea sanciona a TikTok con 1.900 millones de euros por el diseño algorítmico compulsivo de su aplicación.",
+        "El Banco Central Europeo eleva la tasa de referencia un cuarto de punto hasta el 2,75 %.",
+        "Operativo policial internacional recupera un cargamento de microchips avanzados de Nvidia valorado en cifras millonarias.",
+        "Sicilia aprueba una dotación directa de 500 euros mensuales a jóvenes residentes para frenar la despoblación laboral."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La fragilidad de las infraestructuras energéticas globales ha quedado de manifiesto tras el apagón nacional en Nigeria, reabriendo el debate sobre la resiliencia de las redes eléctricas ante la demanda creciente y la transición técnica. En el terreno del software creativo, empresas como Adobe han comenzado a permitir la desactivación manual de herramientas de IA generativa en respuesta al rechazo de comunidades profesionales a la proliferación de contenidos automatizados sin control de autoría.",
+      "resumen": "La comunidad científica y los desarrolladores de ciberseguridad alertan de la rápida obsolescencia de los sistemas criptográficos tradicionales ante la capacidad de cómputo asociada a los modelos avanzados de frontera. En el entorno social y urbano europeo, Alemania reabre el debate para vetar o limitar la pirotecnia de fin de año debido a problemas de polución ambiental y riesgo sanitario, mientras que en Irlanda del Norte se constata un repunte de la tensión comunitaria sectarian entre barrios católicos y protestantes.",
       "puntos_clave": [
-        "Crisis energética crítica en Nigeria evidencia la extrema vulnerabilidad de las infraestructuras de distribución.",
-        "Adobe incorpora opciones para prescindir de la IA generativa en Photoshop y Lightroom a petición de los usuarios.",
-        "Debate ético y regulatorio sobre la proliferación de contenidos generados por IA no etiquetados durante el periodo festivo."
+        "Expertos en ciberseguridad advierten de la necesidad de acelerar la criptografía postcuántica frente a los avances algorítmicos.",
+        "Alemania evalúa restricciones severas al uso civil de fuegos artificiales por motivos de salud pública y emisiones.",
+        "Un siniestro aéreo en Florida deja víctimas mortales tras operar bajo alertas severas de cizalladura y tormenta.",
+        "Organizaciones civiles en Belfast alertan de un deterioro de la convivencia entre facciones intercomunitarias."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La conversación pública en X y Reddit se ha concentrado en el veto presidencial a la divulgación de los expedientes de Epstein, generando acusaciones cruzadas de encubrimiento político. Asimismo, la comunidad tecnológica discute intensamente los recientes hallazgos en criptografía asistida por IA y sus posibles amenazas para la seguridad de los protocolos digitales bancarios y de confianza, junto a la repercusión de las demandas estatales contra OpenAI y Meta.",
+      "resumen": "La conversación en plataformas como X y Reddit ha estado dominada por el veto presidencial a los papeles de Epstein y el alcance de las demandas estatales contra la industria de la inteligencia artificial. La sanción masiva a TikTok ha reabierto foros sobre los efectos del 'scrolling' infinito y la salud mental infantil, al tiempo que círculos especializados en criptografía discuten la viabilidad de la privacidad digital a medio plazo tras las declaraciones de figuras de la ciberseguridad.",
       "puntos_clave": [
-        "Reacción masiva y polarización en redes tras el veto sorpresa de Trump a los expedientes de Epstein.",
-        "Debate entre investigadores y analistas sobre el impacto de la IA en la vulnerabilidad de los sistemas criptográficos.",
-        "Repercusión en foros financieros de la crisis de imagen y liderazgo en Nvidia."
+        "Indignación en redes por la anulación ejecutiva de la ley de transparencia de los archivos de Epstein.",
+        "Especialistas y usuarios debaten sobre la responsabilidad civil y legal de los agentes autónomos de IA.",
+        "Fuerte respaldo ciudadano a las multas de la Unión Europea contra las dinámicas adictivas en aplicaciones móviles.",
+        "Viralización de tesis sobre la ruptura del cifrado de extremo a extremo ante el avance de modelos frontera."
       ]
     }
   ]
