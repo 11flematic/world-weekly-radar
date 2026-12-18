@@ -1,65 +1,53 @@
 {
-  "fecha_actualizacion": "17/12/2026 16:28",
-  "titular_semana": "Los gigantes de la IA afrontan una macrodemanda en EE. UU. por riesgos de seguridad mientras la UE impone una multa histórica a TikTok",
+  "fecha_actualizacion": "18/12/2026 03:10",
+  "titular_semana": "El Congreso de EE. UU. anula el veto de Trump a la ley sobre los archivos de Epstein en una semana marcada por la ofensiva legal contra empresas de IA",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La política nacional entra en una fase de relevo institucional tras el inicio formal de las reuniones de traspaso de poderes entre el Gobierno en funciones y el Partido Popular de cara a la investidura de Alberto Núñez Feijóo. Paralelamente, la Fiscalía Europea ha ordenado el registro de la sede central de Vox por presunto fraude en la contratación de asistentes parlamentarios comunitarios, hecho que el PSOE ha aprovechado junto a las sentencias judiciales pendientes para tensionar el bloque conservador. En el ámbito autonómico, Navarra saca adelante sus cuentas públicas y Cataluña despide institucionalmente al expresidente Pasqual Maragall.",
+      "resumen": "La actividad política y judicial se centra en la investigación de la Fiscalía Europea sobre una supuesta financiación irregular de Vox en el Parlamento Europeo, lo que ha llevado a la policía a su sede. Paralelamente, la Agencia Tributaria ha confirmado un acceso masivo no autorizado a datos personales y el Ejecutivo afronta tensiones en el inicio del traspaso de poderes.",
       "puntos_clave": [
-        "Moncloa y el Partido Popular inician los contactos presenciales para coordinar el traspaso de poderes.",
-        "La Fiscalía Europea interviene en la sede de Vox para incautar documentación sobre supuestos desvíos en fondos de la Eurocámara.",
-        "Navarra aprueba sus presupuestos con el respaldo de EH Bildu en el cierre del ciclo parlamentario regional.",
-        "Fallece el expresidente catalán Pasqual Maragall, homenajeado por las instituciones en el Palau de la Generalitat."
+        "La UDEF registra la sede de Vox por presunto fraude a fondos de la Eurocámara.",
+        "La Agencia Tributaria admite una brecha de seguridad masiva en su portal web."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "Se intensifica la presión legal y regulatoria sobre el sector tecnológico tras la demanda coordinada de cuatro estados de EE. UU. contra OpenAI, Anthropic, Meta y Alphabet por incurrir presuntamente en actividades de riesgo catastrófico sin auditorías independientes. La causa coincide con denuncias de extrabajadores que acusan a los laboratorios de flexibilizar sus protocolos de seguridad para acelerar el despliegue comercial. En el apartado corporativo, Google ha presentado Titanium, su primer modelo frontera enfocado en ciberdefensa, mientras Meta integra su modelo multimodal Muse en gafas inteligentes y herramientas de generación de medios.",
+      "resumen": "La industria de la IA enfrenta una presión legal creciente, con cuatro estados de EE. UU. demandando a los principales actores del sector por riesgos de seguridad. Mientras surgen preocupaciones sobre el uso de herramientas de IA para ciberataques y vigilancia, empresas como Thinking Machines y OpenAI continúan lanzando avances técnicos que son seguidos de cerca por los reguladores.",
       "puntos_clave": [
-        "Cuatro estados estadounidenses demandan a las grandes firmas de IA exigiendo supervisión externa vinculante.",
-        "Extrabajadores de OpenAI y Anthropic denuncian rebajas deliberadas en estándares de seguridad operativa.",
-        "Google lanza 'Titanium', un modelo diseñado específicamente para la detección y mitigación de ciberamenazas avanzadas.",
-        "Meta expande las funciones de generación de vídeo e imagen de Muse hacia sus dispositivos 'wearables'."
+        "Coalición de estados demanda a OpenAI, Meta, Anthropic y empresas chinas por riesgos catastróficos.",
+        "Preocupación global por el uso de modelos de lenguaje para vulnerar la ciberseguridad y la privacidad."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La justicia internacional marca un precedente histórico con las dos primeras órdenes de detención del Tribunal Penal Internacional contra mandos militares venezolanos por crímenes de lesa humanidad. En Washington, Donald Trump ha bloqueado a última hora la ley para desclasificar los archivos del caso Epstein y ha descalificado los planes de paz del presidente ucraniano Volodímir Zelenski. En Oriente Próximo, el nuevo Ejecutivo israelí desata críticas internacionales al impulsar 3.000 viviendas en asentamientos, mientras cierra con Alemania la venta de misiles por 5.000 millones de dólares. Por su parte, Filipinas expulsa del poder e inhabilita a la vicepresidenta Sara Duterte.",
+      "resumen": "El escenario internacional está marcado por la anulación del veto de Trump a la ley de archivos de Epstein por parte del Congreso estadounidense. En otros focos, el Tribunal Penal Internacional ha emitido órdenes de arresto contra militares venezolanos por delitos de lesa humanidad, mientras la tensión se mantiene en Oriente Próximo y en la relación diplomática entre Washington y Pekín por el control de chips avanzados.",
       "puntos_clave": [
-        "El TPI emite órdenes de arresto internacional contra dos altos mandos militares del régimen de Venezuela.",
-        "Trump veta 'in extremis' la desclasificación de los expedientes de Jeffrey Epstein antes de su promulgación.",
-        "Israel suscita condenas diplomáticas por la ampliación de asentamientos tras sellar un contrato armamentístico milmillonario con Berlín.",
-        "La vicepresidenta filipina Sara Duterte queda inhabilitada y destituida de su cargo por el parlamento."
+        "El Congreso de EE. UU. invalida el veto presidencial sobre la ley de transparencia del caso Epstein.",
+        "El TPI ordena la captura de dos ex altos mandos militares de Venezuela."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "Las autoridades regulatorias europeas han asestado un golpe sin precedentes a la economía de plataformas al multar a TikTok con 1.900 millones de euros por el uso de patrones de diseño adictivos perjudiciales para los usuarios jóvenes. En el plano monetario, el Banco Central Europeo ha sorprendido con un repunte de 25 puntos básicos en los tipos de interés, situándolos en el 2,75 % para contener presiones inflacionistas persistentes. En los mercados industriales, las fuerzas de seguridad han desarticulado una red que custodiaba procesadores de Nvidia robados valorados en cientos de millones.",
+      "resumen": "La secretaria de Comercio de EE. UU. ha defendido la gestión de restricciones tecnológicas ante el Congreso, centrando el debate en el flujo ilícito de semiconductores hacia China. Paralelamente, el G-20 y las decisiones políticas bajo la nueva administración estadounidense están reconfigurando las expectativas de los mercados globales.",
       "puntos_clave": [
-        "La Comisión Europea sanciona a TikTok con 1.900 millones de euros por el diseño algorítmico compulsivo de su aplicación.",
-        "El Banco Central Europeo eleva la tasa de referencia un cuarto de punto hasta el 2,75 %.",
-        "Operativo policial internacional recupera un cargamento de microchips avanzados de Nvidia valorado en cifras millonarias.",
-        "Sicilia aprueba una dotación directa de 500 euros mensuales a jóvenes residentes para frenar la despoblación laboral."
+        "EE. UU. planea medidas para inhabilitar chips que lleguen a China de forma irregular.",
+        "La administración estadounidense registra, por primera vez, más salidas que entradas de migrantes en 2026."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La comunidad científica y los desarrolladores de ciberseguridad alertan de la rápida obsolescencia de los sistemas criptográficos tradicionales ante la capacidad de cómputo asociada a los modelos avanzados de frontera. En el entorno social y urbano europeo, Alemania reabre el debate para vetar o limitar la pirotecnia de fin de año debido a problemas de polución ambiental y riesgo sanitario, mientras que en Irlanda del Norte se constata un repunte de la tensión comunitaria sectarian entre barrios católicos y protestantes.",
+      "resumen": "La ONU ha comenzado el despliegue del fondo para pérdidas y daños climáticos, beneficiando a los cinco primeros países receptores. En el ámbito social, el fallecimiento de Pasqual Maragall ha motivado ceremonias de despedida en España, mientras persisten tensiones sociales en Israel y debates sobre el futuro de las instituciones democráticas en el Reino Unido.",
       "puntos_clave": [
-        "Expertos en ciberseguridad advierten de la necesidad de acelerar la criptografía postcuántica frente a los avances algorítmicos.",
-        "Alemania evalúa restricciones severas al uso civil de fuegos artificiales por motivos de salud pública y emisiones.",
-        "Un siniestro aéreo en Florida deja víctimas mortales tras operar bajo alertas severas de cizalladura y tormenta.",
-        "Organizaciones civiles en Belfast alertan de un deterioro de la convivencia entre facciones intercomunitarias."
+        "Cinco países reciben las primeras ayudas del fondo climático de la ONU.",
+        "Debate en Reino Unido sobre una posible reforma profunda de la Cámara de los Lores."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "La conversación en plataformas como X y Reddit ha estado dominada por el veto presidencial a los papeles de Epstein y el alcance de las demandas estatales contra la industria de la inteligencia artificial. La sanción masiva a TikTok ha reabierto foros sobre los efectos del 'scrolling' infinito y la salud mental infantil, al tiempo que círculos especializados en criptografía discuten la viabilidad de la privacidad digital a medio plazo tras las declaraciones de figuras de la ciberseguridad.",
+      "resumen": "En plataformas como X y Reddit, el debate se polariza entre la preocupación por los nuevos hitos en criptografía resistente a la computación cuántica y la ética de los agentes de IA con acceso a activos financieros. También hay un intenso escrutinio sobre la responsabilidad legal de las empresas desarrolladoras tras incidentes de seguridad y consejos inapropiados por parte de modelos de lenguaje.",
       "puntos_clave": [
-        "Indignación en redes por la anulación ejecutiva de la ley de transparencia de los archivos de Epstein.",
-        "Especialistas y usuarios debaten sobre la responsabilidad civil y legal de los agentes autónomos de IA.",
-        "Fuerte respaldo ciudadano a las multas de la Unión Europea contra las dinámicas adictivas en aplicaciones móviles.",
-        "Viralización de tesis sobre la ruptura del cifrado de extremo a extremo ante el avance de modelos frontera."
+        "Debate sobre la responsabilidad civil y penal de los agentes de IA en transacciones bancarias.",
+        "Viralización de riesgos de vigilancia mediante herramientas de IA avanzada como GPT-6.3 Astra."
       ]
     }
   ]
