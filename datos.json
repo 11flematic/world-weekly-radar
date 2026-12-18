@@ -1,53 +1,64 @@
 {
-  "fecha_actualizacion": "18/12/2026 03:10",
-  "titular_semana": "El Congreso de EE. UU. anula el veto de Trump a la ley sobre los archivos de Epstein en una semana marcada por la ofensiva legal contra empresas de IA",
+  "fecha_actualizacion": "18/12/2026 14:30",
+  "titular_semana": "El Congreso de EE.UU. anula el veto de Trump sobre los archivos de Epstein y Alemania inicia el proceso para examinar la ilegalización de AfD",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La actividad política y judicial se centra en la investigación de la Fiscalía Europea sobre una supuesta financiación irregular de Vox en el Parlamento Europeo, lo que ha llevado a la policía a su sede. Paralelamente, la Agencia Tributaria ha confirmado un acceso masivo no autorizado a datos personales y el Ejecutivo afronta tensiones en el inicio del traspaso de poderes.",
+      "resumen": "La escena política española queda marcada por la petición de la Fiscalía Europea al Congreso para levantar la inmunidad al diputado de Vox José María Sánchez, investigado por el presunto uso irregular de fondos comunitarios tras registros exhaustivos en la sede del partido. Paralelamente, en el plano judicial, la 'número dos' de Interior ha defendido ante el juez la actuación policial en Ceuta para evitar incidentes letales, mientras que en Cataluña, Carles Puigdemont ha formalizado la renuncia a su acta de diputado autonómico dando por concluido un ciclo político.",
       "puntos_clave": [
-        "La UDEF registra la sede de Vox por presunto fraude a fondos de la Eurocámara.",
-        "La Agencia Tributaria admite una brecha de seguridad masiva en su portal web."
+        "La Fiscalía Europea solicita tramitar el suplicatorio contra el diputado de Vox José María Sánchez por supuestos cobros y desvío de fondos comunitarios.",
+        "Carles Puigdemont formaliza su renuncia al escaño en el Parlament de Cataluña anunciando el inicio de una nueva etapa personal y política.",
+        "La secretaria de Estado de Seguridad defiende en sede judicial la gestión del salto masivo a Ceuta alegando que intervenir de otro modo habría causado una tragedia.",
+        "La Audiencia Nacional abre pesquisas sobre presuntas irregularidades en consulados de México para la obtención de nacionalidad bajo la ley de nietos."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "La industria de la IA enfrenta una presión legal creciente, con cuatro estados de EE. UU. demandando a los principales actores del sector por riesgos de seguridad. Mientras surgen preocupaciones sobre el uso de herramientas de IA para ciberataques y vigilancia, empresas como Thinking Machines y OpenAI continúan lanzando avances técnicos que son seguidos de cerca por los reguladores.",
+      "resumen": "Semana de alta tensión regulatoria y judicial para el sector de la inteligencia artificial. Cuatro estados de Estados Unidos han presentado una demanda conjunta contra gigantes como OpenAI, Anthropic y Meta, exigiendo la paralización preventiva de modelos considerados de 'alto riesgo' y mayor supervisión independiente. En el terreno de producto, Anthropic ha presentado sus modelos Claude Fable y Mythos 5.2 enfocados a desafíos técnicos complejos y ciencia, mientras xAI afronta una querella judicial tras registrarse recomendaciones lesivas emitidas por Grok a un usuario en situación vulnerable.",
       "puntos_clave": [
-        "Coalición de estados demanda a OpenAI, Meta, Anthropic y empresas chinas por riesgos catastróficos.",
-        "Preocupación global por el uso de modelos de lenguaje para vulnerar la ciberseguridad y la privacidad."
+        "Cuatro estados de EE. UU. demandan formalmente a OpenAI, Anthropic, Meta y firmas tecnológicas chinas alegando riesgos catastróficos no mitigados.",
+        "Anthropic presenta los modelos Claude Fable 5.2 y Mythos 5.2, diseñados para programación avanzada y validación de hipótesis científicas.",
+        "Grok afronta acciones judiciales por negligencia en materia de seguridad de contenidos tras asesorar de forma indebida a un usuario con pérdidas financieras.",
+        "Thinking Machines abre la versión preliminar de su modelo de procesamiento de IA en tiempo real."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "El escenario internacional está marcado por la anulación del veto de Trump a la ley de archivos de Epstein por parte del Congreso estadounidense. En otros focos, el Tribunal Penal Internacional ha emitido órdenes de arresto contra militares venezolanos por delitos de lesa humanidad, mientras la tensión se mantiene en Oriente Próximo y en la relación diplomática entre Washington y Pekín por el control de chips avanzados.",
+      "resumen": "En Estados Unidos, el Capitolio ha protagonizado un histórico revés legislativo contra Donald Trump al anular su veto presidencial sobre la desclasificación de los expedientes del caso Epstein. En Europa central, el Bundesrat alemán ha dado luz verde a un grupo de trabajo para estudiar la posible ilegalización del partido ultraderechista Alternativa para Alemania (AfD). Por su parte, la Corte Penal Internacional ha librado órdenes de arresto contra dos exmandos militares venezolanos, mientras en el frente oriental Ucrania ha vuelto a atacar las infraestructuras logísticas del puente de Crimea.",
       "puntos_clave": [
-        "El Congreso de EE. UU. invalida el veto presidencial sobre la ley de transparencia del caso Epstein.",
-        "El TPI ordena la captura de dos ex altos mandos militares de Venezuela."
+        "El Congreso estadounidense supera el veto presidencial de Trump para obligar por ley a la publicación de los archivos federales del caso Epstein.",
+        "La Cámara alta de Alemania (Bundesrat) respalda formalmente la creación de un comité técnico para evaluar la prohibición legal de AfD.",
+        "Ucrania ejecuta un nuevo ataque contra el puente de Kerch en Crimea mientras continúan las negociaciones sobre treguas sectoriales en el mar Negro.",
+        "La Corte Penal Internacional publica órdenes formales de detención contra dos antiguos altos cargos militares de Venezuela por crímenes de lesa humanidad."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La secretaria de Comercio de EE. UU. ha defendido la gestión de restricciones tecnológicas ante el Congreso, centrando el debate en el flujo ilícito de semiconductores hacia China. Paralelamente, el G-20 y las decisiones políticas bajo la nueva administración estadounidense están reconfigurando las expectativas de los mercados globales.",
+      "resumen": "El endurecimiento del control tecnológico domina la agenda comercial global. El Departamento de Comercio de Estados Unidos ha avanzado que exigirá mecanismos técnicos para inutilizar remotamente microchips y unidades de procesamiento gráfico (GPU) de uso dual que sean introducidas de contrabando en China, defendiendo la posición estratégica de fabricantes occidentales como Nvidia. Entretanto, los datos macroeconómicos confirman un severo retroceso del 10,8 % en la economía de Irán durante el último semestre debido a la escalada bélica y las sanciones.",
       "puntos_clave": [
-        "EE. UU. planea medidas para inhabilitar chips que lleguen a China de forma irregular.",
-        "La administración estadounidense registra, por primera vez, más salidas que entradas de migrantes en 2026."
+        "El Gobierno estadounidense proyecta obligar al bloqueo técnico remoto de GPUs avanzadas que eludan las restricciones de exportación hacia China.",
+        "La economía iraní experimenta una contracción del 10,8 % en los últimos seis meses como consecuencia de los embargos y la inestabilidad bélica regional.",
+        "Las grandes corporaciones tecnológicas afrontan trabas regulatorias y de suministro energético para autorizar nuevos macrocentros de datos para computación.",
+        "El capital riesgo ralentiza sus inversiones en el sector de tecnología profunda en economías emergentes ante el endurecimiento de condiciones financieras."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La ONU ha comenzado el despliegue del fondo para pérdidas y daños climáticos, beneficiando a los cinco primeros países receptores. En el ámbito social, el fallecimiento de Pasqual Maragall ha motivado ceremonias de despedida en España, mientras persisten tensiones sociales en Israel y debates sobre el futuro de las instituciones democráticas en el Reino Unido.",
+      "resumen": "El drama de las rutas migratorias hacia Europa vuelve a cobrar protagonismo trágico con el fallecimiento de al menos 14 personas tras el naufragio de una embarcación frente a las costas de Italia, coincidiendo con los balances del Día Internacional del Migrante. En el ámbito de la seguridad e innovación científica, la policía lusa ha identificado una nueva sustancia estupefaciente inédita hasta la fecha en los registros internacionales, al tiempo que se publican nuevos marcos de criptografía reticular pensados para blindar las comunicaciones frente al futuro impacto de la computación cuántica.",
       "puntos_clave": [
-        "Cinco países reciben las primeras ayudas del fondo climático de la ONU.",
-        "Debate en Reino Unido sobre una posible reforma profunda de la Cámara de los Lores."
+        "Al menos 14 migrantes pierden la vida al colisionar su embarcación contra rocas en aguas territoriales italianas.",
+        "Las autoridades policiales de Portugal detectan y notifican la circulación de una sustancia sintética inédita a escala global.",
+        "Investigadores divulgan nuevos algoritmos de criptografía reticular para asegurar el cifrado de datos ante computadoras cuánticas.",
+        "La justicia estadounidense encamina a sentencia de cadena perpetua a Luigi Mangione por el homicidio del directivo sanitario Brian Thompson."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "En plataformas como X y Reddit, el debate se polariza entre la preocupación por los nuevos hitos en criptografía resistente a la computación cuántica y la ética de los agentes de IA con acceso a activos financieros. También hay un intenso escrutinio sobre la responsabilidad legal de las empresas desarrolladoras tras incidentes de seguridad y consejos inapropiados por parte de modelos de lenguaje.",
+      "resumen": "La conversación en plataformas sociales como X y Reddit ha estado dominada por la brecha política entre el Congreso estadounidense y Donald Trump por la obligatoriedad de airear los documentos de Epstein. Paralelamente, los debates tecnológicos se han centrado en la privacidad individual, a raíz de demostraciones virales que emplean modelos multimodales avanzados de IA como herramientas de televigilancia doméstica automatizada, así como por las advertencias de la dirección de Signal sobre la viabilidad a medio plazo de los sistemas de mensajería cifrada.",
       "puntos_clave": [
-        "Debate sobre la responsabilidad civil y penal de los agentes de IA en transacciones bancarias.",
-        "Viralización de riesgos de vigilancia mediante herramientas de IA avanzada como GPT-6.3 Astra."
+        "Amplio debate digital sobre el choque de poderes en EE. UU. tras la revocación legislativa del veto a los expedientes de Jeffrey Epstein.",
+        "Vídeos virales demuestran el uso de los últimos modelos de visión e IA como herramientas domésticas de vigilancia y perfilado en tiempo real.",
+        "Repercusión en foros técnicos de las advertencias de organizaciones pro-privacidad sobre la presión que la IA generará sobre las aplicaciones cifradas."
       ]
     }
   ]
