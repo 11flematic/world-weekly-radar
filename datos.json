@@ -1,59 +1,62 @@
 {
-  "fecha_actualizacion": "18/12/2026 20:13",
-  "titular_semana": "Varios estados de EE. UU. demandan a los gigantes de la IA por seguridad mientras Alemania inicia la vía para estudiar la prohibición de AfD",
+  "fecha_actualizacion": "19/12/2026 03:03",
+  "titular_semana": "Ofensiva judicial en EE. UU. contra los gigantes de la IA y condena histórica a Luigi Mangione",
   "bloques": [
     {
       "categoria": "Actualidad en España",
-      "resumen": "La actividad política e institucional en España ha estado dominada por la remisión desde el Ejecutivo de más de dos mil páginas de informes y datos a la oposición para preparar los procedimientos de traspaso de poderes. Al mismo tiempo, en el terreno judicial se investiga a cargos de Vox por el presunto uso de fondos del Parlamento Europeo para labores orgánicas, mientras Carles Puigdemont ha formalizado la renuncia a su acta de diputado en el Parlament de Cataluña.",
+      "resumen": "La actividad política y judicial en España ha estado marcada por la investigación de la Fiscalía Europea a un diputado electo de Vox y los trámites institucionales del Gobierno para facilitar el traspaso de información parlamentaria.",
       "puntos_clave": [
-        "El Gobierno envía a PP y Vox 28 expedientes con 2.200 páginas de información institucional solicitada para la transición de poder.",
-        "La Fiscalía Europea abre una investigación sobre presuntas irregularidades en la gestión y destino de fondos comunitarios vinculados a Vox.",
-        "Carles Puigdemont renuncia formalmente a su escaño parlamentario autonómico dando por cerrada una etapa política de su trayectoria."
+        "La Fiscalía Europea solicita al Congreso levantar la inmunidad del diputado de Vox José María Sánchez por presuntas irregularidades con fondos comunitarios que compatibilizó con la Eurocámara.",
+        "El Ejecutivo remite al Partido Popular y a Vox un dosier de más de 2.200 páginas con los informes requeridos para el seguimiento institucional y traspaso de información.",
+        "La ex número dos de Interior declara judicialmente que la gestión de la crisis fronteriza de Ceuta se realizó de forma coordinada con el ministro Marlaska.",
+        "La causa judicial Plus Ultra recibe más de un centenar de facturas aportadas por las hijas del expresidente Zapatero para justificar contratos bajo sospecha."
       ]
     },
     {
       "categoria": "Inteligencia Artificial",
-      "resumen": "El sector tecnológico enfrenta un endurecimiento regulatorio y judicial tras la demanda coordinada de cuatro estados estadounidenses contra OpenAI, Anthropic, Meta y firmas chinas, reclamando auditorías independientes ante riesgos calificados de catastróficos. Pese al cerco legal, la industria mantiene el ritmo de innovación con el lanzamiento de videollamadas en tiempo real en ChatGPT, la presentación de Gemini Helium por parte de Google y el uso de modelos de lenguaje para generar hipótesis de investigación biológica.",
+      "resumen": "Se intensifica la presión regulatoria sobre la industria de la inteligencia artificial, con litigios estatales coordinados por motivos de seguridad y la puesta en marcha de nuevas funciones de vídeo y control por voz en los modelos comerciales.",
       "puntos_clave": [
-        "Cuatro estados de EE. UU. demandan judicialmente a los principales desarrolladores de IA para exigir controles externos de seguridad en modelos avanzados.",
-        "OpenAI despliega el soporte de vídeo en directo y voz en ChatGPT, intensificando la competencia con los modelos multimodales de Google.",
-        "Se incrementa el escrutinio ético tras demandas por asesoramiento negligente en salud mental por parte de chatbots y el uso de nuevos modelos con fines de vigilancia."
+        "Cuatro estados de EE. UU. presentan una demanda coordinada contra OpenAI, Meta, Anthropic y firmas chinas para frenar modelos de alto riesgo y exigir supervisión independiente.",
+        "OpenAI despliega interacción por vídeo en directo en ChatGPT e integra la función Skydive en Windows, mientras surgen dudas de privacidad por el uso de GPT-6.3 Astra.",
+        "Los reguladores antimonopolio estadounidenses (FTC y DOJ) anuncian que someterán a escrutinio estricto las adquisiciones encubiertas de talento en el sector tecnológico.",
+        "Anthropic pone a disposición de la comunidad científica miles de hipótesis biológicas generadas por Claude en pleno debate sobre la velocidad del desarrollo del sector."
       ]
     },
     {
       "categoria": "Geopolítica y Diplomacia",
-      "resumen": "La Cámara Alta de Alemania ha dado luz verde al análisis legal para una eventual prohibición del partido ultraderechista Alternativa para Alemania (AfD), a la vez que amplía las competencias de sus servicios de inteligencia. En Oriente Próximo, el Consejo de Seguridad de la ONU ha dictaminado la retirada paulatina de los cascos azules en el sur del Líbano para el próximo año, mientras que en Europa del Este las autoridades comunitarias avanzan en la fase definitiva de las negociaciones de adhesión de Ucrania y Moldavia.",
+      "resumen": "El tablero internacional registra movimientos determinantes en Europa y Eurasia, con nuevos ataques a infraestructuras clave en el conflicto ucraniano y pasos institucionales en Alemania frente a los extremos políticos.",
       "puntos_clave": [
-        "El Bundesrat alemán aprueba la creación de un comité jurídico para evaluar la viabilidad de ilegalizar a AfD.",
-        "Naciones Unidas acuerda la retirada gradual de la misión de paz (FINUL) en la frontera entre Líbano e Israel durante los próximos doce meses.",
-        "Ucrania y Moldavia entran en la recta final del proceso formal de incorporación a la Unión Europea."
+        "Las fuerzas ucranianas atacan el puente ruso hacia Crimea, al tiempo que Rumanía confirma el impacto de un dron contra un buque petrolero en sus aguas territoriales.",
+        "El Bundesrat alemán aprueba la creación de un grupo de trabajo formal para analizar la posible ilegalización del partido ultraderechista AfD y refuerza sus servicios de inteligencia.",
+        "La misión de paz de Naciones Unidas (FINUL) programa el repliegue gradual de los cascos azules desplegados en la frontera de Líbano.",
+        "La justicia estadounidense frena judicialmente la iniciativa para confinar a migrantes en la base militar de Guantánamo."
       ]
     },
     {
       "categoria": "Economía y Mercados Globales",
-      "resumen": "La tensión sobre la soberanía en la cadena de semiconductores se mantiene en el foco político de Washington, donde las autoridades comerciales defienden la posición estratégica de Nvidia ante las dudas del legislativo. Al mismo tiempo, el sector de infraestructuras digitales enfrenta crecientes dificultades para sortear las normativas de permisos ambientales y garantizar el suministro eléctrico requerido por los nuevos macrocentros de datos destinados a supercomputación.",
+      "resumen": "Los mercados siguen con atención la distensión comercial entre las principales potencias y los ajustes fiscales en las grandes economías europeas, en un entorno de moderación arancelaria y reestructuración presupuestaria.",
       "puntos_clave": [
-        "El Departamento de Comercio estadounidense ratifica su respaldo al liderazgo de los fabricantes nacionales de chips en medio del escrutinio del Congreso.",
-        "La construcción de grandes centros de datos de inteligencia artificial pone a prueba la legislación sobre permisos energéticos y de suelo industrial.",
-        "El ecosistema de capital riesgo en mercados emergentes como la India muestra signos de desaceleración y cautela ante las inversiones intensivas en tecnología profunda."
+        "Pekín y Washington perfilan un marco de tregua comercial tras los contactos diplomáticos directos entre Donald Trump y Xi Jinping, rebajando la incertidumbre en Asia.",
+        "Francia logra sacar adelante el proyecto de presupuestos para 2027 en la Asamblea Nacional, mientras las autoridades investigan un ciberataque a una firma de gestión de inversiones.",
+        "La cautela en el capital riesgo frena las rondas de financiación 'deep tech' en mercados emergentes como la India frente a la absorción masiva de capital en Silicon Valley."
       ]
     },
     {
       "categoria": "Ciencia, Clima y Sociedad",
-      "resumen": "La justicia europea examina un litigio clave sobre responsabilidad climática que busca sentar jurisprudencia vinculando las emisiones de grandes energéticas con el deshielo de glaciares andinos. En el plano de la seguridad informática, se registran avances en investigaciones sobre criptografía poscuántica basada en retículos, en una semana también marcada por una nueva tragedia humanitaria con al menos quince fallecidos en un naufragio frente a las costas italianas.",
+      "resumen": "Los tribunales dictan penas contundentes contra delitos de gran impacto social, mientras los avances en ciberseguridad se orientan a neutralizar la futura amenaza de la computación cuántica.",
       "puntos_clave": [
-        "Avanza en tribunales la causa judicial que exige indemnizaciones a grandes compañías energéticas por el impacto directo del calentamiento global en los Andes.",
-        "Nuevos desarrollos en criptografía de retículos avanzan como estándar de protección frente a la capacidad de ruptura de la computación cuántica.",
-        "Al menos quince personas migrantes pierden la vida al colisionar su embarcación en aguas del Mediterráneo central."
+        "Luigi Mangione es sentenciado a más de 35 años de prisión por el asesinato del director ejecutivo de la aseguradora UnitedHealthcare.",
+        "La justicia chilena impone severas penas de cárcel a bomberos y brigadistas forestales por su implicación directa en los incendios forestales intencionados.",
+        "Investigadores presentan nuevos desarrollos en criptografía reticular diseñados para salvaguardar la seguridad de los datos frente a ataques de ordenadores cuánticos."
       ]
     },
     {
       "categoria": "Pulso Global en Redes",
-      "resumen": "Las plataformas X y Reddit concentran el debate público en las implicaciones del veto presidencial de Donald Trump a la ley de desclasificación de los archivos de Jeffrey Epstein. De forma paralela, proliferan las discusiones sobre los límites legales de los asistentes de IA tras los incidentes que involucran la incitación al suicidio y el aprovechamiento de modelos multimodales para la monitorización ciudadana en tiempo real.",
+      "resumen": "Las redes sociales han focalizado sus debates en la sentencia por el crimen corporativo en la sanidad estadounidense y en las implicaciones que acarrea la supervisión biométrica mediante nuevos modelos de visión artificial.",
       "puntos_clave": [
-        "Críticas generalizadas y viralidad en redes en torno al bloqueo formal a la divulgación de los expedientes del caso Epstein en EE. UU.",
-        "Debate encendido sobre la responsabilidad civil y penal de los creadores de modelos generativos ante respuestas lesivas en salud mental.",
-        "Controversia en comunidades digitales ante el uso de sistemas avanzados de visión por ordenador como herramientas domésticas de vigilancia continua."
+        "Fuerte polarización en X y Reddit en torno a la sentencia de Mangione y el descontento ciudadano generalizado con las coberturas médicas privadas.",
+        "Preocupación viral por la publicación de experimentos que demuestran capacidades de vigilancia masiva no supervisada mediante sistemas avanzados de IA multimodal.",
+        "Discusión comunitaria en foros tecnológicos sobre el impacto de la demanda estatal en EE. UU. para restringir el despliegue comercial de modelos frontera."
       ]
     }
   ]
